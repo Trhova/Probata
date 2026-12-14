@@ -1,0 +1,31 @@
+Procedure,Scope,Full-ranking AUC
+ProstT5 · logistic,seven,72.69516325917392
+ProstT5 · logistic,PLA,68.09746248745088
+ProstT5 · logistic,fluorescence,69.08833268801112
+ProstT5 · cosine,seven,70.30491253592012
+ProstT5 · cosine,PLA,61.086141376719546
+ProstT5 · cosine,fluorescence,57.19296942930764
+ProtT5 · logistic,seven,76.85939651748846
+ProtT5 · logistic,PLA,70.04410079877245
+ProtT5 · logistic,fluorescence,70.5397683836191
+ESM-C · logistic,seven,75.22382707098491
+ESM-C · logistic,PLA,56.86880590606079
+ESM-C · logistic,fluorescence,69.87953420447603
+ESM-1b · logistic,seven,73.99864654622154
+ESM-1b · logistic,PLA,65.08786630430427
+ESM-1b · logistic,fluorescence,69.09588587394559
+ESM-1b · cosine,seven,72.23035356672608
+ESM-1b · cosine,PLA,61.69380549416597
+ESM-1b · cosine,fluorescence,63.82348282043339
+ProtT5 · cosine,seven,71.74866363404507
+ProtT5 · cosine,PLA,58.76384483025551
+ProtT5 · cosine,fluorescence,60.52577796739185
+PLMSearch,seven,71.53143570156021
+PLMSearch,PLA,65.05901074403033
+PLMSearch,fluorescence,63.51586104399871
+BLAST,seven,68.85850843068923
+BLAST,PLA,58.44326536803799
+BLAST,fluorescence,61.9975667212472
+ESM-C · cosine,seven,60.90750040424319
+ESM-C · cosine,PLA,44.21114809361653
+ESM-C · cosine,fluorescence,64.33460079162253

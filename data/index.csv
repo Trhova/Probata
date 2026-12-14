@@ -1,0 +1,44 @@
+panel,description,file,rows
+F1a,Benchmark composition,F1a.csv,7
+F1b,Fluorescence grouped holdout,F1b.csv,25
+F1c,"Example BLAST search, fluorescence fold 5",F1c.csv,6
+F1c,Shortlist display positions,F1c_2.csv,25
+F2a,mean recovery curves,F2a.csv,1825
+F2b,PLA recovery curves,F2b.csv,512
+F2c,fluorescence recovery curves,F2c.csv,1189
+F2d,Direct search bars and component points,F2d.csv,91
+F2e,Fitted logistic bars and component points,F2e.csv,65
+F2f,Top-one to top-five pooling,F2f.csv,125
+F3a,PC1 and PC50 display coordinates,F3a.csv,17088
+F3a,PC marginal density traces,F3a_2.csv,8000
+F3a,Visible axis limits,F3a_3.csv,6
+F3b,Nearest-reference cosine similarity densities,F3b.csv,2400
+F3b,Visible axis limits,F3b_2.csv,2
+F3c,Cosine t-SNE display coordinates,F3c.csv,13088
+F3c,Visible axis limits,F3c_2.csv,2
+F3d,Overall same-endpoint neighbour share,F3d.csv,8
+F3e,Change in same-endpoint neighbour share,F3e.csv,16
+F3f,Pooling and whitening,F3f.csv,54
+F3g,Effect of whitening with four matches,F3g.csv,20
+F3h,Scoring procedure and BLAST reference line,F3h.csv,21
+F4a,Targets in the first 100 candidates,F4a.csv,18
+F4b,Random and distant references at depth 25,F4b.csv,48
+F4c,Random and distant references at depth 100,F4c.csv,48
+F4d,Targets recovered with distant references,F4d.csv,30
+S1a,Recovery across reference-set sizes,S1a.csv,180
+S1b,Encoder minus paired BLAST,S1b.csv,144
+S1c,Best-match recovery by collection,S1c.csv,180
+S2a,Seven-endpoint mean full recovery,S2a.csv,1825
+S2b,Illustrative full-ranking AUC curves,S2b.csv,302
+S2b,Illustrative log-rank areas,S2b_2.csv,2
+S2c,Full-ranking AUC by scoring procedure,S2c.csv,30
+S3a,Full recovery across candidate ranks,S3a.csv,1490
+S3b,Illustrative full-ranking AUC curves,S3b.csv,406
+S3b,Areas of the illustrated curves,S3b_2.csv,2
+S3c,Paired comparisons of normalized recovery@25 (%),S3c.csv,45
+S3d,Paired comparisons of full log-rank area,S3d.csv,45
+S4a,Full recovery across candidate ranks,S4a.csv,2247
+S4b,Illustrative full-ranking AUC curves,S4b.csv,421
+S4b,Areas of the illustrated curves,S4b_2.csv,2
+S4c,Paired comparisons of ordinary recall@25 (%),S4c.csv,45
+S4d,Paired comparisons of full log-rank area,S4d.csv,45

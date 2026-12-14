@@ -1,0 +1,19 @@
+Method,Reference set,Targets recovered,Target denominator
+BLAST,none,412,544
+BLAST,random30,379,544
+BLAST,id30,185,544
+PLMSearch,none,453,544
+PLMSearch,random30,404,544
+PLMSearch,id30,300,544
+ESM-1b_650M,none,452,544
+ESM-1b_650M,random30,413,544
+ESM-1b_650M,id30,322,544
+ProtT5_XL_encoder,none,449,544
+ProtT5_XL_encoder,random30,420,544
+ProtT5_XL_encoder,id30,331,544
+ESM-C_6B,none,334,544
+ESM-C_6B,random30,297,544
+ESM-C_6B,id30,184,544
+ProstT5,none,386,544
+ProstT5,random30,371,544
+ProstT5,id30,266,544

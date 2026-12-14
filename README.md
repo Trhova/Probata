@@ -1,0 +1,48 @@
+# Probata
+
+**Benchmarking protein language models for activity-directed protein retrieval**
+
+Given a few proteins with a known activity, how many more can a search recover among the first 25 candidates? Probata links 544 sequences to experimental evidence across four collections and seven activity endpoints. Related sequences and constructs were held out together in 33 searches against 96,244 background proteins.
+
+We compared BLAST, PLMSearch and four protein language models. Averaging several reference matches improved both alignment and embedding searches. After whitening and averaging four matches, ESM-C reached 71.7% mean normalized recovery at 25, compared with 57.7% for BLAST averaging seven matches. These percentages measure recovery of known targets. Experimental hit rates remain unknown.
+
+## Explore the paper
+
+| Figure | What it shows |
+|---|---|
+| [1](figures/F1.pdf) | Evidence, grouped splits and a worked example |
+| [2](figures/F2.pdf) | Recovery curves, direct search, classifiers and pooling |
+| [3](figures/F3.pdf) | Whitening, neighbourhoods and scoring procedures |
+| [4](figures/F4.pdf) | Searches without close references |
+| [S1](figures/S1.pdf) | How recovery varies with the number of references |
+| [S2](figures/S2.pdf) · [S3](figures/S3.pdf) · [S4](figures/S4.pdf) | Performance across the full ranking |
+
+[Browse the panel index](data/index.csv) or start with [the whitening comparison](data/F3g.csv). Each file contains one panel or part of a panel. For example, F3g gives recovery before and after whitening at the same pooling depth. The last column is the difference in percentage points.
+
+## Check the data and redraw the panels
+
+Use Python 3.12 from the repository root.
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/check.py
+python scripts/redraw.py
+```
+
+The check compares totals, weighting, paired differences and areas across panels. The plotting script writes one multipage PDF per figure in `redrawn/`. It separates collections or procedures where needed for readability. The original, typeset figures are in `figures/`. No GPU or model downloads are required.
+
+## Reading the results
+
+- **F2 and F3** use equal collection weights for normalized recovery. The four antibiotic selections share one collection weight. The fluorescence shortlists can hold 89 of 158 targets.
+- **F3d–e** measure neighbours among catalogue entries only. These are group-weighted comparisons.
+- **F4** ranks each target separately. The labels `none`, `random30` and `id30` denote all eligible references, a random subset matched in size, and references below 30% global sequence identity.
+- **S2** averages seven endpoints. **S3** averages four collections. S3a uses four matches for BLAST, while S3c–d compare one with seven. **S4** weights each of 544 targets equally. Area summaries use each search’s own size, so integrating displayed curves on their common grid can differ slightly.
+
+## Availability
+
+This repository contains figure-level data and plotting code. It does not rerun searches from sequences. A separate Zenodo deposit is planned for the benchmark and its metadata. No public DOI has been issued.
+
+Troels Holger Vaaben and Morten Otto Alexander Sommer · Technical University of Denmark
+

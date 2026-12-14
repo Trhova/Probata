@@ -1,0 +1,49 @@
+Method,Collection,Reference set,Depth,Ordinary recall (%)
+BLAST,PLA,random30,100,56.60377358490566
+BLAST,PLA,id30,100,0
+BLAST,Fluorescence,random30,100,65.18987341772151
+BLAST,Fluorescence,id30,100,37.9746835443038
+BLAST,Bacteriocins,random30,100,40
+BLAST,Bacteriocins,id30,100,10
+BLAST,Antibiotic resistance,random30,100,81.15412652129818
+BLAST,Antibiotic resistance,id30,100,41.240386240703174
+PLMSearch,PLA,random30,100,79.24528301886792
+PLMSearch,PLA,id30,100,62.264150943396224
+PLMSearch,Fluorescence,random30,100,78.48101265822785
+PLMSearch,Fluorescence,id30,100,74.68354430379746
+PLMSearch,Bacteriocins,random30,100,27
+PLMSearch,Bacteriocins,id30,100,11
+PLMSearch,Antibiotic resistance,random30,100,84.16819852941177
+PLMSearch,Antibiotic resistance,id30,100,49.296663708586884
+ESM-1b_650M,PLA,random30,100,64.15094339622641
+ESM-1b_650M,PLA,id30,100,16.9811320754717
+ESM-1b_650M,Fluorescence,random30,100,74.68354430379746
+ESM-1b_650M,Fluorescence,id30,100,68.35443037974683
+ESM-1b_650M,Bacteriocins,random30,100,49
+ESM-1b_650M,Bacteriocins,id30,100,54
+ESM-1b_650M,Antibiotic resistance,random30,100,84.90349264705883
+ESM-1b_650M,Antibiotic resistance,id30,100,52.58435809668695
+ProtT5_XL_encoder,PLA,random30,100,62.264150943396224
+ProtT5_XL_encoder,PLA,id30,100,9.433962264150944
+ProtT5_XL_encoder,Fluorescence,random30,100,67.72151898734177
+ProtT5_XL_encoder,Fluorescence,id30,100,63.924050632911396
+ProtT5_XL_encoder,Bacteriocins,random30,100,71
+ProtT5_XL_encoder,Bacteriocins,id30,100,81
+ProtT5_XL_encoder,Antibiotic resistance,random30,100,82.69761029411765
+ProtT5_XL_encoder,Antibiotic resistance,id30,100,48.78111266058147
+ESM-C_6B,PLA,random30,100,33.9622641509434
+ESM-C_6B,PLA,id30,100,7.547169811320755
+ESM-C_6B,Fluorescence,random30,100,74.68354430379746
+ESM-C_6B,Fluorescence,id30,100,73.41772151898734
+ESM-C_6B,Bacteriocins,random30,100,18
+ESM-C_6B,Bacteriocins,id30,100,8
+ESM-C_6B,Antibiotic resistance,random30,100,54.988590263691684
+ESM-C_6B,Antibiotic resistance,id30,100,17.46930992224476
+ProstT5,PLA,random30,100,62.264150943396224
+ProstT5,PLA,id30,100,22.641509433962263
+ProstT5,Fluorescence,random30,100,53.164556962025316
+ProstT5,Fluorescence,id30,100,39.87341772151899
+ProstT5,Bacteriocins,random30,100,45
+ProstT5,Bacteriocins,id30,100,40
+ProstT5,Antibiotic resistance,random30,100,82.69761029411765
+ProstT5,Antibiotic resistance,id30,100,52.58435809668695

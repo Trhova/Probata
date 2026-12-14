@@ -1,0 +1,46 @@
+Comparison,Method,Scope,Before rule,Before reference set,After rule,After reference set,Before,After,Change
+raw,BLAST,PLA,bitscore/top4,random30,bitscore/top4,id30,32.075471698113205,0,-32.075471698113205
+raw,BLAST,Fluorescence,bitscore/top4,random30,bitscore/top4,id30,39.24050632911393,23.417721518987342,-15.822784810126585
+raw,BLAST,Bacteriocins,bitscore/top4,random30,bitscore/top4,id30,29,7,-22
+raw,BLAST,Antibiotic resistance,bitscore/top4,random30,bitscore/top4,id30,65.06956769776876,21.336206896551722,-43.73336080121704
+raw,BLAST,All 544 targets,bitscore/top4,random30,bitscore/top4,id30,50,18.566176470588236,-31.433823529411764
+raw,ESM-1b,PLA,raw/top4,random30,raw/top4,id30,43.39622641509434,0,-43.39622641509434
+raw,ESM-1b,Fluorescence,raw/top4,random30,raw/top4,id30,37.34177215189873,34.81012658227848,-2.5316455696202524
+raw,ESM-1b,Bacteriocins,raw/top4,random30,raw/top4,id30,55,50,-5
+raw,ESM-1b,Antibiotic resistance,raw/top4,random30,raw/top4,id30,68.42487533806626,27.667025862068964,-40.75784947599729
+raw,ESM-1b,All 544 targets,raw/top4,random30,raw/top4,id30,56.80147058823529,32.904411764705884,-23.897058823529406
+raw,ProtT5,PLA,raw/top4,random30,raw/top4,id30,43.39622641509434,0,-43.39622641509434
+raw,ProtT5,Fluorescence,raw/top4,random30,raw/top4,id30,35.44303797468354,34.81012658227848,-0.6329113924050631
+raw,ProtT5,Bacteriocins,raw/top4,random30,raw/top4,id30,62,64,2
+raw,ProtT5,Antibiotic resistance,raw/top4,random30,raw/top4,id30,64.20749873225152,27.770294540229884,-36.43720419202164
+raw,ProtT5,All 544 targets,raw/top4,random30,raw/top4,id30,55.6985294117647,35.47794117647059,-20.220588235294116
+raw,ESM-C,PLA,raw/top4,random30,raw/top4,id30,20.754716981132077,5.660377358490566,-15.094339622641511
+raw,ESM-C,Fluorescence,raw/top4,random30,raw/top4,id30,34.81012658227848,34.81012658227848,0
+raw,ESM-C,Bacteriocins,raw/top4,random30,raw/top4,id30,20,27,7
+raw,ESM-C,Antibiotic resistance,raw/top4,random30,raw/top4,id30,41.00241928668019,8.688038793103448,-32.314380493576735
+raw,ESM-C,All 544 targets,raw/top4,random30,raw/top4,id30,34.74264705882353,20.588235294117645,-14.154411764705884
+raw,ProstT5,PLA,raw/top4,random30,raw/top4,id30,35.84905660377358,3.7735849056603774,-32.075471698113205
+raw,ProstT5,Fluorescence,raw/top4,random30,raw/top4,id30,35.44303797468354,36.70886075949367,1.2658227848101262
+raw,ProstT5,Bacteriocins,raw/top4,random30,raw/top4,id30,43,31,-12
+raw,ProstT5,Antibiotic resistance,raw/top4,random30,raw/top4,id30,62.711027298850574,29.115164384719407,-33.59586291413117
+raw,ProstT5,All 544 targets,raw/top4,random30,raw/top4,id30,51.654411764705884,30.88235294117647,-20.772058823529413
+whitened,ESM-1b,PLA,w1.0_s0/top4,random30,w1.0_s0/top4,id30,39.62264150943396,0,-39.62264150943396
+whitened,ESM-1b,Fluorescence,w1.0_s0/top4,random30,w1.0_s0/top4,id30,41.139240506329116,37.9746835443038,-3.1645569620253156
+whitened,ESM-1b,Bacteriocins,w1.0_s0/top4,random30,w1.0_s0/top4,id30,65,67,2
+whitened,ESM-1b,Antibiotic resistance,w1.0_s0/top4,random30,w1.0_s0/top4,id30,67.64441768086544,26.207794540229884,-41.43662314063556
+whitened,ESM-1b,All 544 targets,w1.0_s0/top4,random30,w1.0_s0/top4,id30,59.9264705882353,36.21323529411765,-23.713235294117645
+whitened,ProtT5,PLA,w1.0_s0/top4,random30,w1.0_s0/top4,id30,45.283018867924525,0,-45.283018867924525
+whitened,ProtT5,Fluorescence,w1.0_s0/top4,random30,w1.0_s0/top4,id30,41.139240506329116,32.278481012658226,-8.86075949367089
+whitened,ProtT5,Bacteriocins,w1.0_s0/top4,random30,w1.0_s0/top4,id30,63,74,11
+whitened,ProtT5,Antibiotic resistance,w1.0_s0/top4,random30,w1.0_s0/top4,id30,69.32497675794455,28.50664511494253,-40.818331643002026
+whitened,ProtT5,All 544 targets,w1.0_s0/top4,random30,w1.0_s0/top4,id30,60.11029411764706,37.31617647058824,-22.79411764705882
+whitened,ESM-C,PLA,w1.0_s0/top4,random30,w1.0_s0/top4,id30,45.283018867924525,0,-45.283018867924525
+whitened,ESM-C,Fluorescence,w1.0_s0/top4,random30,w1.0_s0/top4,id30,42.40506329113924,41.77215189873418,-0.6329113924050631
+whitened,ESM-C,Bacteriocins,w1.0_s0/top4,random30,w1.0_s0/top4,id30,77,75,-2
+whitened,ESM-C,Antibiotic resistance,w1.0_s0/top4,random30,w1.0_s0/top4,id30,69.40130578093306,23.024425287356323,-46.376880493576735
+whitened,ESM-C,All 544 targets,w1.0_s0/top4,random30,w1.0_s0/top4,id30,62.867647058823536,36.94852941176471,-25.919117647058826
+whitened,ProstT5,PLA,w1.0_s0/top4,random30,w1.0_s0/top4,id30,41.509433962264154,0,-41.509433962264154
+whitened,ProstT5,Fluorescence,w1.0_s0/top4,random30,w1.0_s0/top4,id30,43.67088607594937,35.44303797468354,-8.227848101265828
+whitened,ProstT5,Bacteriocins,w1.0_s0/top4,random30,w1.0_s0/top4,id30,66,65,-1
+whitened,ProstT5,Antibiotic resistance,w1.0_s0/top4,random30,w1.0_s0/top4,id30,66.20763607167005,28.276601588911426,-37.931034482758626
+whitened,ProstT5,All 544 targets,w1.0_s0/top4,random30,w1.0_s0/top4,id30,60.11029411764706,36.213235294117645,-23.897058823529413

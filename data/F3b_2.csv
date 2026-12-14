@@ -1,0 +1,3 @@
+state,panel_part,x_min,x_max,y_min,y_max
+Raw,b cosine density,-0.1,1,0,1.1
+Whitened,b cosine density,-0.1,1,0,1.1

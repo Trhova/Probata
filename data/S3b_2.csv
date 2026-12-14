@@ -1,0 +1,3 @@
+Series,Method,Rule,Full-ranking AUC
+"ESM-C, top four",ESM-C_6B,raw/top4,58.25318004966953
+"ESM-C, whitened",ESM-C_6B,w1.0_s0/top4,73.44322729993469

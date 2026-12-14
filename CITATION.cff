@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the Probata manuscript when using this figure collection."
+title: "Probata: benchmarking protein language models for activity-directed protein retrieval"
+type: software
+authors:
+  - family-names: Vaaben
+    given-names: Troels Holger
+  - family-names: Sommer
+    given-names: Morten Otto Alexander
+repository-code: "https://github.com/Trhova/Probata"

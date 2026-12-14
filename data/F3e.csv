@@ -1,0 +1,17 @@
+Encoder,Collection,Metric,Space or contrast,Estimate,95% lower,95% upper,Unit,Targets,Groups
+ESM-1b_650M,PLA,share,white_minus_raw,-4.806763285024155,-15.169082125603866,2.2222222222222214,percentage points,53,18
+ESM-1b_650M,bacteriocin,share,white_minus_raw,3.372093023255814,0.5813953488372094,6.627906976744185,percentage points,100,86
+ESM-1b_650M,fluorescence,share,white_minus_raw,20.88048332019963,10.510014447071184,32.00092592592591,percentage points,158,27
+ESM-1b_650M,resistance,share,white_minus_raw,-0.40462427745664736,-1.213872832369942,0,percentage points,233,173
+ProtT5_XL_encoder,PLA,share,white_minus_raw,-2.1980676328502415,-8.888888888888891,3.3333333333333317,percentage points,53,18
+ProtT5_XL_encoder,bacteriocin,share,white_minus_raw,3.0232558139534884,1.046511627906977,5.348837209302325,percentage points,100,86
+ProtT5_XL_encoder,fluorescence,share,white_minus_raw,13.540977147360126,6.423371421066455,21.44867677961648,percentage points,158,27
+ProtT5_XL_encoder,resistance,share,white_minus_raw,0,0,0,percentage points,233,173
+ESM-C_6B,PLA,share,white_minus_raw,35.743424584004295,19.94031803542673,49.75308641975309,percentage points,53,18
+ESM-C_6B,bacteriocin,share,white_minus_raw,6.279069767441861,2.2093023255813957,11.162790697674419,percentage points,100,86
+ESM-C_6B,fluorescence,share,white_minus_raw,23.324402416600996,8.368866561597056,37.778171788810084,percentage points,158,27
+ESM-C_6B,resistance,share,white_minus_raw,9.52408477842004,6.7821772639691735,12.607658959537568,percentage points,233,173
+ProstT5,PLA,share,white_minus_raw,-5.966183574879228,-17.077294685990342,0.2898550724637664,percentage points,53,18
+ProstT5,bacteriocin,share,white_minus_raw,3.5465116279069764,0.46511627906976716,7.036337209302319,percentage points,100,86
+ProstT5,fluorescence,share,white_minus_raw,19.025873391121618,9.690983714210667,29.52587339112162,percentage points,158,27
+ProstT5,resistance,share,white_minus_raw,0.11560693641618498,0,0.34682080924855496,percentage points,233,173

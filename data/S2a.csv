@@ -1,0 +1,1826 @@
+Series,Method,Scoring rule,Candidates retained,Cumulative recall (%)
+ProstT5 · logistic,ProstT5,logistic,1,2.824565960189038
+ProstT5 · logistic,ProstT5,logistic,2,6.262525564610103
+ProstT5 · logistic,ProstT5,logistic,3,9.05844774515721
+ProstT5 · logistic,ProstT5,logistic,4,11.910756189309353
+ProstT5 · logistic,ProstT5,logistic,5,16.804598146671594
+ProstT5 · logistic,ProstT5,logistic,6,19.79565734428968
+ProstT5 · logistic,ProstT5,logistic,7,22.67193666769393
+ProstT5 · logistic,ProstT5,logistic,8,25.461128049220065
+ProstT5 · logistic,ProstT5,logistic,9,27.52993221101886
+ProstT5 · logistic,ProstT5,logistic,10,29.541431660209273
+ProstT5 · logistic,ProstT5,logistic,11,30.7340068930729
+ProstT5 · logistic,ProstT5,logistic,12,33.33965553950099
+ProstT5 · logistic,ProstT5,logistic,13,34.5924703745346
+ProstT5 · logistic,ProstT5,logistic,14,36.59329399075542
+ProstT5 · logistic,ProstT5,logistic,15,39.02557337348188
+ProstT5 · logistic,ProstT5,logistic,16,41.630604957283964
+ProstT5 · logistic,ProstT5,logistic,17,43.752777891297015
+ProstT5 · logistic,ProstT5,logistic,18,45.32804757033719
+ProstT5 · logistic,ProstT5,logistic,19,46.59139301108878
+ProstT5 · logistic,ProstT5,logistic,20,47.577376975843244
+ProstT5 · logistic,ProstT5,logistic,21,49.159070871210204
+ProstT5 · logistic,ProstT5,logistic,22,50.58734779088248
+ProstT5 · logistic,ProstT5,logistic,23,52.11017624026624
+ProstT5 · logistic,ProstT5,logistic,24,53.21403632423872
+ProstT5 · logistic,ProstT5,logistic,25,54.64644886042175
+ProstT5 · logistic,ProstT5,logistic,26,56.193496043567016
+ProstT5 · logistic,ProstT5,logistic,27,57.359856127539494
+ProstT5 · logistic,ProstT5,logistic,28,58.31552375032846
+ProstT5 · logistic,ProstT5,logistic,29,58.57014327600866
+ProstT5 · logistic,ProstT5,logistic,30,59.84961067187141
+ProstT5 · logistic,ProstT5,logistic,31,61.72702707166886
+ProstT5 · logistic,ProstT5,logistic,32,63.35624816211289
+ProstT5 · logistic,ProstT5,logistic,33,64.40109757285056
+ProstT5 · logistic,ProstT5,logistic,34,65.68056496871331
+ProstT5 · logistic,ProstT5,logistic,35,66.65297160923944
+ProstT5 · logistic,ProstT5,logistic,36,67.49092446825297
+ProstT5 · logistic,ProstT5,logistic,37,68.3085692040172
+ProstT5 · logistic,ProstT5,logistic,38,68.68469940293221
+ProstT5 · logistic,ProstT5,logistic,39,69.29927662078887
+ProstT5 · logistic,ProstT5,logistic,40,69.82343792544481
+ProstT5 · logistic,ProstT5,logistic,41,70.18339561762127
+ProstT5 · logistic,ProstT5,logistic,42,70.50708458687986
+ProstT5 · logistic,ProstT5,logistic,43,71.43783663453436
+ProstT5 · logistic,ProstT5,logistic,44,72.63813046116461
+ProstT5 · logistic,ProstT5,logistic,45,73.23913035479295
+ProstT5 · logistic,ProstT5,logistic,46,73.74971433522056
+ProstT5 · logistic,ProstT5,logistic,47,73.84013024842129
+ProstT5 · logistic,ProstT5,logistic,48,74.3507142288489
+ProstT5 · logistic,ProstT5,logistic,49,74.44113014204963
+ProstT5 · logistic,ProstT5,logistic,50,74.81726034096464
+ProstT5 · logistic,ProstT5,logistic,51,75.32784432139225
+ProstT5 · logistic,ProstT5,logistic,52,75.41826023459298
+ProstT5 · logistic,ProstT5,logistic,53,75.50867614779371
+ProstT5 · logistic,ProstT5,logistic,54,76.28880190719707
+ProstT5 · logistic,ProstT5,logistic,55,76.3792178203978
+ProstT5 · logistic,ProstT5,logistic,56,76.88980180082541
+ProstT5 · logistic,ProstT5,logistic,57,76.98021771402614
+ProstT5 · logistic,ProstT5,logistic,58,77.3401754062026
+ProstT5 · logistic,ProstT5,logistic,59,77.43059131940333
+ProstT5 · logistic,ProstT5,logistic,60,77.52100723260406
+ProstT5 · logistic,ProstT5,logistic,61,77.70183905900551
+ProstT5 · logistic,ProstT5,logistic,62,78.21242303943312
+ProstT5 · logistic,ProstT5,logistic,63,78.5361120086917
+ProstT5 · logistic,ProstT5,logistic,64,78.62652792189243
+ProstT5 · logistic,ProstT5,logistic,65,78.8598009779503
+ProstT5 · logistic,ProstT5,logistic,66,79.37038495837791
+ProstT5 · logistic,ProstT5,logistic,67,79.46080087157864
+ProstT5 · logistic,ProstT5,logistic,68,79.55121678477937
+ProstT5 · logistic,ProstT5,logistic,69,80.06180076520698
+ProstT5 · logistic,ProstT5,logistic,70,80.56461560024059
+ProstT5 · logistic,ProstT5,logistic,71,80.65503151344132
+ProstT5 · logistic,ProstT5,logistic,72,81.25603140706966
+ProstT5 · logistic,ProstT5,logistic,73,81.34644732027039
+ProstT5 · logistic,ProstT5,logistic,74,81.73448228109015
+ProstT5 · logistic,ProstT5,logistic,75,81.82489819429088
+ProstT5 · logistic,ProstT5,logistic,76,82.18485588646735
+ProstT5 · logistic,ProstT5,logistic,77,82.27527179966808
+ProstT5 · logistic,ProstT5,logistic,78,82.3656877128688
+ProstT5 · logistic,ProstT5,logistic,79,82.45610362606953
+ProstT5 · logistic,ProstT5,logistic,80,82.54651953927026
+ProstT5 · logistic,ProstT5,logistic,81,82.636935452471
+ProstT5 · logistic,ProstT5,logistic,82,83.1475194328986
+ProstT5 · logistic,ProstT5,logistic,83,83.23793534609933
+ProstT5 · logistic,ProstT5,logistic,84,83.32835125930006
+ProstT5 · logistic,ProstT5,logistic,85,83.4187671725008
+ProstT5 · logistic,ProstT5,logistic,86,84.07220829578554
+ProstT5 · logistic,ProstT5,logistic,87,84.16262420898627
+ProstT5 · logistic,ProstT5,logistic,88,84.253040122187
+ProstT5 · logistic,ProstT5,logistic,89,84.34345603538773
+ProstT5 · logistic,ProstT5,logistic,90,84.43387194858846
+ProstT5 · logistic,ProstT5,logistic,92,84.52428786178919
+ProstT5 · logistic,ProstT5,logistic,93,84.79382964076493
+ProstT5 · logistic,ProstT5,logistic,95,85.29664447579853
+ProstT5 · logistic,ProstT5,logistic,97,85.71681254302543
+ProstT5 · logistic,ProstT5,logistic,98,85.98635432200116
+ProstT5 · logistic,ProstT5,logistic,99,86.07677023520189
+ProstT5 · logistic,ProstT5,logistic,100,86.16718614840262
+ProstT5 · logistic,ProstT5,logistic,102,86.58735421562952
+ProstT5 · logistic,ProstT5,logistic,104,86.67777012883025
+ProstT5 · logistic,ProstT5,logistic,106,87.51810626328403
+ProstT5 · logistic,ProstT5,logistic,108,87.66096340614116
+ProstT5 · logistic,ProstT5,logistic,109,87.9305051851169
+ProstT5 · logistic,ProstT5,logistic,111,88.07336232797404
+ProstT5 · logistic,ProstT5,logistic,115,88.34290410694977
+ProstT5 · logistic,ProstT5,logistic,116,88.61244588592551
+ProstT5 · logistic,ProstT5,logistic,117,88.88198766490125
+ProstT5 · logistic,ProstT5,logistic,118,89.71455465396102
+ProstT5 · logistic,ProstT5,logistic,119,90.40426450016365
+ProstT5 · logistic,ProstT5,logistic,120,90.82443256739055
+ProstT5 · logistic,ProstT5,logistic,121,91.09397434636628
+ProstT5 · logistic,ProstT5,logistic,122,91.50637326819917
+ProstT5 · logistic,ProstT5,logistic,124,91.7759150471749
+ProstT5 · logistic,ProstT5,logistic,126,92.13587273935137
+ProstT5 · logistic,ProstT5,logistic,127,92.4054145183271
+ProstT5 · logistic,ProstT5,logistic,130,92.54827166118424
+ProstT5 · logistic,ProstT5,logistic,133,92.90822935336071
+ProstT5 · logistic,ProstT5,logistic,139,93.17777113233645
+ProstT5 · logistic,ProstT5,logistic,146,93.44731291131218
+ProstT5 · logistic,ProstT5,logistic,151,93.59017005416932
+ProstT5 · logistic,ProstT5,logistic,159,93.68058596737005
+ProstT5 · logistic,ProstT5,logistic,161,93.95012774634579
+ProstT5 · logistic,ProstT5,logistic,170,94.36252666817867
+ProstT5 · logistic,ProstT5,logistic,178,94.4529425813794
+ProstT5 · logistic,ProstT5,logistic,179,94.72248436035514
+ProstT5 · logistic,ProstT5,logistic,190,94.81290027355587
+ProstT5 · logistic,ProstT5,logistic,221,94.95575741641301
+ProstT5 · logistic,ProstT5,logistic,224,95.09861455927015
+ProstT5 · logistic,ProstT5,logistic,227,95.24147170212728
+ProstT5 · logistic,ProstT5,logistic,231,95.33188761532801
+ProstT5 · logistic,ProstT5,logistic,282,95.47474475818515
+ProstT5 · logistic,ProstT5,logistic,323,95.61760190104229
+ProstT5 · logistic,ProstT5,logistic,337,95.76045904389943
+ProstT5 · logistic,ProstT5,logistic,338,95.90331618675657
+ProstT5 · logistic,ProstT5,logistic,342,96.04617332961371
+ProstT5 · logistic,ProstT5,logistic,352,96.18903047247085
+ProstT5 · logistic,ProstT5,logistic,368,96.27944638567158
+ProstT5 · logistic,ProstT5,logistic,369,96.3698622988723
+ProstT5 · logistic,ProstT5,logistic,382,96.46027821207304
+ProstT5 · logistic,ProstT5,logistic,393,96.60313535493017
+ProstT5 · logistic,ProstT5,logistic,428,96.74599249778731
+ProstT5 · logistic,ProstT5,logistic,443,96.88884964064445
+ProstT5 · logistic,ProstT5,logistic,520,97.17456392635874
+ProstT5 · logistic,ProstT5,logistic,565,97.31742106921588
+ProstT5 · logistic,ProstT5,logistic,570,97.46027821207302
+ProstT5 · logistic,ProstT5,logistic,580,97.55069412527375
+ProstT5 · logistic,ProstT5,logistic,635,97.64111003847448
+ProstT5 · logistic,ProstT5,logistic,727,97.78396718133162
+ProstT5 · logistic,ProstT5,logistic,754,97.92682432418876
+ProstT5 · logistic,ProstT5,logistic,1497,98.0696814670459
+ProstT5 · logistic,ProstT5,logistic,1679,98.33922324602163
+ProstT5 · logistic,ProstT5,logistic,1911,98.48208038887877
+ProstT5 · logistic,ProstT5,logistic,3884,98.62493753173591
+ProstT5 · logistic,ProstT5,logistic,5341,98.89447931071165
+ProstT5 · logistic,ProstT5,logistic,11878,99.03733645356878
+ProstT5 · logistic,ProstT5,logistic,14571,99.12775236676951
+ProstT5 · logistic,ProstT5,logistic,14884,99.21816827997024
+ProstT5 · logistic,ProstT5,logistic,19383,99.30858419317097
+ProstT5 · logistic,ProstT5,logistic,27438,99.3990001063717
+ProstT5 · logistic,ProstT5,logistic,28128,99.48941601957243
+ProstT5 · logistic,ProstT5,logistic,32696,99.90958408679933
+ProstT5 · logistic,ProstT5,logistic,95840,100.00000000000006
+ProstT5 · logistic,ProstT5,logistic,96338,100.00000000000006
+ProstT5 · cosine,ProstT5,top1,1,1.465941123284757
+ProstT5 · cosine,ProstT5,top1,2,4.057932666737582
+ProstT5 · cosine,ProstT5,top1,3,6.251102612585846
+ProstT5 · cosine,ProstT5,top1,4,9.394715666711905
+ProstT5 · cosine,ProstT5,top1,5,11.673578073743684
+ProstT5 · cosine,ProstT5,top1,6,14.983627093351526
+ProstT5 · cosine,ProstT5,top1,7,18.71537151525822
+ProstT5 · cosine,ProstT5,top1,8,21.810303027802128
+ProstT5 · cosine,ProstT5,top1,9,25.09109120514203
+ProstT5 · cosine,ProstT5,top1,10,28.33421517886945
+ProstT5 · cosine,ProstT5,top1,11,31.392827416868098
+ProstT5 · cosine,ProstT5,top1,12,35.06556116553998
+ProstT5 · cosine,ProstT5,top1,13,37.37417340353863
+ProstT5 · cosine,ProstT5,top1,14,39.942740485543844
+ProstT5 · cosine,ProstT5,top1,15,41.46224096360499
+ProstT5 · cosine,ProstT5,top1,16,44.01954957345101
+ProstT5 · cosine,ProstT5,top1,17,44.927800804978105
+ProstT5 · cosine,ProstT5,top1,18,46.56193593000149
+ProstT5 · cosine,ProstT5,top1,19,47.72480668720878
+ProstT5 · cosine,ProstT5,top1,20,48.96613804408465
+ProstT5 · cosine,ProstT5,top1,21,50.01098745482232
+ProstT5 · cosine,ProstT5,top1,22,51.25159094525698
+ProstT5 · cosine,ProstT5,top1,23,52.82329151878503
+ProstT5 · cosine,ProstT5,top1,24,53.6135214038425
+ProstT5 · cosine,ProstT5,top1,25,54.165142914515734
+ProstT5 · cosine,ProstT5,top1,26,55.15724061566516
+ProstT5 · cosine,ProstT5,top1,27,56.09991457854895
+ProstT5 · cosine,ProstT5,top1,28,56.98056037680714
+ProstT5 · cosine,ProstT5,top1,29,57.98375519467318
+ProstT5 · cosine,ProstT5,top1,30,58.74590781108734
+ProstT5 · cosine,ProstT5,top1,31,59.62957110073632
+ProstT5 · cosine,ProstT5,top1,32,60.460793160728876
+ProstT5 · cosine,ProstT5,top1,33,61.02247344174569
+ProstT5 · cosine,ProstT5,top1,34,61.44129657990536
+ProstT5 · cosine,ProstT5,top1,35,61.769703804864314
+ProstT5 · cosine,ProstT5,top1,36,62.35407548457068
+ProstT5 · cosine,ProstT5,top1,37,62.7878208760259
+ProstT5 · cosine,ProstT5,top1,38,62.95202448850537
+ProstT5 · cosine,ProstT5,top1,39,63.37219255573226
+ProstT5 · cosine,ProstT5,top1,40,63.462608468932984
+ProstT5 · cosine,ProstT5,top1,41,63.71722799461318
+ProstT5 · cosine,ProstT5,top1,42,64.07718568678965
+ProstT5 · cosine,ProstT5,top1,43,64.48958460862254
+ProstT5 · cosine,ProstT5,top1,44,64.90198353045542
+ProstT5 · cosine,ProstT5,top1,45,65.55542465374018
+ProstT5 · cosine,ProstT5,top1,46,65.96952953619949
+ProstT5 · cosine,ProstT5,top1,47,66.05994544940022
+ProstT5 · cosine,ProstT5,top1,48,66.41990314157668
+ProstT5 · cosine,ProstT5,top1,49,66.56276028443382
+ProstT5 · cosine,ProstT5,top1,51,66.97515920626671
+ProstT5 · cosine,ProstT5,top1,52,67.15599103266815
+ProstT5 · cosine,ProstT5,top1,54,67.24640694586888
+ProstT5 · cosine,ProstT5,top1,55,67.80943215595292
+ProstT5 · cosine,ProstT5,top1,56,67.89984806915365
+ProstT5 · cosine,ProstT5,top1,57,68.25980576133011
+ProstT5 · cosine,ProstT5,top1,58,68.61976345350658
+ProstT5 · cosine,ProstT5,top1,60,68.80059527990802
+ProstT5 · cosine,ProstT5,top1,61,69.21299420174091
+ProstT5 · cosine,ProstT5,top1,62,69.30341011494164
+ProstT5 · cosine,ProstT5,top1,63,69.6633678071181
+ProstT5 · cosine,ProstT5,top1,64,70.02332549929457
+ProstT5 · cosine,ProstT5,top1,65,70.1137414124953
+ProstT5 · cosine,ProstT5,top1,67,70.47369910467177
+ProstT5 · cosine,ProstT5,top1,68,70.7432408836475
+ProstT5 · cosine,ProstT5,top1,69,71.10319857582397
+ProstT5 · cosine,ProstT5,top1,70,71.42688754508255
+ProstT5 · cosine,ProstT5,top1,71,71.66016060114042
+ProstT5 · cosine,ProstT5,top1,72,71.92970238011615
+ProstT5 · cosine,ProstT5,top1,73,72.28966007229262
+ProstT5 · cosine,ProstT5,top1,75,72.38007598549335
+ProstT5 · cosine,ProstT5,top1,77,72.47049189869408
+ProstT5 · cosine,ProstT5,top1,79,72.56090781189481
+ProstT5 · cosine,ProstT5,top1,81,72.65132372509554
+ProstT5 · cosine,ProstT5,top1,83,72.83215555149698
+ProstT5 · cosine,ProstT5,top1,84,73.3427395319246
+ProstT5 · cosine,ProstT5,top1,85,73.52357135832604
+ProstT5 · cosine,ProstT5,top1,86,74.06265491627752
+ProstT5 · cosine,ProstT5,top1,87,74.33219669525326
+ProstT5 · cosine,ProstT5,top1,88,74.601738474229
+ProstT5 · cosine,ProstT5,top1,89,74.78257030063044
+ProstT5 · cosine,ProstT5,top1,91,75.05211207960618
+ProstT5 · cosine,ProstT5,top1,92,75.23294390600762
+ProstT5 · cosine,ProstT5,top1,93,75.68331751138481
+ProstT5 · cosine,ProstT5,top1,94,75.77373342458554
+ProstT5 · cosine,ProstT5,top1,95,75.86414933778627
+ProstT5 · cosine,ProstT5,top1,96,76.04498116418772
+ProstT5 · cosine,ProstT5,top1,97,76.13539707738845
+ProstT5 · cosine,ProstT5,top1,98,76.58577068276564
+ProstT5 · cosine,ProstT5,top1,99,76.67618659596637
+ProstT5 · cosine,ProstT5,top1,100,77.87648042259661
+ProstT5 · cosine,ProstT5,top1,101,78.23643811477308
+ProstT5 · cosine,ProstT5,top1,102,78.32685402797381
+ProstT5 · cosine,ProstT5,top1,103,79.19739570057789
+ProstT5 · cosine,ProstT5,top1,104,79.28781161377862
+ProstT5 · cosine,ProstT5,top1,105,79.79839559420623
+ProstT5 · cosine,ProstT5,top1,106,80.39939548783457
+ProstT5 · cosine,ProstT5,top1,109,80.84976909321176
+ProstT5 · cosine,ProstT5,top1,110,81.1193108721875
+ProstT5 · cosine,ProstT5,top1,111,81.47926856436396
+ProstT5 · cosine,ProstT5,top1,112,82.25939432376732
+ProstT5 · cosine,ProstT5,top1,113,82.34981023696805
+ProstT5 · cosine,ProstT5,top1,115,82.5306420633695
+ProstT5 · cosine,ProstT5,top1,116,82.80018384234523
+ProstT5 · cosine,ProstT5,top1,117,83.1601415345217
+ProstT5 · cosine,ProstT5,top1,118,83.52009922669816
+ProstT5 · cosine,ProstT5,top1,119,83.97047283207536
+ProstT5 · cosine,ProstT5,top1,120,84.42084643745255
+ProstT5 · cosine,ProstT5,top1,122,84.51126235065328
+ProstT5 · cosine,ProstT5,top1,123,84.60167826385401
+ProstT5 · cosine,ProstT5,top1,124,84.87122004282975
+ProstT5 · cosine,ProstT5,top1,125,85.14076182180548
+ProstT5 · cosine,ProstT5,top1,127,85.28361896466262
+ProstT5 · cosine,ProstT5,top1,129,85.37403487786335
+ProstT5 · cosine,ProstT5,top1,130,85.46445079106408
+ProstT5 · cosine,ProstT5,top1,131,85.73399257003982
+ProstT5 · cosine,ProstT5,top1,132,85.82440848324055
+ProstT5 · cosine,ProstT5,top1,134,85.91482439644128
+ProstT5 · cosine,ProstT5,top1,137,86.005240309642
+ProstT5 · cosine,ProstT5,top1,138,86.14809745249914
+ProstT5 · cosine,ProstT5,top1,139,86.47178642175773
+ProstT5 · cosine,ProstT5,top1,140,86.56220233495846
+ProstT5 · cosine,ProstT5,top1,142,86.65261824815919
+ProstT5 · cosine,ProstT5,top1,144,86.74303416135992
+ProstT5 · cosine,ProstT5,top1,145,86.83345007456064
+ProstT5 · cosine,ProstT5,top1,146,86.92386598776137
+ProstT5 · cosine,ProstT5,top1,149,87.0142819009621
+ProstT5 · cosine,ProstT5,top1,150,87.10469781416283
+ProstT5 · cosine,ProstT5,top1,152,87.37423959313857
+ProstT5 · cosine,ProstT5,top1,153,87.4646555063393
+ProstT5 · cosine,ProstT5,top1,156,87.55507141954003
+ProstT5 · cosine,ProstT5,top1,158,87.91502911171649
+ProstT5 · cosine,ProstT5,top1,159,88.00544502491722
+ProstT5 · cosine,ProstT5,top1,160,88.09586093811795
+ProstT5 · cosine,ProstT5,top1,161,88.18627685131868
+ProstT5 · cosine,ProstT5,top1,164,88.45581863029442
+ProstT5 · cosine,ProstT5,top1,166,88.54623454349515
+ProstT5 · cosine,ProstT5,top1,167,88.63665045669588
+ProstT5 · cosine,ProstT5,top1,168,88.77950759955301
+ProstT5 · cosine,ProstT5,top1,169,88.86992351275374
+ProstT5 · cosine,ProstT5,top1,170,88.96033942595447
+ProstT5 · cosine,ProstT5,top1,171,89.0507553391552
+ProstT5 · cosine,ProstT5,top1,174,89.14117125235593
+ProstT5 · cosine,ProstT5,top1,175,89.32200307875738
+ProstT5 · cosine,ProstT5,top1,177,89.4124189919581
+ProstT5 · cosine,ProstT5,top1,179,89.50283490515883
+ProstT5 · cosine,ProstT5,top1,182,89.64569204801597
+ProstT5 · cosine,ProstT5,top1,183,89.7361079612167
+ProstT5 · cosine,ProstT5,top1,184,89.82652387441743
+ProstT5 · cosine,ProstT5,top1,185,89.91693978761816
+ProstT5 · cosine,ProstT5,top1,186,90.00735570081889
+ProstT5 · cosine,ProstT5,top1,187,90.09777161401962
+ProstT5 · cosine,ProstT5,top1,188,90.18818752722035
+ProstT5 · cosine,ProstT5,top1,189,90.27860344042108
+ProstT5 · cosine,ProstT5,top1,190,90.42146058327822
+ProstT5 · cosine,ProstT5,top1,192,90.65473363933609
+ProstT5 · cosine,ProstT5,top1,193,90.74514955253682
+ProstT5 · cosine,ProstT5,top1,195,90.83556546573755
+ProstT5 · cosine,ProstT5,top1,196,90.92598137893827
+ProstT5 · cosine,ProstT5,top1,197,91.016397292139
+ProstT5 · cosine,ProstT5,top1,198,91.10681320533973
+ProstT5 · cosine,ProstT5,top1,199,91.19722911854046
+ProstT5 · cosine,ProstT5,top1,200,91.28764503174119
+ProstT5 · cosine,ProstT5,top1,202,91.43050217459833
+ProstT5 · cosine,ProstT5,top1,203,91.52091808779906
+ProstT5 · cosine,ProstT5,top1,206,91.75419114385693
+ProstT5 · cosine,ProstT5,top1,225,91.89704828671407
+ProstT5 · cosine,ProstT5,top1,228,92.31721635394096
+ProstT5 · cosine,ProstT5,top1,229,92.4076322671417
+ProstT5 · cosine,ProstT5,top1,245,92.49804818034242
+ProstT5 · cosine,ProstT5,top1,249,92.58846409354315
+ProstT5 · cosine,ProstT5,top1,252,92.67888000674388
+ProstT5 · cosine,ProstT5,top1,254,92.82173714960102
+ProstT5 · cosine,ProstT5,top1,263,92.91215306280175
+ProstT5 · cosine,ProstT5,top1,264,93.00256897600248
+ProstT5 · cosine,ProstT5,top1,266,93.09298488920321
+ProstT5 · cosine,ProstT5,top1,269,93.23584203206035
+ProstT5 · cosine,ProstT5,top1,311,93.37869917491749
+ProstT5 · cosine,ProstT5,top1,332,93.46911508811822
+ProstT5 · cosine,ProstT5,top1,341,93.61197223097535
+ProstT5 · cosine,ProstT5,top1,343,93.7548293738325
+ProstT5 · cosine,ProstT5,top1,347,93.84524528703322
+ProstT5 · cosine,ProstT5,top1,359,93.98810242989036
+ProstT5 · cosine,ProstT5,top1,362,94.1309595727475
+ProstT5 · cosine,ProstT5,top1,372,94.40050135172324
+ProstT5 · cosine,ProstT5,top1,417,94.54335849458037
+ProstT5 · cosine,ProstT5,top1,527,94.6337744077811
+ProstT5 · cosine,ProstT5,top1,538,94.90331618675684
+ProstT5 · cosine,ProstT5,top1,552,95.04617332961398
+ProstT5 · cosine,ProstT5,top1,625,95.18903047247112
+ProstT5 · cosine,ProstT5,top1,1056,95.33188761532826
+ProstT5 · cosine,ProstT5,top1,1082,95.4747447581854
+ProstT5 · cosine,ProstT5,top1,1235,95.61760190104253
+ProstT5 · cosine,ProstT5,top1,1253,95.76045904389967
+ProstT5 · cosine,ProstT5,top1,1322,95.90331618675681
+ProstT5 · cosine,ProstT5,top1,2070,96.04617332961395
+ProstT5 · cosine,ProstT5,top1,2113,96.18903047247109
+ProstT5 · cosine,ProstT5,top1,2141,96.33188761532823
+ProstT5 · cosine,ProstT5,top1,2408,96.47474475818537
+ProstT5 · cosine,ProstT5,top1,2476,96.7442865371611
+ProstT5 · cosine,ProstT5,top1,2586,96.83470245036183
+ProstT5 · cosine,ProstT5,top1,2836,96.97755959321897
+ProstT5 · cosine,ProstT5,top1,2985,97.12041673607611
+ProstT5 · cosine,ProstT5,top1,3222,97.26327387893325
+ProstT5 · cosine,ProstT5,top1,4122,97.40613102179039
+ProstT5 · cosine,ProstT5,top1,6442,97.54898816464753
+ProstT5 · cosine,ProstT5,top1,7265,97.81852994362326
+ProstT5 · cosine,ProstT5,top1,7334,97.90894585682399
+ProstT5 · cosine,ProstT5,top1,9300,98.05180299968113
+ProstT5 · cosine,ProstT5,top1,11568,98.19466014253827
+ProstT5 · cosine,ProstT5,top1,13429,98.3375172853954
+ProstT5 · cosine,ProstT5,top1,16746,98.48037442825255
+ProstT5 · cosine,ProstT5,top1,19681,98.62323157110968
+ProstT5 · cosine,ProstT5,top1,24032,99.04339963833658
+ProstT5 · cosine,ProstT5,top1,30910,99.13381555153731
+ProstT5 · cosine,ProstT5,top1,36952,99.22423146473804
+ProstT5 · cosine,ProstT5,top1,38283,99.31464737793877
+ProstT5 · cosine,ProstT5,top1,44628,99.4050632911395
+ProstT5 · cosine,ProstT5,top1,47414,99.49547920434023
+ProstT5 · cosine,ProstT5,top1,57554,99.63833634719737
+ProstT5 · cosine,ProstT5,top1,58456,99.7287522603981
+ProstT5 · cosine,ProstT5,top1,59178,99.81916817359883
+ProstT5 · cosine,ProstT5,top1,61875,99.90958408679955
+ProstT5 · cosine,ProstT5,top1,94436,100.00000000000028
+ProstT5 · cosine,ProstT5,top1,96338,100.00000000000028
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,1,5.584590149937906
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,2,9.970541882244609
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,3,14.057057802490638
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,4,19.569059954965407
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,5,23.64796808526001
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,6,27.304227940816013
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,7,30.455972197028828
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,8,33.51730054004092
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,9,37.11423924243029
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,10,40.05486455739572
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,11,44.352379521519445
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,12,47.4178434810423
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,13,50.04299260553154
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,14,53.359051278039026
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,15,55.99487103918101
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,16,59.30330476841255
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,17,61.54698837566041
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,18,64.20611659811796
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,19,66.49917339200407
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,20,67.83765146110163
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,21,68.75928943429491
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,22,69.933563890913
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,23,70.33104055945034
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,24,71.09458865655911
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,25,72.23611294414407
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,26,73.09541227277992
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,27,73.47154247169493
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,28,74.30949533070846
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,29,75.59840443428878
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,30,76.50983840988688
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,31,77.39992591586265
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,32,77.65454544154285
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,33,78.05202211008019
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,34,78.30664163576039
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,35,78.817225616188
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,36,79.3200404512216
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,37,80.99159864566793
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,38,81.3515563378444
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,39,81.71151403002087
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,40,81.8019299432216
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,41,81.89234585642232
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,42,82.67247161582569
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,43,82.85330344222713
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,44,83.2132611344036
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,45,83.66363473978079
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,46,83.89690779583866
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,47,83.98732370903939
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,48,84.49013854407299
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,49,84.58055445727372
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,50,84.67097037047445
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,51,84.8518021968759
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,52,84.94221811007662
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,53,85.03263402327735
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,54,85.66213349442955
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,55,86.16494832946316
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,56,86.25536424266389
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,57,86.34578015586462
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,58,86.6694691251232
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,59,86.75988503832393
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,60,87.1198427305004
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,61,87.622657565534
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,62,87.98261525771046
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,63,88.21588831376833
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,64,88.4491613698262
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,65,88.62999319622764
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,66,89.13280803126125
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,67,89.49276572343771
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,68,89.58318163663844
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,69,89.67359754983917
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,70,89.90687060589704
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,71,89.99728651909777
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,72,90.0877024322985
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,73,90.17811834549923
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,74,90.26853425869996
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,75,90.4493660851014
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,76,90.80932377727787
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,77,90.8997396904786
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,78,90.99015560367933
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,79,91.50073958410694
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,80,91.59115549730767
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,81,91.6815714105084
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,82,91.77198732370913
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,83,91.86240323690986
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,84,92.13194501588559
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,85,92.22236092908632
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,87,92.31277684228705
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,88,92.67273453446352
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,89,92.76315044766424
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,90,92.99642350372211
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,91,93.08683941692284
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,92,93.17725533012357
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,94,93.2676712433243
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,103,93.6878393105512
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,106,93.95738108952693
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,107,94.22692286850267
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,108,94.3173387817034
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,112,94.40775469490413
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,114,94.55061183776127
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,115,94.641027750962
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,117,94.73144366416273
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,119,94.82185957736345
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,124,95.09140135633919
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,168,95.51156942356609
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,170,95.60198533676682
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,175,96.02215340399371
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,176,96.11256931719444
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,177,96.38211109617018
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,188,96.65165287514591
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,246,97.0640517969788
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,283,97.33359357595454
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,288,97.47645071881168
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,349,97.61930786166882
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,419,97.76216500452595
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,430,97.85258091772668
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,501,98.12212269670242
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,1150,98.39166447567816
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,1331,98.5345216185353
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,1751,98.67737876139243
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,3232,98.76779467459316
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,3346,99.18796274182006
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,6008,99.27837865502079
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,10121,99.36879456822152
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,12446,99.45921048142225
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,31213,99.72875226039798
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,34863,99.81916817359871
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,39989,99.90958408679944
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,95860,100.00000000000017
+ProtT5 · logistic,ProtT5_XL_encoder,logistic,96338,100.00000000000017
+ESM-C · logistic,ESM-C_6B,logistic,1,6.406676059773538
+ESM-C · logistic,ESM-C_6B,logistic,2,11.413008266400041
+ESM-C · logistic,ESM-C_6B,logistic,3,16.36213043604238
+ESM-C · logistic,ESM-C_6B,logistic,4,20.871716188719706
+ESM-C · logistic,ESM-C_6B,logistic,5,24.81050758591899
+ESM-C · logistic,ESM-C_6B,logistic,6,29.154350043304174
+ESM-C · logistic,ESM-C_6B,logistic,7,32.982272176801835
+ESM-C · logistic,ESM-C_6B,logistic,8,35.641450950886764
+ESM-C · logistic,ESM-C_6B,logistic,9,38.36892075048149
+ESM-C · logistic,ESM-C_6B,logistic,10,41.69263776456779
+ESM-C · logistic,ESM-C_6B,logistic,11,44.10172468611074
+ESM-C · logistic,ESM-C_6B,logistic,12,47.1606192020552
+ESM-C · logistic,ESM-C_6B,logistic,13,49.68560412293196
+ESM-C · logistic,ESM-C_6B,logistic,14,52.905374280033286
+ESM-C · logistic,ESM-C_6B,logistic,15,55.35262646768268
+ESM-C · logistic,ESM-C_6B,logistic,16,57.93139754728308
+ESM-C · logistic,ESM-C_6B,logistic,17,59.87089266333351
+ESM-C · logistic,ESM-C_6B,logistic,18,60.771184166904455
+ESM-C · logistic,ESM-C_6B,logistic,19,62.664918300692044
+ESM-C · logistic,ESM-C_6B,logistic,20,64.44658346896239
+ESM-C · logistic,ESM-C_6B,logistic,21,65.92657375184987
+ESM-C · logistic,ESM-C_6B,logistic,22,66.8709031237327
+ESM-C · logistic,ESM-C_6B,logistic,23,68.16638167089141
+ESM-C · logistic,ESM-C_6B,logistic,24,69.58736128054409
+ESM-C · logistic,ESM-C_6B,logistic,25,69.9634914794591
+ESM-C · logistic,ESM-C_6B,logistic,26,71.44815466273641
+ESM-C · logistic,ESM-C_6B,logistic,27,73.34571783034058
+ESM-C · logistic,ESM-C_6B,logistic,28,74.25243355023831
+ESM-C · logistic,ESM-C_6B,logistic,29,75.52413180070705
+ESM-C · logistic,ESM-C_6B,logistic,30,75.92160846924439
+ESM-C · logistic,ESM-C_6B,logistic,31,76.60479942349602
+ESM-C · logistic,ESM-C_6B,logistic,32,77.29316434063144
+ESM-C · logistic,ESM-C_6B,logistic,33,77.69064100916877
+ESM-C · logistic,ESM-C_6B,logistic,34,78.25889073376398
+ESM-C · logistic,ESM-C_6B,logistic,35,79.15689261238535
+ESM-C · logistic,ESM-C_6B,logistic,36,79.39016566844322
+ESM-C · logistic,ESM-C_6B,logistic,37,80.07853058557863
+ESM-C · logistic,ESM-C_6B,logistic,38,80.16894649877936
+ESM-C · logistic,ESM-C_6B,logistic,39,80.42356602445956
+ESM-C · logistic,ESM-C_6B,logistic,40,80.96389983585405
+ESM-C · logistic,ESM-C_6B,logistic,41,81.05431574905478
+ESM-C · logistic,ESM-C_6B,logistic,42,81.14473166225551
+ESM-C · logistic,ESM-C_6B,logistic,43,81.37800471831338
+ESM-C · logistic,ESM-C_6B,logistic,44,81.4684206315141
+ESM-C · logistic,ESM-C_6B,logistic,45,81.82837832369057
+ESM-C · logistic,ESM-C_6B,logistic,46,82.08299784937077
+ESM-C · logistic,ESM-C_6B,logistic,47,82.31627090542864
+ESM-C · logistic,ESM-C_6B,logistic,48,82.57089043110884
+ESM-C · logistic,ESM-C_6B,logistic,49,82.9308481232853
+ESM-C · logistic,ESM-C_6B,logistic,50,83.4336629583189
+ESM-C · logistic,ESM-C_6B,logistic,51,83.52407887151963
+ESM-C · logistic,ESM-C_6B,logistic,52,83.61449478472036
+ESM-C · logistic,ESM-C_6B,logistic,53,83.7049106979211
+ESM-C · logistic,ESM-C_6B,logistic,54,84.06486839009756
+ESM-C · logistic,ESM-C_6B,logistic,55,84.245700216499
+ESM-C · logistic,ESM-C_6B,logistic,56,84.33611612969973
+ESM-C · logistic,ESM-C_6B,logistic,57,84.42653204290046
+ESM-C · logistic,ESM-C_6B,logistic,58,84.51694795610119
+ESM-C · logistic,ESM-C_6B,logistic,59,84.60736386930192
+ESM-C · logistic,ESM-C_6B,logistic,60,84.78819569570337
+ESM-C · logistic,ESM-C_6B,logistic,61,84.8786116089041
+ESM-C · logistic,ESM-C_6B,logistic,62,84.96902752210482
+ESM-C · logistic,ESM-C_6B,logistic,63,85.05944343530555
+ESM-C · logistic,ESM-C_6B,logistic,64,85.14985934850628
+ESM-C · logistic,ESM-C_6B,logistic,65,85.24027526170701
+ESM-C · logistic,ESM-C_6B,logistic,66,85.33069117490774
+ESM-C · logistic,ESM-C_6B,logistic,67,85.42110708810847
+ESM-C · logistic,ESM-C_6B,logistic,68,85.5115230013092
+ESM-C · logistic,ESM-C_6B,logistic,69,85.60193891450993
+ESM-C · logistic,ESM-C_6B,logistic,70,85.85655844019013
+ESM-C · logistic,ESM-C_6B,logistic,71,85.94697435339086
+ESM-C · logistic,ESM-C_6B,logistic,72,86.03739026659159
+ESM-C · logistic,ESM-C_6B,logistic,73,86.12780617979232
+ESM-C · logistic,ESM-C_6B,logistic,74,86.21822209299305
+ESM-C · logistic,ESM-C_6B,logistic,75,86.30863800619377
+ESM-C · logistic,ESM-C_6B,logistic,76,86.3990539193945
+ESM-C · logistic,ESM-C_6B,logistic,77,86.48946983259523
+ESM-C · logistic,ESM-C_6B,logistic,78,86.57988574579596
+ESM-C · logistic,ESM-C_6B,logistic,79,86.67030165899669
+ESM-C · logistic,ESM-C_6B,logistic,80,87.03025935117316
+ESM-C · logistic,ESM-C_6B,logistic,81,87.12067526437389
+ESM-C · logistic,ESM-C_6B,logistic,82,87.21109117757462
+ESM-C · logistic,ESM-C_6B,logistic,83,87.30150709077535
+ESM-C · logistic,ESM-C_6B,logistic,84,87.39192300397607
+ESM-C · logistic,ESM-C_6B,logistic,85,87.4823389171768
+ESM-C · logistic,ESM-C_6B,logistic,86,87.57275483037753
+ESM-C · logistic,ESM-C_6B,logistic,88,87.66317074357826
+ESM-C · logistic,ESM-C_6B,logistic,89,87.75358665677899
+ESM-C · logistic,ESM-C_6B,logistic,90,87.84400256997972
+ESM-C · logistic,ESM-C_6B,logistic,91,87.93441848318045
+ESM-C · logistic,ESM-C_6B,logistic,92,88.20396026215619
+ESM-C · logistic,ESM-C_6B,logistic,93,88.29437617535692
+ESM-C · logistic,ESM-C_6B,logistic,98,88.38479208855765
+ESM-C · logistic,ESM-C_6B,logistic,109,88.47520800175838
+ESM-C · logistic,ESM-C_6B,logistic,111,88.5656239149591
+ESM-C · logistic,ESM-C_6B,logistic,115,88.83516569393484
+ESM-C · logistic,ESM-C_6B,logistic,118,89.10470747291058
+ESM-C · logistic,ESM-C_6B,logistic,129,89.1951233861113
+ESM-C · logistic,ESM-C_6B,logistic,133,89.28553929931203
+ESM-C · logistic,ESM-C_6B,logistic,136,89.70570736653893
+ESM-C · logistic,ESM-C_6B,logistic,148,89.97524914551467
+ESM-C · logistic,ESM-C_6B,logistic,151,90.0656650587154
+ESM-C · logistic,ESM-C_6B,logistic,158,90.15608097191613
+ESM-C · logistic,ESM-C_6B,logistic,194,90.24649688511685
+ESM-C · logistic,ESM-C_6B,logistic,199,90.389354027974
+ESM-C · logistic,ESM-C_6B,logistic,209,90.80952209520089
+ESM-C · logistic,ESM-C_6B,logistic,216,90.89993800840162
+ESM-C · logistic,ESM-C_6B,logistic,219,91.32010607562852
+ESM-C · logistic,ESM-C_6B,logistic,229,91.41052198882925
+ESM-C · logistic,ESM-C_6B,logistic,235,91.68006376780498
+ESM-C · logistic,ESM-C_6B,logistic,256,91.77047968100571
+ESM-C · logistic,ESM-C_6B,logistic,268,91.91333682386285
+ESM-C · logistic,ESM-C_6B,logistic,279,92.13655110957714
+ESM-C · logistic,ESM-C_6B,logistic,310,92.55671917680404
+ESM-C · logistic,ESM-C_6B,logistic,319,92.69957631966118
+ESM-C · logistic,ESM-C_6B,logistic,467,92.96911809863691
+ESM-C · logistic,ESM-C_6B,logistic,533,93.05953401183764
+ESM-C · logistic,ESM-C_6B,logistic,536,93.32907579081338
+ESM-C · logistic,ESM-C_6B,logistic,547,93.74924385804027
+ESM-C · logistic,ESM-C_6B,logistic,602,94.01878563701601
+ESM-C · logistic,ESM-C_6B,logistic,722,94.4389537042429
+ESM-C · logistic,ESM-C_6B,logistic,1045,94.70849548321864
+ESM-C · logistic,ESM-C_6B,logistic,1083,94.85135262607578
+ESM-C · logistic,ESM-C_6B,logistic,1320,95.27152069330268
+ESM-C · logistic,ESM-C_6B,logistic,1355,95.3619366065034
+ESM-C · logistic,ESM-C_6B,logistic,2621,95.63147838547914
+ESM-C · logistic,ESM-C_6B,logistic,3290,95.90102016445488
+ESM-C · logistic,ESM-C_6B,logistic,3476,96.17056194343061
+ESM-C · logistic,ESM-C_6B,logistic,3635,96.44010372240635
+ESM-C · logistic,ESM-C_6B,logistic,3768,96.70964550138208
+ESM-C · logistic,ESM-C_6B,logistic,4232,96.97918728035782
+ESM-C · logistic,ESM-C_6B,logistic,4343,97.24872905933356
+ESM-C · logistic,ESM-C_6B,logistic,4443,97.3915862021907
+ESM-C · logistic,ESM-C_6B,logistic,4915,97.66112798116643
+ESM-C · logistic,ESM-C_6B,logistic,5226,97.93066976014217
+ESM-C · logistic,ESM-C_6B,logistic,5660,98.2002115391179
+ESM-C · logistic,ESM-C_6B,logistic,7370,98.46975331809364
+ESM-C · logistic,ESM-C_6B,logistic,11262,98.73929509706937
+ESM-C · logistic,ESM-C_6B,logistic,20233,98.8297110102701
+ESM-C · logistic,ESM-C_6B,logistic,20427,99.09925278924584
+ESM-C · logistic,ESM-C_6B,logistic,22112,99.36879456822157
+ESM-C · logistic,ESM-C_6B,logistic,36390,99.4592104814223
+ESM-C · logistic,ESM-C_6B,logistic,49933,99.54962639462303
+ESM-C · logistic,ESM-C_6B,logistic,50772,99.81916817359877
+ESM-C · logistic,ESM-C_6B,logistic,66892,99.9095840867995
+ESM-C · logistic,ESM-C_6B,logistic,92885,100.00000000000023
+ESM-C · logistic,ESM-C_6B,logistic,96338,100.00000000000023
+ESM-1b · logistic,ESM-1b_650M,logistic,1,3.1169351634149947
+ESM-1b · logistic,ESM-1b_650M,logistic,2,5.5263325648897705
+ESM-1b · logistic,ESM-1b_650M,logistic,3,8.14293310078287
+ESM-1b · logistic,ESM-1b_650M,logistic,4,11.87683919049942
+ESM-1b · logistic,ESM-1b_650M,logistic,5,16.052894033015722
+ESM-1b · logistic,ESM-1b_650M,logistic,6,20.45350809031353
+ESM-1b · logistic,ESM-1b_650M,logistic,7,23.87347350118325
+ESM-1b · logistic,ESM-1b_650M,logistic,8,27.88636307759311
+ESM-1b · logistic,ESM-1b_650M,logistic,9,30.734726487796635
+ESM-1b · logistic,ESM-1b_650M,logistic,10,33.815728738107495
+ESM-1b · logistic,ESM-1b_650M,logistic,11,35.754052354328316
+ESM-1b · logistic,ESM-1b_650M,logistic,12,38.41840509129703
+ESM-1b · logistic,ESM-1b_650M,logistic,13,41.33841180308134
+ESM-1b · logistic,ESM-1b_650M,logistic,14,44.08122513971863
+ESM-1b · logistic,ESM-1b_650M,logistic,15,46.56932427505151
+ESM-1b · logistic,ESM-1b_650M,logistic,16,49.23012505983261
+ESM-1b · logistic,ESM-1b_650M,logistic,17,50.351341224168266
+ESM-1b · logistic,ESM-1b_650M,logistic,18,51.68847436419861
+ESM-1b · logistic,ESM-1b_650M,logistic,19,53.98153115808473
+ESM-1b · logistic,ESM-1b_650M,logistic,20,55.99971085466873
+ESM-1b · logistic,ESM-1b_650M,logistic,21,57.83094498845632
+ESM-1b · logistic,ESM-1b_650M,logistic,22,59.27341629498293
+ESM-1b · logistic,ESM-1b_650M,logistic,23,60.3182657057206
+ESM-1b · logistic,ESM-1b_650M,logistic,24,61.468453282954535
+ESM-1b · logistic,ESM-1b_650M,logistic,25,62.52945907223977
+ESM-1b · logistic,ESM-1b_650M,logistic,26,63.60829277726259
+ESM-1b · logistic,ESM-1b_650M,logistic,27,64.74657559259177
+ESM-1b · logistic,ESM-1b_650M,logistic,28,65.29881416589102
+ESM-1b · logistic,ESM-1b_650M,logistic,29,66.2485294077276
+ESM-1b · logistic,ESM-1b_650M,logistic,30,67.7016421237874
+ESM-1b · logistic,ESM-1b_650M,logistic,31,68.4590764845012
+ESM-1b · logistic,ESM-1b_650M,logistic,32,69.26895207487142
+ESM-1b · logistic,ESM-1b_650M,logistic,33,69.44978390127287
+ESM-1b · logistic,ESM-1b_650M,logistic,34,70.33042969953107
+ESM-1b · logistic,ESM-1b_650M,logistic,35,70.4208456127318
+ESM-1b · logistic,ESM-1b_650M,logistic,36,71.11594132888818
+ESM-1b · logistic,ESM-1b_650M,logistic,37,71.6265253093158
+ESM-1b · logistic,ESM-1b_650M,logistic,38,72.27996643260055
+ESM-1b · logistic,ESM-1b_650M,logistic,39,72.37038234580127
+ESM-1b · logistic,ESM-1b_650M,logistic,40,72.87319718083488
+ESM-1b · logistic,ESM-1b_650M,logistic,41,73.52663830411963
+ESM-1b · logistic,ESM-1b_650M,logistic,42,73.97701190949682
+ESM-1b · logistic,ESM-1b_650M,logistic,43,74.06742782269755
+ESM-1b · logistic,ESM-1b_650M,logistic,44,74.15784373589828
+ESM-1b · logistic,ESM-1b_650M,logistic,45,74.81128485918303
+ESM-1b · logistic,ESM-1b_650M,logistic,46,75.91339362721855
+ESM-1b · logistic,ESM-1b_650M,logistic,47,76.00380954041928
+ESM-1b · logistic,ESM-1b_650M,logistic,48,76.63330901157148
+ESM-1b · logistic,ESM-1b_650M,logistic,49,76.95699798083007
+ESM-1b · logistic,ESM-1b_650M,logistic,50,77.45981281586367
+ESM-1b · logistic,ESM-1b_650M,logistic,51,77.97039679629128
+ESM-1b · logistic,ESM-1b_650M,logistic,52,78.47321163132489
+ESM-1b · logistic,ESM-1b_650M,logistic,53,78.56362754452562
+ESM-1b · logistic,ESM-1b_650M,logistic,54,78.65404345772635
+ESM-1b · logistic,ESM-1b_650M,logistic,55,78.83487528412779
+ESM-1b · logistic,ESM-1b_650M,logistic,56,79.37520909552228
+ESM-1b · logistic,ESM-1b_650M,logistic,57,80.17150736166418
+ESM-1b · logistic,ESM-1b_650M,logistic,58,80.42612688734438
+ESM-1b · logistic,ESM-1b_650M,logistic,59,80.51654280054511
+ESM-1b · logistic,ESM-1b_650M,logistic,60,80.87650049272158
+ESM-1b · logistic,ESM-1b_650M,logistic,61,80.9669164059223
+ESM-1b · logistic,ESM-1b_650M,logistic,62,81.05733231912303
+ESM-1b · logistic,ESM-1b_650M,logistic,63,81.14774823232376
+ESM-1b · logistic,ESM-1b_650M,logistic,64,81.2381641455245
+ESM-1b · logistic,ESM-1b_650M,logistic,65,81.32858005872522
+ESM-1b · logistic,ESM-1b_650M,logistic,66,81.41899597192595
+ESM-1b · logistic,ESM-1b_650M,logistic,67,81.50941188512668
+ESM-1b · logistic,ESM-1b_650M,logistic,68,81.59982779832741
+ESM-1b · logistic,ESM-1b_650M,logistic,69,81.95978549050388
+ESM-1b · logistic,ESM-1b_650M,logistic,70,82.31974318268034
+ESM-1b · logistic,ESM-1b_650M,logistic,71,82.41015909588107
+ESM-1b · logistic,ESM-1b_650M,logistic,72,82.82255801771396
+ESM-1b · logistic,ESM-1b_650M,logistic,73,83.18251570989042
+ESM-1b · logistic,ESM-1b_650M,logistic,74,83.27293162309115
+ESM-1b · logistic,ESM-1b_650M,logistic,75,83.36334753629188
+ESM-1b · logistic,ESM-1b_650M,logistic,76,83.45376344949261
+ESM-1b · logistic,ESM-1b_650M,logistic,77,84.37674635175311
+ESM-1b · logistic,ESM-1b_650M,logistic,78,84.46716226495384
+ESM-1b · logistic,ESM-1b_650M,logistic,79,84.55757817815457
+ESM-1b · logistic,ESM-1b_650M,logistic,80,84.91753587033104
+ESM-1b · logistic,ESM-1b_650M,logistic,81,85.68989248434039
+ESM-1b · logistic,ESM-1b_650M,logistic,82,85.92316554039826
+ESM-1b · logistic,ESM-1b_650M,logistic,83,86.01358145359899
+ESM-1b · logistic,ESM-1b_650M,logistic,84,86.24685450965686
+ESM-1b · logistic,ESM-1b_650M,logistic,85,86.60681220183332
+ESM-1b · logistic,ESM-1b_650M,logistic,86,87.11739618226093
+ESM-1b · logistic,ESM-1b_650M,logistic,87,87.3506692383188
+ESM-1b · logistic,ESM-1b_650M,logistic,89,87.86125321874641
+ESM-1b · logistic,ESM-1b_650M,logistic,90,87.95166913194714
+ESM-1b · logistic,ESM-1b_650M,logistic,91,88.04208504514787
+ESM-1b · logistic,ESM-1b_650M,logistic,92,88.1325009583486
+ESM-1b · logistic,ESM-1b_650M,logistic,93,88.27535810120574
+ESM-1b · logistic,ESM-1b_650M,logistic,95,88.6353157933822
+ESM-1b · logistic,ESM-1b_650M,logistic,97,88.72573170658293
+ESM-1b · logistic,ESM-1b_650M,logistic,100,88.81614761978366
+ESM-1b · logistic,ESM-1b_650M,logistic,101,89.37140368447369
+ESM-1b · logistic,ESM-1b_650M,logistic,102,89.79157175170059
+ESM-1b · logistic,ESM-1b_650M,logistic,104,90.48128159790322
+ESM-1b · logistic,ESM-1b_650M,logistic,106,90.71455465396109
+ESM-1b · logistic,ESM-1b_650M,logistic,107,90.85741179681823
+ESM-1b · logistic,ESM-1b_650M,logistic,111,91.27757986404512
+ESM-1b · logistic,ESM-1b_650M,logistic,113,91.69774793127202
+ESM-1b · logistic,ESM-1b_650M,logistic,114,91.96728971024775
+ESM-1b · logistic,ESM-1b_650M,logistic,115,92.23683148922349
+ESM-1b · logistic,ESM-1b_650M,logistic,117,92.37968863208063
+ESM-1b · logistic,ESM-1b_650M,logistic,121,92.88250346711423
+ESM-1b · logistic,ESM-1b_650M,logistic,124,93.15204524608997
+ESM-1b · logistic,ESM-1b_650M,logistic,126,93.2424611592907
+ESM-1b · logistic,ESM-1b_650M,logistic,132,93.38531830214784
+ESM-1b · logistic,ESM-1b_650M,logistic,138,93.65486008112357
+ESM-1b · logistic,ESM-1b_650M,logistic,150,93.79771722398071
+ESM-1b · logistic,ESM-1b_650M,logistic,153,94.06725900295645
+ESM-1b · logistic,ESM-1b_650M,logistic,162,94.33680078193218
+ESM-1b · logistic,ESM-1b_650M,logistic,163,94.60634256090792
+ESM-1b · logistic,ESM-1b_650M,logistic,171,94.87588433988365
+ESM-1b · logistic,ESM-1b_650M,logistic,183,95.0187414827408
+ESM-1b · logistic,ESM-1b_650M,logistic,184,95.16159862559793
+ESM-1b · logistic,ESM-1b_650M,logistic,205,95.43114040457367
+ESM-1b · logistic,ESM-1b_650M,logistic,207,95.7006821835494
+ESM-1b · logistic,ESM-1b_650M,logistic,213,95.97022396252514
+ESM-1b · logistic,ESM-1b_650M,logistic,215,96.11308110538228
+ESM-1b · logistic,ESM-1b_650M,logistic,230,96.20349701858301
+ESM-1b · logistic,ESM-1b_650M,logistic,244,96.34635416144015
+ESM-1b · logistic,ESM-1b_650M,logistic,262,96.43677007464088
+ESM-1b · logistic,ESM-1b_650M,logistic,334,96.57962721749801
+ESM-1b · logistic,ESM-1b_650M,logistic,353,96.84916899647375
+ESM-1b · logistic,ESM-1b_650M,logistic,368,96.99202613933089
+ESM-1b · logistic,ESM-1b_650M,logistic,402,97.08244205253162
+ESM-1b · logistic,ESM-1b_650M,logistic,429,97.22529919538876
+ESM-1b · logistic,ESM-1b_650M,logistic,430,97.3681563382459
+ESM-1b · logistic,ESM-1b_650M,logistic,458,97.51101348110303
+ESM-1b · logistic,ESM-1b_650M,logistic,459,97.60142939430376
+ESM-1b · logistic,ESM-1b_650M,logistic,507,97.7442865371609
+ESM-1b · logistic,ESM-1b_650M,logistic,508,97.88714368001804
+ESM-1b · logistic,ESM-1b_650M,logistic,549,98.03000082287518
+ESM-1b · logistic,ESM-1b_650M,logistic,614,98.17285796573232
+ESM-1b · logistic,ESM-1b_650M,logistic,960,98.26327387893305
+ESM-1b · logistic,ESM-1b_650M,logistic,1050,98.35368979213378
+ESM-1b · logistic,ESM-1b_650M,logistic,1081,98.49654693499092
+ESM-1b · logistic,ESM-1b_650M,logistic,1548,98.58696284819165
+ESM-1b · logistic,ESM-1b_650M,logistic,2880,98.67737876139238
+ESM-1b · logistic,ESM-1b_650M,logistic,7089,98.7677946745931
+ESM-1b · logistic,ESM-1b_650M,logistic,7609,99.18796274182
+ESM-1b · logistic,ESM-1b_650M,logistic,9093,99.27837865502073
+ESM-1b · logistic,ESM-1b_650M,logistic,9596,99.36879456822146
+ESM-1b · logistic,ESM-1b_650M,logistic,10244,99.6383363471972
+ESM-1b · logistic,ESM-1b_650M,logistic,10335,99.72875226039793
+ESM-1b · logistic,ESM-1b_650M,logistic,10468,99.81916817359865
+ESM-1b · logistic,ESM-1b_650M,logistic,12354,99.90958408679938
+ESM-1b · logistic,ESM-1b_650M,logistic,64987,100.00000000000011
+ESM-1b · logistic,ESM-1b_650M,logistic,96338,100.00000000000011
+ESM-1b · cosine,ESM-1b_650M,top1,1,1.4922016274864374
+ESM-1b · cosine,ESM-1b_650M,top1,2,4.775608977768322
+ESM-1b · cosine,ESM-1b_650M,top1,3,8.509124808806106
+ESM-1b · cosine,ESM-1b_650M,top1,4,11.305584273232283
+ESM-1b · cosine,ESM-1b_650M,top1,5,14.808617735655737
+ESM-1b · cosine,ESM-1b_650M,top1,6,19.612043779817256
+ESM-1b · cosine,ESM-1b_650M,top1,7,23.33485275281719
+ESM-1b · cosine,ESM-1b_650M,top1,8,26.481873557012797
+ESM-1b · cosine,ESM-1b_650M,top1,9,30.184812843834976
+ESM-1b · cosine,ESM-1b_650M,top1,10,33.36010149923603
+ESM-1b · cosine,ESM-1b_650M,top1,11,37.70458922123324
+ESM-1b · cosine,ESM-1b_650M,top1,12,41.75494722237659
+ESM-1b · cosine,ESM-1b_650M,top1,13,44.01525384722957
+ESM-1b · cosine,ESM-1b_650M,top1,14,46.43490060161007
+ESM-1b · cosine,ESM-1b_650M,top1,15,49.90026986042104
+ESM-1b · cosine,ESM-1b_650M,top1,16,51.96876743952565
+ESM-1b · cosine,ESM-1b_650M,top1,17,54.546649297242254
+ESM-1b · cosine,ESM-1b_650M,top1,18,55.98912060376887
+ESM-1b · cosine,ESM-1b_650M,top1,19,57.49060258353029
+ESM-1b · cosine,ESM-1b_650M,top1,20,58.45156016933509
+ESM-1b · cosine,ESM-1b_650M,top1,21,59.45355528538551
+ESM-1b · cosine,ESM-1b_650M,top1,22,60.488300570469065
+ESM-1b · cosine,ESM-1b_650M,top1,23,61.730248989970946
+ESM-1b · cosine,ESM-1b_650M,top1,24,63.12282369772397
+ESM-1b · cosine,ESM-1b_650M,top1,25,64.50628433101578
+ESM-1b · cosine,ESM-1b_650M,top1,26,65.2227265167945
+ESM-1b · cosine,ESM-1b_650M,top1,27,66.19513315732063
+ESM-1b · cosine,ESM-1b_650M,top1,28,67.21325022848221
+ESM-1b · cosine,ESM-1b_650M,top1,29,68.7700285487147
+ESM-1b · cosine,ESM-1b_650M,top1,30,69.77322336658074
+ESM-1b · cosine,ESM-1b_650M,top1,31,70.43003781649864
+ESM-1b · cosine,ESM-1b_650M,top1,32,71.11840273363406
+ESM-1b · cosine,ESM-1b_650M,top1,33,71.53722587179372
+ESM-1b · cosine,ESM-1b_650M,top1,34,71.97097126324894
+ESM-1b · cosine,ESM-1b_650M,top1,35,72.96639693572098
+ESM-1b · cosine,ESM-1b_650M,top1,36,73.80538814110754
+ESM-1b · cosine,ESM-1b_650M,top1,37,74.12907711036613
+ESM-1b · cosine,ESM-1b_650M,top1,38,74.52655377890346
+ESM-1b · cosine,ESM-1b_650M,top1,39,74.75982683496133
+ESM-1b · cosine,ESM-1b_650M,top1,40,75.55612510110323
+ESM-1b · cosine,ESM-1b_650M,top1,41,75.9160827932797
+ESM-1b · cosine,ESM-1b_650M,top1,42,76.00649870648043
+ESM-1b · cosine,ESM-1b_650M,top1,43,76.3664563986569
+ESM-1b · cosine,ESM-1b_650M,top1,44,76.8770403790845
+ESM-1b · cosine,ESM-1b_650M,top1,45,77.65716613848787
+ESM-1b · cosine,ESM-1b_650M,top1,46,77.7475820516886
+ESM-1b · cosine,ESM-1b_650M,top1,47,77.83799796488933
+ESM-1b · cosine,ESM-1b_650M,top1,48,77.92841387809005
+ESM-1b · cosine,ESM-1b_650M,top1,49,78.01882979129078
+ESM-1b · cosine,ESM-1b_650M,top1,50,78.25210284734865
+ESM-1b · cosine,ESM-1b_650M,top1,51,78.48537590340652
+ESM-1b · cosine,ESM-1b_650M,top1,52,78.84533359558299
+ESM-1b · cosine,ESM-1b_650M,top1,53,78.93574950878372
+ESM-1b · cosine,ESM-1b_650M,top1,55,79.43856434381732
+ESM-1b · cosine,ESM-1b_650M,top1,56,79.52898025701805
+ESM-1b · cosine,ESM-1b_650M,top1,57,79.67183739987519
+ESM-1b · cosine,ESM-1b_650M,top1,58,79.76225331307592
+ESM-1b · cosine,ESM-1b_650M,top1,59,79.90511045593306
+ESM-1b · cosine,ESM-1b_650M,top1,60,79.99552636913378
+ESM-1b · cosine,ESM-1b_650M,top1,61,80.08594228233451
+ESM-1b · cosine,ESM-1b_650M,top1,62,80.31921533839238
+ESM-1b · cosine,ESM-1b_650M,top1,63,80.40963125159311
+ESM-1b · cosine,ESM-1b_650M,top1,64,80.50004716479384
+ESM-1b · cosine,ESM-1b_650M,top1,65,80.59046307799457
+ESM-1b · cosine,ESM-1b_650M,top1,66,80.95042077017104
+ESM-1b · cosine,ESM-1b_650M,top1,67,81.3103784623475
+ESM-1b · cosine,ESM-1b_650M,top1,68,81.40079437554823
+ESM-1b · cosine,ESM-1b_650M,top1,69,81.58162620194967
+ESM-1b · cosine,ESM-1b_650M,top1,70,81.76245802835112
+ESM-1b · cosine,ESM-1b_650M,top1,71,81.85287394155185
+ESM-1b · cosine,ESM-1b_650M,top1,72,81.94328985475258
+ESM-1b · cosine,ESM-1b_650M,top1,73,82.03370576795331
+ESM-1b · cosine,ESM-1b_650M,top1,74,82.12412168115404
+ESM-1b · cosine,ESM-1b_650M,top1,75,82.21453759435477
+ESM-1b · cosine,ESM-1b_650M,top1,76,82.84403706550697
+ESM-1b · cosine,ESM-1b_650M,top1,77,82.9344529787077
+ESM-1b · cosine,ESM-1b_650M,top1,78,83.16772603476556
+ESM-1b · cosine,ESM-1b_650M,top1,79,83.52768372694203
+ESM-1b · cosine,ESM-1b_650M,top1,80,83.61809964014276
+ESM-1b · cosine,ESM-1b_650M,top1,81,83.70851555334349
+ESM-1b · cosine,ESM-1b_650M,top1,82,83.79893146654422
+ESM-1b · cosine,ESM-1b_650M,top1,84,84.15888915872068
+ESM-1b · cosine,ESM-1b_650M,top1,85,84.6694731391483
+ESM-1b · cosine,ESM-1b_650M,top1,86,84.75988905234902
+ESM-1b · cosine,ESM-1b_650M,top1,90,84.90274619520616
+ESM-1b · cosine,ESM-1b_650M,top1,91,85.08357802160761
+ESM-1b · cosine,ESM-1b_650M,top1,92,85.17399393480834
+ESM-1b · cosine,ESM-1b_650M,top1,94,85.26440984800907
+ESM-1b · cosine,ESM-1b_650M,top1,95,85.3548257612098
+ESM-1b · cosine,ESM-1b_650M,top1,97,85.49768290406693
+ESM-1b · cosine,ESM-1b_650M,top1,98,85.58809881726766
+ESM-1b · cosine,ESM-1b_650M,top1,99,85.6785147304684
+ESM-1b · cosine,ESM-1b_650M,top1,103,86.03847242264486
+ESM-1b · cosine,ESM-1b_650M,top1,112,86.36216139190344
+ESM-1b · cosine,ESM-1b_650M,top1,113,86.63170317087918
+ESM-1b · cosine,ESM-1b_650M,top1,115,86.7221190840799
+ESM-1b · cosine,ESM-1b_650M,top1,118,86.99166086305564
+ESM-1b · cosine,ESM-1b_650M,top1,120,87.08207677625637
+ESM-1b · cosine,ESM-1b_650M,top1,125,87.35161855523211
+ESM-1b · cosine,ESM-1b_650M,top1,126,87.771786622459
+ESM-1b · cosine,ESM-1b_650M,top1,127,87.91464376531614
+ESM-1b · cosine,ESM-1b_650M,top1,129,88.18418554429188
+ESM-1b · cosine,ESM-1b_650M,top1,130,88.45372732326761
+ESM-1b · cosine,ESM-1b_650M,top1,132,88.54414323646834
+ESM-1b · cosine,ESM-1b_650M,top1,137,88.68700037932548
+ESM-1b · cosine,ESM-1b_650M,top1,141,88.82985752218262
+ESM-1b · cosine,ESM-1b_650M,top1,153,88.92027343538335
+ESM-1b · cosine,ESM-1b_650M,top1,154,89.06313057824049
+ESM-1b · cosine,ESM-1b_650M,top1,167,89.15354649144122
+ESM-1b · cosine,ESM-1b_650M,top1,178,89.29640363429836
+ESM-1b · cosine,ESM-1b_650M,top1,194,89.5659454132741
+ESM-1b · cosine,ESM-1b_650M,top1,261,89.83548719224983
+ESM-1b · cosine,ESM-1b_650M,top1,264,89.97834433510697
+ESM-1b · cosine,ESM-1b_650M,top1,265,90.1212014779641
+ESM-1b · cosine,ESM-1b_650M,top1,266,90.39074325693984
+ESM-1b · cosine,ESM-1b_650M,top1,309,90.48115917014057
+ESM-1b · cosine,ESM-1b_650M,top1,326,90.75070094911631
+ESM-1b · cosine,ESM-1b_650M,top1,331,90.89355809197345
+ESM-1b · cosine,ESM-1b_650M,top1,339,91.03641523483059
+ESM-1b · cosine,ESM-1b_650M,top1,340,91.17927237768772
+ESM-1b · cosine,ESM-1b_650M,top1,351,91.26968829088845
+ESM-1b · cosine,ESM-1b_650M,top1,353,91.36010420408918
+ESM-1b · cosine,ESM-1b_650M,top1,365,91.50296134694632
+ESM-1b · cosine,ESM-1b_650M,top1,368,91.64581848980346
+ESM-1b · cosine,ESM-1b_650M,top1,371,91.73623440300419
+ESM-1b · cosine,ESM-1b_650M,top1,372,92.00577618197993
+ESM-1b · cosine,ESM-1b_650M,top1,384,92.09619209518065
+ESM-1b · cosine,ESM-1b_650M,top1,399,92.2390492380378
+ESM-1b · cosine,ESM-1b_650M,top1,402,92.38190638089493
+ESM-1b · cosine,ESM-1b_650M,top1,426,92.52476352375207
+ESM-1b · cosine,ESM-1b_650M,top1,500,92.7943053027278
+ESM-1b · cosine,ESM-1b_650M,top1,574,92.88472121592854
+ESM-1b · cosine,ESM-1b_650M,top1,726,93.02757835878568
+ESM-1b · cosine,ESM-1b_650M,top1,750,93.17043550164281
+ESM-1b · cosine,ESM-1b_650M,top1,762,93.31329264449995
+ESM-1b · cosine,ESM-1b_650M,top1,797,93.40370855770068
+ESM-1b · cosine,ESM-1b_650M,top1,837,93.54656570055782
+ESM-1b · cosine,ESM-1b_650M,top1,906,93.68942284341496
+ESM-1b · cosine,ESM-1b_650M,top1,912,93.77983875661569
+ESM-1b · cosine,ESM-1b_650M,top1,936,94.04938053559142
+ESM-1b · cosine,ESM-1b_650M,top1,1013,94.13979644879215
+ESM-1b · cosine,ESM-1b_650M,top1,1080,94.40933822776789
+ESM-1b · cosine,ESM-1b_650M,top1,1093,94.55219537062503
+ESM-1b · cosine,ESM-1b_650M,top1,1175,94.69505251348217
+ESM-1b · cosine,ESM-1b_650M,top1,1257,94.92832556954004
+ESM-1b · cosine,ESM-1b_650M,top1,1353,95.01874148274077
+ESM-1b · cosine,ESM-1b_650M,top1,1391,95.1091573959415
+ESM-1b · cosine,ESM-1b_650M,top1,1399,95.25201453879863
+ESM-1b · cosine,ESM-1b_650M,top1,1606,95.39487168165577
+ESM-1b · cosine,ESM-1b_650M,top1,1637,95.53772882451291
+ESM-1b · cosine,ESM-1b_650M,top1,2320,95.68058596737005
+ESM-1b · cosine,ESM-1b_650M,top1,2359,95.82344311022719
+ESM-1b · cosine,ESM-1b_650M,top1,3150,95.96630025308433
+ESM-1b · cosine,ESM-1b_650M,top1,3239,96.05671616628506
+ESM-1b · cosine,ESM-1b_650M,top1,3691,96.32625794526079
+ESM-1b · cosine,ESM-1b_650M,top1,4963,96.46911508811793
+ESM-1b · cosine,ESM-1b_650M,top1,5100,96.61197223097507
+ESM-1b · cosine,ESM-1b_650M,top1,5123,96.8815140099508
+ESM-1b · cosine,ESM-1b_650M,top1,5763,97.02437115280794
+ESM-1b · cosine,ESM-1b_650M,top1,7128,97.29391293178368
+ESM-1b · cosine,ESM-1b_650M,top1,7581,97.43677007464082
+ESM-1b · cosine,ESM-1b_650M,top1,10598,97.85693814186772
+ESM-1b · cosine,ESM-1b_650M,top1,10731,97.99979528472485
+ESM-1b · cosine,ESM-1b_650M,top1,15914,98.142652427582
+ESM-1b · cosine,ESM-1b_650M,top1,18101,98.23306834078272
+ESM-1b · cosine,ESM-1b_650M,top1,20154,98.32348425398345
+ESM-1b · cosine,ESM-1b_650M,top1,20495,98.46634139684059
+ESM-1b · cosine,ESM-1b_650M,top1,21500,98.55675731004132
+ESM-1b · cosine,ESM-1b_650M,top1,21965,98.64717322324205
+ESM-1b · cosine,ESM-1b_650M,top1,31644,98.73758913644278
+ESM-1b · cosine,ESM-1b_650M,top1,36929,98.82800504964351
+ESM-1b · cosine,ESM-1b_650M,top1,41573,98.91842096284424
+ESM-1b · cosine,ESM-1b_650M,top1,42138,99.00883687604497
+ESM-1b · cosine,ESM-1b_650M,top1,53095,99.0992527892457
+ESM-1b · cosine,ESM-1b_650M,top1,66931,99.18966870244643
+ESM-1b · cosine,ESM-1b_650M,top1,72093,99.45921048142216
+ESM-1b · cosine,ESM-1b_650M,top1,72241,99.54962639462289
+ESM-1b · cosine,ESM-1b_650M,top1,73871,99.64004230782362
+ESM-1b · cosine,ESM-1b_650M,top1,76024,99.73045822102435
+ESM-1b · cosine,ESM-1b_650M,top1,84641,100.00000000000009
+ESM-1b · cosine,ESM-1b_650M,top1,96338,100.00000000000009
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1,1.2689873417721518
+ProtT5 · cosine,ProtT5_XL_encoder,top1,2,4.238764493139027
+ProtT5 · cosine,ProtT5_XL_encoder,top1,3,6.9087299040087435
+ProtT5 · cosine,ProtT5_XL_encoder,top1,4,9.338852815242202
+ProtT5 · cosine,ProtT5_XL_encoder,top1,5,11.870679338955135
+ProtT5 · cosine,ProtT5_XL_encoder,top1,6,16.90059216615498
+ProtT5 · cosine,ProtT5_XL_encoder,top1,7,20.361595107270315
+ProtT5 · cosine,ProtT5_XL_encoder,top1,8,23.67317146195012
+ProtT5 · cosine,ProtT5_XL_encoder,top1,9,26.761533530915635
+ProtT5 · cosine,ProtT5_XL_encoder,top1,10,30.520155519650018
+ProtT5 · cosine,ProtT5_XL_encoder,top1,11,33.29673857757856
+ProtT5 · cosine,ProtT5_XL_encoder,top1,12,36.70173118352535
+ProtT5 · cosine,ProtT5_XL_encoder,top1,13,39.01034342152399
+ProtT5 · cosine,ProtT5_XL_encoder,top1,14,41.05354949705765
+ProtT5 · cosine,ProtT5_XL_encoder,top1,15,44.41015671111183
+ProtT5 · cosine,ProtT5_XL_encoder,top1,16,46.40455611100587
+ProtT5 · cosine,ProtT5_XL_encoder,top1,17,48.49486809786958
+ProtT5 · cosine,ProtT5_XL_encoder,top1,18,51.247284497667025
+ProtT5 · cosine,ProtT5_XL_encoder,top1,19,52.996360852346825
+ProtT5 · cosine,ProtT5_XL_encoder,top1,20,54.17748183417227
+ProtT5 · cosine,ProtT5_XL_encoder,top1,21,55.06891426921525
+ProtT5 · cosine,ProtT5_XL_encoder,top1,22,56.67980638142773
+ProtT5 · cosine,ProtT5_XL_encoder,top1,23,57.882435188318084
+ProtT5 · cosine,ProtT5_XL_encoder,top1,24,58.59245315777002
+ProtT5 · cosine,ProtT5_XL_encoder,top1,25,59.70637201208608
+ProtT5 · cosine,ProtT5_XL_encoder,top1,26,61.08983264537788
+ProtT5 · cosine,ProtT5_XL_encoder,top1,27,62.473293278669686
+ProtT5 · cosine,ProtT5_XL_encoder,top1,28,64.4638169903574
+ProtT5 · cosine,ProtT5_XL_encoder,top1,29,65.7501309114275
+ProtT5 · cosine,ProtT5_XL_encoder,top1,30,66.60269944104239
+ProtT5 · cosine,ProtT5_XL_encoder,top1,31,67.70988749633747
+ProtT5 · cosine,ProtT5_XL_encoder,top1,32,68.3095424608986
+ProtT5 · cosine,ProtT5_XL_encoder,top1,33,69.50849135846163
+ProtT5 · cosine,ProtT5_XL_encoder,top1,34,70.04928087703954
+ProtT5 · cosine,ProtT5_XL_encoder,top1,35,70.6638580948962
+ProtT5 · cosine,ProtT5_XL_encoder,top1,36,71.08268123305587
+ProtT5 · cosine,ProtT5_XL_encoder,top1,37,71.44263892523233
+ProtT5 · cosine,ProtT5_XL_encoder,top1,38,71.8025966174088
+ProtT5 · cosine,ProtT5_XL_encoder,top1,39,72.52251200176173
+ProtT5 · cosine,ProtT5_XL_encoder,top1,40,72.61292791496246
+ProtT5 · cosine,ProtT5_XL_encoder,top1,41,73.01040458349979
+ProtT5 · cosine,ProtT5_XL_encoder,top1,42,73.10082049670052
+ProtT5 · cosine,ProtT5_XL_encoder,top1,43,73.28165232310197
+ProtT5 · cosine,ProtT5_XL_encoder,top1,44,73.8826522167303
+ProtT5 · cosine,ProtT5_XL_encoder,top1,45,74.06348404313175
+ProtT5 · cosine,ProtT5_XL_encoder,top1,46,74.75489984996081
+ProtT5 · cosine,ProtT5_XL_encoder,top1,47,75.02614758956298
+ProtT5 · cosine,ProtT5_XL_encoder,top1,48,75.64072480741964
+ProtT5 · cosine,ProtT5_XL_encoder,top1,49,76.24172470104799
+ProtT5 · cosine,ProtT5_XL_encoder,top1,50,76.51126648002372
+ProtT5 · cosine,ProtT5_XL_encoder,top1,51,76.69209830642517
+ProtT5 · cosine,ProtT5_XL_encoder,top1,52,76.7825142196259
+ProtT5 · cosine,ProtT5_XL_encoder,top1,53,77.14247191180236
+ProtT5 · cosine,ProtT5_XL_encoder,top1,54,77.83218175800499
+ProtT5 · cosine,ProtT5_XL_encoder,top1,55,78.3427657384326
+ProtT5 · cosine,ProtT5_XL_encoder,top1,56,78.43318165163333
+ProtT5 · cosine,ProtT5_XL_encoder,top1,57,79.13817478269073
+ProtT5 · cosine,ProtT5_XL_encoder,top1,58,79.49813247486719
+ProtT5 · cosine,ProtT5_XL_encoder,top1,59,80.27825823427055
+ProtT5 · cosine,ProtT5_XL_encoder,top1,60,80.36867414747128
+ProtT5 · cosine,ProtT5_XL_encoder,top1,61,80.8792581278989
+ProtT5 · cosine,ProtT5_XL_encoder,top1,62,80.96967404109962
+ProtT5 · cosine,ProtT5_XL_encoder,top1,63,81.15050586750107
+ProtT5 · cosine,ProtT5_XL_encoder,top1,64,81.2409217807018
+ProtT5 · cosine,ProtT5_XL_encoder,top1,65,81.33133769390253
+ProtT5 · cosine,ProtT5_XL_encoder,top1,66,81.5646107499604
+ProtT5 · cosine,ProtT5_XL_encoder,top1,67,81.74544257636184
+ProtT5 · cosine,ProtT5_XL_encoder,top1,68,81.83585848956257
+ProtT5 · cosine,ProtT5_XL_encoder,top1,70,82.01669031596401
+ProtT5 · cosine,ProtT5_XL_encoder,top1,73,82.10710622916474
+ProtT5 · cosine,ProtT5_XL_encoder,top1,74,82.19752214236547
+ProtT5 · cosine,ProtT5_XL_encoder,top1,75,82.37835396876692
+ProtT5 · cosine,ProtT5_XL_encoder,top1,76,82.73831166094338
+ProtT5 · cosine,ProtT5_XL_encoder,top1,77,82.97158471700125
+ProtT5 · cosine,ProtT5_XL_encoder,top1,78,83.1524165434027
+ProtT5 · cosine,ProtT5_XL_encoder,top1,79,83.24283245660342
+ProtT5 · cosine,ProtT5_XL_encoder,top1,80,83.42366428300487
+ProtT5 · cosine,ProtT5_XL_encoder,top1,82,83.78362197518133
+ProtT5 · cosine,ProtT5_XL_encoder,top1,86,84.20379004240823
+ProtT5 · cosine,ProtT5_XL_encoder,top1,89,84.5637477345847
+ProtT5 · cosine,ProtT5_XL_encoder,top1,90,85.0665625696183
+ProtT5 · cosine,ProtT5_XL_encoder,top1,92,85.4867306368452
+ProtT5 · cosine,ProtT5_XL_encoder,top1,93,85.84668832902166
+ProtT5 · cosine,ProtT5_XL_encoder,top1,96,85.93710424222239
+ProtT5 · cosine,ProtT5_XL_encoder,top1,97,86.20664602119813
+ProtT5 · cosine,ProtT5_XL_encoder,top1,98,86.29706193439885
+ProtT5 · cosine,ProtT5_XL_encoder,top1,99,86.38747784759958
+ProtT5 · cosine,ProtT5_XL_encoder,top1,100,86.47789376080031
+ProtT5 · cosine,ProtT5_XL_encoder,top1,101,86.56830967400104
+ProtT5 · cosine,ProtT5_XL_encoder,top1,102,86.65872558720177
+ProtT5 · cosine,ProtT5_XL_encoder,top1,103,86.7491415004025
+ProtT5 · cosine,ProtT5_XL_encoder,top1,104,87.10909919257897
+ProtT5 · cosine,ProtT5_XL_encoder,top1,105,87.1995151057797
+ProtT5 · cosine,ProtT5_XL_encoder,top1,106,87.28993101898043
+ProtT5 · cosine,ProtT5_XL_encoder,top1,108,87.38034693218115
+ProtT5 · cosine,ProtT5_XL_encoder,top1,109,87.74030462435762
+ProtT5 · cosine,ProtT5_XL_encoder,top1,111,87.83072053755835
+ProtT5 · cosine,ProtT5_XL_encoder,top1,113,87.92113645075908
+ProtT5 · cosine,ProtT5_XL_encoder,top1,115,88.01155236395981
+ProtT5 · cosine,ProtT5_XL_encoder,top1,116,88.10196827716054
+ProtT5 · cosine,ProtT5_XL_encoder,top1,119,88.19238419036127
+ProtT5 · cosine,ProtT5_XL_encoder,top1,120,88.282800103562
+ProtT5 · cosine,ProtT5_XL_encoder,top1,121,88.37321601676273
+ProtT5 · cosine,ProtT5_XL_encoder,top1,123,88.46363192996346
+ProtT5 · cosine,ProtT5_XL_encoder,top1,125,88.55404784316418
+ProtT5 · cosine,ProtT5_XL_encoder,top1,126,88.64446375636491
+ProtT5 · cosine,ProtT5_XL_encoder,top1,128,88.73487966956564
+ProtT5 · cosine,ProtT5_XL_encoder,top1,129,88.82529558276637
+ProtT5 · cosine,ProtT5_XL_encoder,top1,130,88.9157114959671
+ProtT5 · cosine,ProtT5_XL_encoder,top1,131,89.00612740916783
+ProtT5 · cosine,ProtT5_XL_encoder,top1,135,89.2394004652257
+ProtT5 · cosine,ProtT5_XL_encoder,top1,136,89.32981637842643
+ProtT5 · cosine,ProtT5_XL_encoder,top1,138,89.42023229162716
+ProtT5 · cosine,ProtT5_XL_encoder,top1,139,89.51064820482789
+ProtT5 · cosine,ProtT5_XL_encoder,top1,143,89.60106411802862
+ProtT5 · cosine,ProtT5_XL_encoder,top1,144,89.69148003122935
+ProtT5 · cosine,ProtT5_XL_encoder,top1,145,89.78189594443008
+ProtT5 · cosine,ProtT5_XL_encoder,top1,146,89.8723118576308
+ProtT5 · cosine,ProtT5_XL_encoder,top1,158,89.96272777083153
+ProtT5 · cosine,ProtT5_XL_encoder,top1,160,90.322685463008
+ProtT5 · cosine,ProtT5_XL_encoder,top1,180,90.41310137620873
+ProtT5 · cosine,ProtT5_XL_encoder,top1,182,90.55595851906587
+ProtT5 · cosine,ProtT5_XL_encoder,top1,188,90.6463744322666
+ProtT5 · cosine,ProtT5_XL_encoder,top1,199,90.78923157512374
+ProtT5 · cosine,ProtT5_XL_encoder,top1,223,90.87964748832447
+ProtT5 · cosine,ProtT5_XL_encoder,top1,230,90.9700634015252
+ProtT5 · cosine,ProtT5_XL_encoder,top1,239,91.06047931472592
+ProtT5 · cosine,ProtT5_XL_encoder,top1,241,91.15089522792665
+ProtT5 · cosine,ProtT5_XL_encoder,top1,242,91.24131114112738
+ProtT5 · cosine,ProtT5_XL_encoder,top1,321,91.38416828398452
+ProtT5 · cosine,ProtT5_XL_encoder,top1,351,91.52702542684166
+ProtT5 · cosine,ProtT5_XL_encoder,top1,370,91.6698825696988
+ProtT5 · cosine,ProtT5_XL_encoder,top1,381,91.81273971255594
+ProtT5 · cosine,ProtT5_XL_encoder,top1,414,92.08228149153167
+ProtT5 · cosine,ProtT5_XL_encoder,top1,457,92.22513863438881
+ProtT5 · cosine,ProtT5_XL_encoder,top1,516,92.49468041336455
+ProtT5 · cosine,ProtT5_XL_encoder,top1,544,92.76422219234028
+ProtT5 · cosine,ProtT5_XL_encoder,top1,564,93.03376397131602
+ProtT5 · cosine,ProtT5_XL_encoder,top1,590,93.30330575029176
+ProtT5 · cosine,ProtT5_XL_encoder,top1,661,93.4461628931489
+ProtT5 · cosine,ProtT5_XL_encoder,top1,729,93.58902003600603
+ProtT5 · cosine,ProtT5_XL_encoder,top1,746,93.85856181498177
+ProtT5 · cosine,ProtT5_XL_encoder,top1,820,94.1281035939575
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1041,94.39764537293324
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1195,94.48806128613397
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1216,94.63091842899111
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1259,94.77377557184825
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1688,95.04331735082398
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1748,95.31285912979972
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1749,95.40327504300045
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1793,95.54613218585759
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1824,95.81567396483332
+ProtT5 · cosine,ProtT5_XL_encoder,top1,1932,95.95853110769046
+ProtT5 · cosine,ProtT5_XL_encoder,top1,2139,96.04894702089119
+ProtT5 · cosine,ProtT5_XL_encoder,top1,2160,96.13936293409192
+ProtT5 · cosine,ProtT5_XL_encoder,top1,2562,96.55953100131882
+ProtT5 · cosine,ProtT5_XL_encoder,top1,2657,96.70238814417596
+ProtT5 · cosine,ProtT5_XL_encoder,top1,3225,96.79280405737669
+ProtT5 · cosine,ProtT5_XL_encoder,top1,3287,96.93566120023382
+ProtT5 · cosine,ProtT5_XL_encoder,top1,3341,97.20520297920956
+ProtT5 · cosine,ProtT5_XL_encoder,top1,3528,97.4747447581853
+ProtT5 · cosine,ProtT5_XL_encoder,top1,4797,97.61760190104243
+ProtT5 · cosine,ProtT5_XL_encoder,top1,5052,97.76045904389957
+ProtT5 · cosine,ProtT5_XL_encoder,top1,5426,97.90331618675671
+ProtT5 · cosine,ProtT5_XL_encoder,top1,8728,98.32348425398361
+ProtT5 · cosine,ProtT5_XL_encoder,top1,12194,98.59302603295934
+ProtT5 · cosine,ProtT5_XL_encoder,top1,14532,98.86256781193508
+ProtT5 · cosine,ProtT5_XL_encoder,top1,16734,98.95298372513581
+ProtT5 · cosine,ProtT5_XL_encoder,top1,17309,99.04339963833654
+ProtT5 · cosine,ProtT5_XL_encoder,top1,17915,99.13381555153727
+ProtT5 · cosine,ProtT5_XL_encoder,top1,19941,99.224231464738
+ProtT5 · cosine,ProtT5_XL_encoder,top1,19995,99.31464737793873
+ProtT5 · cosine,ProtT5_XL_encoder,top1,22657,99.45750452079587
+ProtT5 · cosine,ProtT5_XL_encoder,top1,35830,99.5479204339966
+ProtT5 · cosine,ProtT5_XL_encoder,top1,38257,99.63833634719732
+ProtT5 · cosine,ProtT5_XL_encoder,top1,42258,99.72875226039805
+ProtT5 · cosine,ProtT5_XL_encoder,top1,61696,99.81916817359878
+ProtT5 · cosine,ProtT5_XL_encoder,top1,70098,99.90958408679951
+ProtT5 · cosine,ProtT5_XL_encoder,top1,71662,100.00000000000024
+ProtT5 · cosine,ProtT5_XL_encoder,top1,96338,100.00000000000024
+PLMSearch,PLMSearch,top1,1,1.4922016274864374
+PLMSearch,PLMSearch,top1,2,4.775608977768322
+PLMSearch,PLMSearch,top1,3,7.371169626733277
+PLMSearch,PLMSearch,top1,4,11.092619340423715
+PLMSearch,PLMSearch,top1,5,14.521865103568418
+PLMSearch,PLMSearch,top1,6,19.014094775882562
+PLMSearch,PLMSearch,top1,7,23.500401294363883
+PLMSearch,PLMSearch,top1,8,26.465862405716834
+PLMSearch,PLMSearch,top1,9,29.951539787777108
+PLMSearch,PLMSearch,top1,10,33.4732088111263
+PLMSearch,PLMSearch,top1,11,36.918349725434915
+PLMSearch,PLMSearch,top1,12,40.31526660329351
+PLMSearch,PLMSearch,top1,13,44.19608567363102
+PLMSearch,PLMSearch,top1,14,46.47287528515437
+PLMSearch,PLMSearch,top1,15,50.02866045716607
+PLMSearch,PLMSearch,top1,16,52.09715803627068
+PLMSearch,PLMSearch,top1,17,54.21855255221514
+PLMSearch,PLMSearch,top1,18,55.42303254698352
+PLMSearch,PLMSearch,top1,19,57.11006460884675
+PLMSearch,PLMSearch,top1,20,57.815057739904134
+PLMSearch,PLMSearch,top1,21,58.759387111786964
+PLMSearch,PLMSearch,top1,22,59.703716483669794
+PLMSearch,PLMSearch,top1,23,60.945664903171675
+PLMSearch,PLMSearch,top1,24,62.56145389663899
+PLMSearch,PLMSearch,top1,25,63.57489806741074
+PLMSearch,PLMSearch,top1,26,64.72508564464468
+PLMSearch,PLMSearch,top1,27,65.86169589765029
+PLMSearch,PLMSearch,top1,28,66.64182165705365
+PLMSearch,PLMSearch,top1,29,68.36280358976563
+PLMSearch,PLMSearch,top1,30,69.62061793331186
+PLMSearch,PLMSearch,top1,31,70.29406059715173
+PLMSearch,PLMSearch,top1,32,71.28948626962377
+PLMSearch,PLMSearch,top1,33,72.0682670999599
+PLMSearch,PLMSearch,top1,34,72.15868301316063
+PLMSearch,PLMSearch,top1,35,72.68284431781656
+PLMSearch,PLMSearch,top1,36,73.10301238504346
+PLMSearch,PLMSearch,top1,37,73.5004890535808
+PLMSearch,PLMSearch,top1,38,73.8766192524958
+PLMSearch,PLMSearch,top1,39,74.5514068454029
+PLMSearch,PLMSearch,top1,40,74.78467990146076
+PLMSearch,PLMSearch,top1,41,75.14463759363723
+PLMSearch,PLMSearch,top1,42,75.23505350683796
+PLMSearch,PLMSearch,top1,43,75.59501119901442
+PLMSearch,PLMSearch,top1,44,75.68542711221515
+PLMSearch,PLMSearch,top1,45,76.19601109264276
+PLMSearch,PLMSearch,top1,46,76.55596878481923
+PLMSearch,PLMSearch,top1,47,76.64638469801996
+PLMSearch,PLMSearch,top1,48,77.15696867844757
+PLMSearch,PLMSearch,top1,49,77.2473845916483
+PLMSearch,PLMSearch,top1,50,77.60734228382476
+PLMSearch,PLMSearch,top1,51,77.6977581970255
+PLMSearch,PLMSearch,top1,52,77.96729997600123
+PLMSearch,PLMSearch,top1,53,78.05771588920196
+PLMSearch,PLMSearch,top1,54,78.14813180240269
+PLMSearch,PLMSearch,top1,55,78.32896362880413
+PLMSearch,PLMSearch,top1,56,78.41937954200486
+PLMSearch,PLMSearch,top1,57,78.50979545520559
+PLMSearch,PLMSearch,top1,58,78.60021136840632
+PLMSearch,PLMSearch,top1,59,78.69062728160705
+PLMSearch,PLMSearch,top1,61,78.78104319480778
+PLMSearch,PLMSearch,top1,62,78.87145910800851
+PLMSearch,PLMSearch,top1,63,78.96187502120924
+PLMSearch,PLMSearch,top1,64,79.05229093440997
+PLMSearch,PLMSearch,top1,65,79.41224862658643
+PLMSearch,PLMSearch,top1,66,79.50266453978716
+PLMSearch,PLMSearch,top1,67,79.59308045298789
+PLMSearch,PLMSearch,top1,68,79.95303814516436
+PLMSearch,PLMSearch,top1,69,80.04345405836509
+PLMSearch,PLMSearch,top1,70,80.13386997156582
+PLMSearch,PLMSearch,top1,71,80.22428588476654
+PLMSearch,PLMSearch,top1,72,80.31470179796727
+PLMSearch,PLMSearch,top1,73,80.49553362436872
+PLMSearch,PLMSearch,top1,74,80.58594953756945
+PLMSearch,PLMSearch,top1,75,80.67636545077018
+PLMSearch,PLMSearch,top1,76,81.03632314294664
+PLMSearch,PLMSearch,top1,77,81.48669674832384
+PLMSearch,PLMSearch,top1,78,81.8466544405003
+PLMSearch,PLMSearch,top1,79,81.93707035370103
+PLMSearch,PLMSearch,top1,80,82.2970280458775
+PLMSearch,PLMSearch,top1,81,82.38744395907823
+PLMSearch,PLMSearch,top1,82,82.74740165125469
+PLMSearch,PLMSearch,top1,83,83.10735934343116
+PLMSearch,PLMSearch,top1,84,83.52752741065805
+PLMSearch,PLMSearch,top1,85,83.79706918963379
+PLMSearch,PLMSearch,top1,86,84.06661096860952
+PLMSearch,PLMSearch,top1,87,84.42656866078599
+PLMSearch,PLMSearch,top1,88,84.95072996544192
+PLMSearch,PLMSearch,top1,89,85.48981352339341
+PLMSearch,PLMSearch,top1,90,85.84977121556987
+PLMSearch,PLMSearch,top1,92,85.99262835842701
+PLMSearch,PLMSearch,top1,93,86.35258605060348
+PLMSearch,PLMSearch,top1,95,86.71254374277994
+PLMSearch,PLMSearch,top1,96,86.80295965598067
+PLMSearch,PLMSearch,top1,97,86.96716326846014
+PLMSearch,PLMSearch,top1,100,87.05757918166087
+PLMSearch,PLMSearch,top1,102,87.41753687383734
+PLMSearch,PLMSearch,top1,103,87.92035170887094
+PLMSearch,PLMSearch,top1,106,88.34051977609784
+PLMSearch,PLMSearch,top1,107,88.43093568929856
+PLMSearch,PLMSearch,top1,109,88.7004774682743
+PLMSearch,PLMSearch,top1,111,88.79089338147503
+PLMSearch,PLMSearch,top1,132,88.93375052433217
+PLMSearch,PLMSearch,top1,175,89.07660766718931
+PLMSearch,PLMSearch,top1,181,89.21946481004645
+PLMSearch,PLMSearch,top1,196,89.50517909576074
+PLMSearch,PLMSearch,top1,202,89.59559500896147
+PLMSearch,PLMSearch,top1,208,89.7384521518186
+PLMSearch,PLMSearch,top1,211,89.82886806501934
+PLMSearch,PLMSearch,top1,215,89.97172520787647
+PLMSearch,PLMSearch,top1,229,90.11458235073361
+PLMSearch,PLMSearch,top1,260,90.25743949359075
+PLMSearch,PLMSearch,top1,265,90.40029663644789
+PLMSearch,PLMSearch,top1,270,90.54315377930503
+PLMSearch,PLMSearch,top1,311,90.68601092216217
+PLMSearch,PLMSearch,top1,347,90.82886806501931
+PLMSearch,PLMSearch,top1,437,90.97172520787645
+PLMSearch,PLMSearch,top1,468,91.11458235073358
+PLMSearch,PLMSearch,top1,477,91.25743949359072
+PLMSearch,PLMSearch,top1,542,91.40029663644786
+PLMSearch,PLMSearch,top1,831,91.543153779305
+PLMSearch,PLMSearch,top1,923,91.63356969250573
+PLMSearch,PLMSearch,top1,957,91.77642683536287
+PLMSearch,PLMSearch,top1,979,91.91928397822001
+PLMSearch,PLMSearch,top1,1067,92.06214112107715
+PLMSearch,PLMSearch,top1,1242,92.33168290005288
+PLMSearch,PLMSearch,top1,1246,92.47454004291002
+PLMSearch,PLMSearch,top1,1292,92.74408182188576
+PLMSearch,PLMSearch,top1,1386,92.8869389647429
+PLMSearch,PLMSearch,top1,1590,93.02979610760003
+PLMSearch,PLMSearch,top1,1689,93.29933788657577
+PLMSearch,PLMSearch,top1,1898,93.3897537997765
+PLMSearch,PLMSearch,top1,2054,93.53261094263364
+PLMSearch,PLMSearch,top1,2084,93.67546808549078
+PLMSearch,PLMSearch,top1,2147,93.7658839986915
+PLMSearch,PLMSearch,top1,2447,93.90874114154865
+PLMSearch,PLMSearch,top1,2573,94.05159828440578
+PLMSearch,PLMSearch,top1,2957,94.14201419760651
+PLMSearch,PLMSearch,top1,3008,94.28487134046365
+PLMSearch,PLMSearch,top1,3319,94.37528725366438
+PLMSearch,PLMSearch,top1,3385,94.64482903264012
+PLMSearch,PLMSearch,top1,3516,94.73524494584085
+PLMSearch,PLMSearch,top1,3527,94.87810208869799
+PLMSearch,PLMSearch,top1,3543,94.96851800189872
+PLMSearch,PLMSearch,top1,3690,95.11137514475585
+PLMSearch,PLMSearch,top1,3883,95.254232287613
+PLMSearch,PLMSearch,top1,4351,95.34464820081372
+PLMSearch,PLMSearch,top1,4405,95.48750534367086
+PLMSearch,PLMSearch,top1,5278,95.630362486528
+PLMSearch,PLMSearch,top1,5318,95.72077839972873
+PLMSearch,PLMSearch,top1,5485,95.81119431292946
+PLMSearch,PLMSearch,top1,5910,95.9540514557866
+PLMSearch,PLMSearch,top1,7509,96.04446736898733
+PLMSearch,PLMSearch,top1,7892,96.18732451184447
+PLMSearch,PLMSearch,top1,8194,96.3301816547016
+PLMSearch,PLMSearch,top1,9319,96.42059756790233
+PLMSearch,PLMSearch,top1,10510,96.51101348110306
+PLMSearch,PLMSearch,top1,12026,96.6538706239602
+PLMSearch,PLMSearch,top1,12847,96.74428653716093
+PLMSearch,PLMSearch,top1,12994,96.83470245036166
+PLMSearch,PLMSearch,top1,13127,96.9775595932188
+PLMSearch,PLMSearch,top1,13156,97.12041673607594
+PLMSearch,PLMSearch,top1,13946,97.21083264927667
+PLMSearch,PLMSearch,top1,15064,97.3012485624774
+PLMSearch,PLMSearch,top1,15307,97.44410570533454
+PLMSearch,PLMSearch,top1,16199,97.58696284819167
+PLMSearch,PLMSearch,top1,18961,97.6773787613924
+PLMSearch,PLMSearch,top1,18965,97.76779467459313
+PLMSearch,PLMSearch,top1,21525,97.85821058779386
+PLMSearch,PLMSearch,top1,26557,98.001067730651
+PLMSearch,PLMSearch,top1,31228,98.09148364385173
+PLMSearch,PLMSearch,top1,32690,98.23434078670887
+PLMSearch,PLMSearch,top1,36154,98.37719792956601
+PLMSearch,PLMSearch,top1,44826,98.52005507242315
+PLMSearch,PLMSearch,top1,46692,98.61047098562388
+PLMSearch,PLMSearch,top1,47979,98.75332812848102
+PLMSearch,PLMSearch,top1,57966,98.89618527133815
+PLMSearch,PLMSearch,top1,60374,98.98660118453888
+PLMSearch,PLMSearch,top1,68981,99.07701709773961
+PLMSearch,PLMSearch,top1,69389,99.21987424059675
+PLMSearch,PLMSearch,top1,69705,99.31029015379748
+PLMSearch,PLMSearch,top1,96338,99.31029015379748
+BLAST,BLAST,top1,1,2.526491205386563
+BLAST,BLAST,top1,2,3.9810286292605213
+BLAST,BLAST,top1,3,7.335155635802989
+BLAST,BLAST,top1,4,10.497859958038212
+BLAST,BLAST,top1,5,13.466482762900009
+BLAST,BLAST,top1,6,17.39230870218013
+BLAST,BLAST,top1,7,20.414180381886496
+BLAST,BLAST,top1,8,23.30190876001208
+BLAST,BLAST,top1,9,26.499888814102682
+BLAST,BLAST,top1,10,29.473616236105965
+BLAST,BLAST,top1,11,32.17107108011253
+BLAST,BLAST,top1,12,35.43155113420313
+BLAST,BLAST,top1,13,36.75893208658408
+BLAST,BLAST,top1,14,39.13004432458273
+BLAST,BLAST,top1,15,41.102952027602825
+BLAST,BLAST,top1,16,42.96575275679891
+BLAST,BLAST,top1,17,44.355327126485676
+BLAST,BLAST,top1,18,45.57063911334939
+BLAST,BLAST,top1,19,46.70892192867856
+BLAST,BLAST,top1,20,47.860504986607104
+BLAST,BLAST,top1,21,49.361841739116926
+BLAST,BLAST,top1,22,51.160180476619786
+BLAST,BLAST,top1,23,51.95041036167726
+BLAST,BLAST,top1,24,53.48449728322021
+BLAST,BLAST,top1,25,55.30533683685048
+BLAST,BLAST,top1,26,56.318781007622235
+BLAST,BLAST,top1,27,58.219977704109645
+BLAST,BLAST,top1,28,59.13141167970774
+BLAST,BLAST,top1,29,59.295615292187215
+BLAST,BLAST,top1,30,59.969057956027086
+BLAST,BLAST,top1,31,60.47829700738748
+BLAST,BLAST,top1,32,61.49646463017645
+BLAST,BLAST,top1,33,62.82334841730108
+BLAST,BLAST,top1,34,63.168383856182
+BLAST,BLAST,top1,35,63.67762290754239
+BLAST,BLAST,top1,36,64.18686195890278
+BLAST,BLAST,top1,37,64.35106557138225
+BLAST,BLAST,top1,39,64.76517045384156
+BLAST,BLAST,top1,40,64.85558636704229
+BLAST,BLAST,top1,41,65.98074756532657
+BLAST,BLAST,top1,43,66.0711634785273
+BLAST,BLAST,top1,45,66.25199530492874
+BLAST,BLAST,top1,46,66.6119529971052
+BLAST,BLAST,top1,47,67.0321210643321
+BLAST,BLAST,top1,48,67.452289131559
+BLAST,BLAST,top1,49,67.99137268951048
+BLAST,BLAST,top1,51,68.08178860271121
+BLAST,BLAST,top1,52,68.17220451591194
+BLAST,BLAST,top1,54,68.62257812128914
+BLAST,BLAST,top1,55,68.9825358134656
+BLAST,BLAST,top1,56,69.07295172666633
+BLAST,BLAST,top1,58,69.49311979389323
+BLAST,BLAST,top1,61,70.00370377432084
+BLAST,BLAST,top1,63,70.09411968752157
+BLAST,BLAST,top1,64,70.1845356007223
+BLAST,BLAST,top1,65,70.54449329289876
+BLAST,BLAST,top1,66,70.72532511930021
+BLAST,BLAST,top1,67,70.81574103250094
+BLAST,BLAST,top1,68,71.62607233005458
+BLAST,BLAST,top1,69,71.98603002223105
+BLAST,BLAST,top1,70,72.34598771440751
+BLAST,BLAST,top1,71,72.43640362760824
+BLAST,BLAST,top1,72,72.61723545400969
+BLAST,BLAST,top1,73,72.97719314618615
+BLAST,BLAST,top1,74,73.06760905938688
+BLAST,BLAST,top1,75,73.24844088578833
+BLAST,BLAST,top1,76,73.33885679898906
+BLAST,BLAST,top1,77,73.42927271218979
+BLAST,BLAST,top1,78,73.78923040436625
+BLAST,BLAST,top1,79,74.05877218334199
+BLAST,BLAST,top1,80,74.32831396231772
+BLAST,BLAST,top1,81,74.83889794274533
+BLAST,BLAST,top1,82,74.92931385594606
+BLAST,BLAST,top1,83,75.28927154812253
+BLAST,BLAST,top1,84,75.649229240299
+BLAST,BLAST,top1,85,76.00918693247546
+BLAST,BLAST,top1,86,76.63868640362766
+BLAST,BLAST,top1,87,76.72910231682839
+BLAST,BLAST,top1,88,76.81951823002912
+BLAST,BLAST,top1,89,77.00035005643056
+BLAST,BLAST,top1,90,77.78047581583392
+BLAST,BLAST,top1,91,77.87089172903465
+BLAST,BLAST,top1,92,77.96130764223538
+BLAST,BLAST,top1,94,78.68122302658831
+BLAST,BLAST,top1,95,79.04118071876478
+BLAST,BLAST,top1,96,79.13159663196551
+BLAST,BLAST,top1,97,79.22201254516624
+BLAST,BLAST,top1,99,79.5819702373427
+BLAST,BLAST,top1,100,79.85151201631844
+BLAST,BLAST,top1,101,79.94192792951917
+BLAST,BLAST,top1,102,80.44474276455277
+BLAST,BLAST,top1,104,80.80470045672924
+BLAST,BLAST,top1,105,81.07424223570497
+BLAST,BLAST,top1,106,81.7639520819076
+BLAST,BLAST,top1,109,81.85436799510833
+BLAST,BLAST,top1,110,81.94478390830906
+BLAST,BLAST,top1,111,82.03519982150979
+BLAST,BLAST,top1,114,82.39515751368626
+BLAST,BLAST,top1,116,82.48557342688699
+BLAST,BLAST,top1,117,82.57598934008772
+BLAST,BLAST,top1,118,82.66640525328845
+BLAST,BLAST,top1,120,83.02636294546491
+BLAST,BLAST,top1,121,83.11677885866564
+BLAST,BLAST,top1,122,83.20719477186637
+BLAST,BLAST,top1,123,83.71777875229398
+BLAST,BLAST,top1,124,84.16815235767118
+BLAST,BLAST,top1,125,84.2585682708719
+BLAST,BLAST,top1,127,84.34898418407263
+BLAST,BLAST,top1,129,84.61852596304837
+BLAST,BLAST,top1,130,84.7089418762491
+BLAST,BLAST,top1,131,84.79935778944983
+BLAST,BLAST,top1,132,84.88977370265056
+BLAST,BLAST,top1,133,85.12304675870843
+BLAST,BLAST,top1,134,85.21346267190916
+BLAST,BLAST,top1,135,85.30387858510989
+BLAST,BLAST,top1,136,85.66383627728635
+BLAST,BLAST,top1,137,85.93337805626209
+BLAST,BLAST,top1,138,86.29333574843855
+BLAST,BLAST,top1,139,86.38375166163928
+BLAST,BLAST,top1,140,86.74370935381575
+BLAST,BLAST,top1,141,87.28279291176723
+BLAST,BLAST,top1,142,87.55233469074297
+BLAST,BLAST,top1,143,87.6427506039437
+BLAST,BLAST,top1,144,88.00270829612016
+BLAST,BLAST,top1,146,88.36266598829663
+BLAST,BLAST,top1,147,88.45308190149736
+BLAST,BLAST,top1,148,88.54349781469809
+BLAST,BLAST,top1,149,88.63391372789881
+BLAST,BLAST,top1,150,88.72432964109954
+BLAST,BLAST,top1,151,88.81474555430027
+BLAST,BLAST,top1,153,89.17470324647674
+BLAST,BLAST,top1,154,89.26511915967747
+BLAST,BLAST,top1,155,89.3555350728782
+BLAST,BLAST,top1,157,89.44595098607893
+BLAST,BLAST,top1,160,89.53636689927966
+BLAST,BLAST,top1,161,89.62678281248039
+BLAST,BLAST,top1,163,89.71719872568111
+BLAST,BLAST,top1,164,89.80761463888184
+BLAST,BLAST,top1,166,90.1052336865009
+BLAST,BLAST,top1,171,90.19564959970162
+BLAST,BLAST,top1,172,90.46519137867736
+BLAST,BLAST,top1,187,90.55560729187809
+BLAST,BLAST,top1,193,90.82514907085383
+BLAST,BLAST,top1,194,91.09469084982956
+BLAST,BLAST,top1,195,91.2375479926867
+BLAST,BLAST,top1,196,91.50708977166244
+BLAST,BLAST,top1,207,91.77663155063817
+BLAST,BLAST,top1,218,92.04617332961391
+BLAST,BLAST,top1,294,92.13658924281464
+BLAST,BLAST,top1,295,92.22700515601537
+BLAST,BLAST,top1,1090,92.3698622988725
+BLAST,BLAST,top1,1131,92.51271944172964
+BLAST,BLAST,top1,2726,92.60313535493037
+BLAST,BLAST,top1,2846,92.87267713390611
+BLAST,BLAST,top1,3796,93.01553427676325
+BLAST,BLAST,top1,5153,93.15839141962039
+BLAST,BLAST,top1,5500,93.30124856247753
+BLAST,BLAST,top1,6453,93.44410570533466
+BLAST,BLAST,top1,7238,93.5345216185354
+BLAST,BLAST,top1,7253,93.67737876139253
+BLAST,BLAST,top1,8601,93.82023590424967
+BLAST,BLAST,top1,9419,93.96309304710681
+BLAST,BLAST,top1,10021,94.10595018996395
+BLAST,BLAST,top1,10563,94.24880733282109
+BLAST,BLAST,top1,13380,94.39166447567823
+BLAST,BLAST,top1,13915,94.53452161853536
+BLAST,BLAST,top1,15612,94.6249375317361
+BLAST,BLAST,top1,16359,94.76779467459323
+BLAST,BLAST,top1,17414,94.85821058779396
+BLAST,BLAST,top1,17575,94.94862650099469
+BLAST,BLAST,top1,22294,95.09148364385183
+BLAST,BLAST,top1,30574,95.23434078670897
+BLAST,BLAST,top1,32225,95.3247566999097
+BLAST,BLAST,top1,96338,95.3247566999097
+ESM-C · cosine,ESM-C_6B,top1,1,1.4074367088607593
+ESM-C · cosine,ESM-C_6B,top1,2,3.9866171152005094
+ESM-C · cosine,ESM-C_6B,top1,3,6.379093092933375
+ESM-C · cosine,ESM-C_6B,top1,4,9.237919403902982
+ESM-C · cosine,ESM-C_6B,top1,5,12.440125744754468
+ESM-C · cosine,ESM-C_6B,top1,6,16.982184310890293
+ESM-C · cosine,ESM-C_6B,top1,7,19.876320777151687
+ESM-C · cosine,ESM-C_6B,top1,8,23.259123046902886
+ESM-C · cosine,ESM-C_6B,top1,9,25.287862576324432
+ESM-C · cosine,ESM-C_6B,top1,10,26.870173534317406
+ESM-C · cosine,ESM-C_6B,top1,11,28.8488722628473
+ESM-C · cosine,ESM-C_6B,top1,12,30.982332896139102
+ESM-C · cosine,ESM-C_6B,top1,13,33.66756026735574
+ESM-C · cosine,ESM-C_6B,top1,14,34.8773755804505
+ESM-C · cosine,ESM-C_6B,top1,15,36.34792415562042
+ESM-C · cosine,ESM-C_6B,top1,16,37.51079491282771
+ESM-C · cosine,ESM-C_6B,top1,17,38.61465499680019
+ESM-C · cosine,ESM-C_6B,top1,18,39.25669242067415
+ESM-C · cosine,ESM-C_6B,top1,19,39.97313460645287
+ESM-C · cosine,ESM-C_6B,top1,20,41.34653646940109
+ESM-C · cosine,ESM-C_6B,top1,21,41.76535960756076
+ESM-C · cosine,ESM-C_6B,top1,22,42.60315111113171
+ESM-C · cosine,ESM-C_6B,top1,23,43.12731241578765
+ESM-C · cosine,ESM-C_6B,top1,24,43.21772832898837
+ESM-C · cosine,ESM-C_6B,top1,25,43.89251592189546
+ESM-C · cosine,ESM-C_6B,top1,26,44.4166772265514
+ESM-C · cosine,ESM-C_6B,top1,27,44.50709313975212
+ESM-C · cosine,ESM-C_6B,top1,28,45.03125444440806
+ESM-C · cosine,ESM-C_6B,top1,29,45.121670357608785
+ESM-C · cosine,ESM-C_6B,top1,30,45.541838424835674
+ESM-C · cosine,ESM-C_6B,top1,31,46.54503324270171
+ESM-C · cosine,ESM-C_6B,top1,32,46.85866344161672
+ESM-C · cosine,ESM-C_6B,top1,33,46.94907935481744
+ESM-C · cosine,ESM-C_6B,top1,34,47.039495268018165
+ESM-C · cosine,ESM-C_6B,top1,35,47.35312546693317
+ESM-C · cosine,ESM-C_6B,top1,36,48.20569399654806
+ESM-C · cosine,ESM-C_6B,top1,37,48.729855301204
+ESM-C · cosine,ESM-C_6B,top1,38,49.282093874503246
+ESM-C · cosine,ESM-C_6B,top1,39,50.09029690254991
+ESM-C · cosine,ESM-C_6B,top1,40,50.18071281575063
+ESM-C · cosine,ESM-C_6B,top1,41,50.27112872895135
+ESM-C · cosine,ESM-C_6B,top1,42,50.8233673022506
+ESM-C · cosine,ESM-C_6B,top1,43,51.0779868279308
+ESM-C · cosine,ESM-C_6B,top1,44,51.332606353611
+ESM-C · cosine,ESM-C_6B,top1,45,51.587225879291196
+ESM-C · cosine,ESM-C_6B,top1,46,51.841845404971394
+ESM-C · cosine,ESM-C_6B,top1,47,52.22988036579117
+ESM-C · cosine,ESM-C_6B,top1,48,52.61791532661094
+ESM-C · cosine,ESM-C_6B,top1,49,52.70833123981166
+ESM-C · cosine,ESM-C_6B,top1,50,53.06828893198813
+ESM-C · cosine,ESM-C_6B,top1,51,53.15870484518885
+ESM-C · cosine,ESM-C_6B,top1,52,53.24912075838957
+ESM-C · cosine,ESM-C_6B,top1,53,53.773282063045514
+ESM-C · cosine,ESM-C_6B,top1,54,54.118317501926434
+ESM-C · cosine,ESM-C_6B,top1,55,54.208733415127156
+ESM-C · cosine,ESM-C_6B,top1,56,54.89709833226257
+ESM-C · cosine,ESM-C_6B,top1,57,55.15171785794277
+ESM-C · cosine,ESM-C_6B,top1,58,55.62955166933725
+ESM-C · cosine,ESM-C_6B,top1,59,55.88417119501745
+ESM-C · cosine,ESM-C_6B,top1,60,56.272206155837225
+ESM-C · cosine,ESM-C_6B,top1,61,56.36262206903795
+ESM-C · cosine,ESM-C_6B,top1,62,56.595895125095815
+ESM-C · cosine,ESM-C_6B,top1,63,56.85051465077601
+ESM-C · cosine,ESM-C_6B,top1,64,57.120056429751756
+ESM-C · cosine,ESM-C_6B,top1,65,57.21047234295248
+ESM-C · cosine,ESM-C_6B,top1,66,57.3008882561532
+ESM-C · cosine,ESM-C_6B,top1,67,57.660845948329666
+ESM-C · cosine,ESM-C_6B,top1,68,57.75126186153039
+ESM-C · cosine,ESM-C_6B,top1,69,58.005881387210586
+ESM-C · cosine,ESM-C_6B,top1,70,58.09629730041131
+ESM-C · cosine,ESM-C_6B,top1,72,58.409927499326315
+ESM-C · cosine,ESM-C_6B,top1,73,58.50034341252704
+ESM-C · cosine,ESM-C_6B,top1,74,58.754962938207235
+ESM-C · cosine,ESM-C_6B,top1,75,58.84537885140796
+ESM-C · cosine,ESM-C_6B,top1,76,58.93579476460868
+ESM-C · cosine,ESM-C_6B,top1,77,59.0262106778094
+ESM-C · cosine,ESM-C_6B,top1,79,59.116626591010125
+ESM-C · cosine,ESM-C_6B,top1,80,59.37124611669032
+ESM-C · cosine,ESM-C_6B,top1,81,59.461662029891045
+ESM-C · cosine,ESM-C_6B,top1,82,59.55207794309177
+ESM-C · cosine,ESM-C_6B,top1,83,59.64249385629249
+ESM-C · cosine,ESM-C_6B,top1,84,59.73290976949321
+ESM-C · cosine,ESM-C_6B,top1,85,59.823325682693934
+ESM-C · cosine,ESM-C_6B,top1,86,60.09286746166968
+ESM-C · cosine,ESM-C_6B,top1,88,60.36240924064542
+ESM-C · cosine,ESM-C_6B,top1,89,60.45282515384614
+ESM-C · cosine,ESM-C_6B,top1,92,60.543241067046864
+ESM-C · cosine,ESM-C_6B,top1,93,60.70744467952634
+ESM-C · cosine,ESM-C_6B,top1,94,60.79786059272706
+ESM-C · cosine,ESM-C_6B,top1,95,61.15781828490353
+ESM-C · cosine,ESM-C_6B,top1,97,61.24823419810425
+ESM-C · cosine,ESM-C_6B,top1,101,61.51777597707999
+ESM-C · cosine,ESM-C_6B,top1,102,61.608191890280715
+ESM-C · cosine,ESM-C_6B,top1,109,62.12902522361405
+ESM-C · cosine,ESM-C_6B,top1,110,62.352239509328335
+ESM-C · cosine,ESM-C_6B,top1,114,62.49509665218548
+ESM-C · cosine,ESM-C_6B,top1,119,62.5855125653862
+ESM-C · cosine,ESM-C_6B,top1,120,62.675928478586926
+ESM-C · cosine,ESM-C_6B,top1,123,62.76634439178765
+ESM-C · cosine,ESM-C_6B,top1,126,62.909201534644794
+ESM-C · cosine,ESM-C_6B,top1,131,63.32936960187168
+ESM-C · cosine,ESM-C_6B,top1,133,63.74953766909857
+ESM-C · cosine,ESM-C_6B,top1,138,64.00415719477877
+ESM-C · cosine,ESM-C_6B,top1,141,64.2736989737545
+ESM-C · cosine,ESM-C_6B,top1,159,64.6938670409814
+ESM-C · cosine,ESM-C_6B,top1,175,64.9170813266957
+ESM-C · cosine,ESM-C_6B,top1,177,65.05993846955283
+ESM-C · cosine,ESM-C_6B,top1,183,65.28315275526712
+ESM-C · cosine,ESM-C_6B,top1,210,65.70332082249402
+ESM-C · cosine,ESM-C_6B,top1,211,65.84617796535116
+ESM-C · cosine,ESM-C_6B,top1,212,66.06939225106545
+ESM-C · cosine,ESM-C_6B,top1,226,66.21224939392259
+ESM-C · cosine,ESM-C_6B,top1,230,66.37645300640206
+ESM-C · cosine,ESM-C_6B,top1,268,66.46686891960279
+ESM-C · cosine,ESM-C_6B,top1,298,66.73641069857852
+ESM-C · cosine,ESM-C_6B,top1,304,66.82682661177925
+ESM-C · cosine,ESM-C_6B,top1,325,67.05004089749355
+ESM-C · cosine,ESM-C_6B,top1,336,67.27325518320784
+ESM-C · cosine,ESM-C_6B,top1,339,67.54279696218357
+ESM-C · cosine,ESM-C_6B,top1,341,67.81233874115931
+ESM-C · cosine,ESM-C_6B,top1,359,67.95519588401645
+ESM-C · cosine,ESM-C_6B,top1,360,68.17841016973074
+ESM-C · cosine,ESM-C_6B,top1,361,68.46412445544503
+ESM-C · cosine,ESM-C_6B,top1,362,68.68733874115932
+ESM-C · cosine,ESM-C_6B,top1,388,68.83019588401646
+ESM-C · cosine,ESM-C_6B,top1,415,69.25036395124336
+ESM-C · cosine,ESM-C_6B,top1,421,69.34077986444409
+ESM-C · cosine,ESM-C_6B,top1,438,69.76094793167098
+ESM-C · cosine,ESM-C_6B,top1,478,69.92515154415045
+ESM-C · cosine,ESM-C_6B,top1,479,70.34531961137735
+ESM-C · cosine,ESM-C_6B,top1,491,70.76548767860425
+ESM-C · cosine,ESM-C_6B,top1,549,70.90834482146138
+ESM-C · cosine,ESM-C_6B,top1,570,70.99876073466211
+ESM-C · cosine,ESM-C_6B,top1,579,71.41892880188901
+ESM-C · cosine,ESM-C_6B,top1,582,71.56178594474615
+ESM-C · cosine,ESM-C_6B,top1,600,71.70464308760329
+ESM-C · cosine,ESM-C_6B,top1,615,71.84750023046043
+ESM-C · cosine,ESM-C_6B,top1,656,71.99035737331756
+ESM-C · cosine,ESM-C_6B,top1,669,72.1332145161747
+ESM-C · cosine,ESM-C_6B,top1,690,72.29741812865417
+ESM-C · cosine,ESM-C_6B,top1,715,72.71758619588107
+ESM-C · cosine,ESM-C_6B,top1,737,72.8080021090818
+ESM-C · cosine,ESM-C_6B,top1,740,72.89841802228253
+ESM-C · cosine,ESM-C_6B,top1,790,73.31858608950942
+ESM-C · cosine,ESM-C_6B,top1,816,73.46144323236656
+ESM-C · cosine,ESM-C_6B,top1,835,73.6043003752237
+ESM-C · cosine,ESM-C_6B,top1,841,73.87384215419944
+ESM-C · cosine,ESM-C_6B,top1,885,73.96425806740017
+ESM-C · cosine,ESM-C_6B,top1,900,74.1071152102573
+ESM-C · cosine,ESM-C_6B,top1,943,74.24997235311444
+ESM-C · cosine,ESM-C_6B,top1,982,74.39282949597158
+ESM-C · cosine,ESM-C_6B,top1,987,74.48324540917231
+ESM-C · cosine,ESM-C_6B,top1,988,74.75278718814805
+ESM-C · cosine,ESM-C_6B,top1,989,74.89564433100519
+ESM-C · cosine,ESM-C_6B,top1,990,75.03850147386233
+ESM-C · cosine,ESM-C_6B,top1,1112,75.2027050863418
+ESM-C · cosine,ESM-C_6B,top1,1144,75.42591937205609
+ESM-C · cosine,ESM-C_6B,top1,1150,75.69546115103182
+ESM-C · cosine,ESM-C_6B,top1,1172,76.11562921825872
+ESM-C · cosine,ESM-C_6B,top1,1185,76.25848636111586
+ESM-C · cosine,ESM-C_6B,top1,1189,76.34890227431659
+ESM-C · cosine,ESM-C_6B,top1,1196,76.57211656003088
+ESM-C · cosine,ESM-C_6B,top1,1197,76.84165833900661
+ESM-C · cosine,ESM-C_6B,top1,1232,77.0648726247209
+ESM-C · cosine,ESM-C_6B,top1,1435,77.20772976757804
+ESM-C · cosine,ESM-C_6B,top1,1439,77.35058691043518
+ESM-C · cosine,ESM-C_6B,top1,1446,77.62012868941092
+ESM-C · cosine,ESM-C_6B,top1,1478,77.71054460261165
+ESM-C · cosine,ESM-C_6B,top1,1506,77.85340174546879
+ESM-C · cosine,ESM-C_6B,top1,1517,77.99625888832593
+ESM-C · cosine,ESM-C_6B,top1,1522,78.13911603118306
+ESM-C · cosine,ESM-C_6B,top1,1531,78.36233031689736
+ESM-C · cosine,ESM-C_6B,top1,1544,78.5051874597545
+ESM-C · cosine,ESM-C_6B,top1,1565,78.64804460261163
+ESM-C · cosine,ESM-C_6B,top1,1584,78.79090174546877
+ESM-C · cosine,ESM-C_6B,top1,1598,78.93375888832591
+ESM-C · cosine,ESM-C_6B,top1,1600,79.1569731740402
+ESM-C · cosine,ESM-C_6B,top1,1638,79.32117678651967
+ESM-C · cosine,ESM-C_6B,top1,1678,79.46403392937681
+ESM-C · cosine,ESM-C_6B,top1,1690,79.60689107223395
+ESM-C · cosine,ESM-C_6B,top1,1731,79.74974821509109
+ESM-C · cosine,ESM-C_6B,top1,1810,79.91395182757056
+ESM-C · cosine,ESM-C_6B,top1,1817,80.0568089704277
+ESM-C · cosine,ESM-C_6B,top1,1824,80.14722488362843
+ESM-C · cosine,ESM-C_6B,top1,1827,80.29008202648556
+ESM-C · cosine,ESM-C_6B,top1,1890,80.3804979396863
+ESM-C · cosine,ESM-C_6B,top1,1908,80.52335508254343
+ESM-C · cosine,ESM-C_6B,top1,1974,80.66621222540057
+ESM-C · cosine,ESM-C_6B,top1,2024,80.80906936825771
+ESM-C · cosine,ESM-C_6B,top1,2061,80.95192651111485
+ESM-C · cosine,ESM-C_6B,top1,2087,81.09478365397199
+ESM-C · cosine,ESM-C_6B,top1,2090,81.25898726645146
+ESM-C · cosine,ESM-C_6B,top1,2104,81.4018444093086
+ESM-C · cosine,ESM-C_6B,top1,2112,81.54470155216573
+ESM-C · cosine,ESM-C_6B,top1,2116,81.68755869502287
+ESM-C · cosine,ESM-C_6B,top1,2133,81.83041583788001
+ESM-C · cosine,ESM-C_6B,top1,2177,81.97327298073715
+ESM-C · cosine,ESM-C_6B,top1,2246,82.11613012359429
+ESM-C · cosine,ESM-C_6B,top1,2258,82.25898726645143
+ESM-C · cosine,ESM-C_6B,top1,2303,82.34940317965216
+ESM-C · cosine,ESM-C_6B,top1,2319,82.4922603225093
+ESM-C · cosine,ESM-C_6B,top1,2342,82.63511746536643
+ESM-C · cosine,ESM-C_6B,top1,2368,82.90465924434217
+ESM-C · cosine,ESM-C_6B,top1,2439,83.12787353005646
+ESM-C · cosine,ESM-C_6B,top1,2444,83.2707306729136
+ESM-C · cosine,ESM-C_6B,top1,2486,83.41358781577074
+ESM-C · cosine,ESM-C_6B,top1,2495,83.64686087182861
+ESM-C · cosine,ESM-C_6B,top1,2506,83.78971801468575
+ESM-C · cosine,ESM-C_6B,top1,2512,84.01293230040004
+ESM-C · cosine,ESM-C_6B,top1,2519,84.15578944325718
+ESM-C · cosine,ESM-C_6B,top1,2569,84.29864658611432
+ESM-C · cosine,ESM-C_6B,top1,2596,84.44150372897145
+ESM-C · cosine,ESM-C_6B,top1,2639,84.5843608718286
+ESM-C · cosine,ESM-C_6B,top1,2848,85.00452893905549
+ESM-C · cosine,ESM-C_6B,top1,2867,85.14738608191263
+ESM-C · cosine,ESM-C_6B,top1,3003,85.29024322476977
+ESM-C · cosine,ESM-C_6B,top1,3004,85.4331003676269
+ESM-C · cosine,ESM-C_6B,top1,3011,85.57595751048405
+ESM-C · cosine,ESM-C_6B,top1,3037,85.71881465334118
+ESM-C · cosine,ESM-C_6B,top1,3041,85.86167179619832
+ESM-C · cosine,ESM-C_6B,top1,3074,86.00452893905546
+ESM-C · cosine,ESM-C_6B,top1,3184,86.1473860819126
+ESM-C · cosine,ESM-C_6B,top1,3237,86.5675541491395
+ESM-C · cosine,ESM-C_6B,top1,3331,86.71041129199664
+ESM-C · cosine,ESM-C_6B,top1,3339,86.85326843485377
+ESM-C · cosine,ESM-C_6B,top1,3463,87.01747204733324
+ESM-C · cosine,ESM-C_6B,top1,3525,87.16032919019038
+ESM-C · cosine,ESM-C_6B,top1,3552,87.30318633304752
+ESM-C · cosine,ESM-C_6B,top1,3586,87.72335440027442
+ESM-C · cosine,ESM-C_6B,top1,3660,87.86621154313156
+ESM-C · cosine,ESM-C_6B,top1,3831,88.0090686859887
+ESM-C · cosine,ESM-C_6B,top1,3854,88.15192582884583
+ESM-C · cosine,ESM-C_6B,top1,3941,88.29478297170297
+ESM-C · cosine,ESM-C_6B,top1,4056,88.43764011456011
+ESM-C · cosine,ESM-C_6B,top1,4090,88.58049725741725
+ESM-C · cosine,ESM-C_6B,top1,4134,88.72335440027439
+ESM-C · cosine,ESM-C_6B,top1,4211,88.86621154313153
+ESM-C · cosine,ESM-C_6B,top1,4303,89.00906868598867
+ESM-C · cosine,ESM-C_6B,top1,4354,89.54815224394015
+ESM-C · cosine,ESM-C_6B,top1,4387,89.69100938679729
+ESM-C · cosine,ESM-C_6B,top1,4851,89.78142529999802
+ESM-C · cosine,ESM-C_6B,top1,4889,89.87184121319875
+ESM-C · cosine,ESM-C_6B,top1,4959,89.96225712639948
+ESM-C · cosine,ESM-C_6B,top1,4967,90.18547141211377
+ESM-C · cosine,ESM-C_6B,top1,5070,90.32832855497091
+ESM-C · cosine,ESM-C_6B,top1,5151,90.59787033394664
+ESM-C · cosine,ESM-C_6B,top1,5498,90.82108461966094
+ESM-C · cosine,ESM-C_6B,top1,5822,90.96394176251808
+ESM-C · cosine,ESM-C_6B,top1,5878,91.10679890537521
+ESM-C · cosine,ESM-C_6B,top1,5885,91.24965604823235
+ESM-C · cosine,ESM-C_6B,top1,5957,91.39251319108949
+ESM-C · cosine,ESM-C_6B,top1,6240,91.61572747680378
+ESM-C · cosine,ESM-C_6B,top1,6305,91.75858461966092
+ESM-C · cosine,ESM-C_6B,top1,6465,91.90144176251806
+ESM-C · cosine,ESM-C_6B,top1,6551,92.12465604823235
+ESM-C · cosine,ESM-C_6B,top1,6739,92.39419782720809
+ESM-C · cosine,ESM-C_6B,top1,6769,92.61741211292238
+ESM-C · cosine,ESM-C_6B,top1,6980,92.84062639863667
+ESM-C · cosine,ESM-C_6B,top1,7062,92.98348354149381
+ESM-C · cosine,ESM-C_6B,top1,7259,93.25302532046955
+ESM-C · cosine,ESM-C_6B,top1,7817,93.52256709944528
+ESM-C · cosine,ESM-C_6B,top1,7862,93.74578138515957
+ESM-C · cosine,ESM-C_6B,top1,8051,93.88863852801671
+ESM-C · cosine,ESM-C_6B,top1,8103,93.97905444121744
+ESM-C · cosine,ESM-C_6B,top1,8510,94.06947035441817
+ESM-C · cosine,ESM-C_6B,top1,10316,94.1598862676189
+ESM-C · cosine,ESM-C_6B,top1,11453,94.3831005533332
+ESM-C · cosine,ESM-C_6B,top1,13678,94.65264233230893
+ESM-C · cosine,ESM-C_6B,top1,14509,94.79549947516607
+ESM-C · cosine,ESM-C_6B,top1,14710,95.0650412541418
+ESM-C · cosine,ESM-C_6B,top1,15775,95.15545716734253
+ESM-C · cosine,ESM-C_6B,top1,17492,95.42499894631827
+ESM-C · cosine,ESM-C_6B,top1,19235,95.56785608917541
+ESM-C · cosine,ESM-C_6B,top1,20031,95.83739786815114
+ESM-C · cosine,ESM-C_6B,top1,20485,95.92781378135187
+ESM-C · cosine,ESM-C_6B,top1,22123,96.19735556032761
+ESM-C · cosine,ESM-C_6B,top1,22522,96.46689733930334
+ESM-C · cosine,ESM-C_6B,top1,23088,96.55731325250407
+ESM-C · cosine,ESM-C_6B,top1,24514,96.82685503147981
+ESM-C · cosine,ESM-C_6B,top1,25476,96.91727094468054
+ESM-C · cosine,ESM-C_6B,top1,25964,97.33743901190743
+ESM-C · cosine,ESM-C_6B,top1,27253,97.42785492510816
+ESM-C · cosine,ESM-C_6B,top1,31840,97.5182708383089
+ESM-C · cosine,ESM-C_6B,top1,32050,97.78781261728463
+ESM-C · cosine,ESM-C_6B,top1,32174,97.87822853048536
+ESM-C · cosine,ESM-C_6B,top1,33632,98.1477703094611
+ESM-C · cosine,ESM-C_6B,top1,34601,98.23818622266182
+ESM-C · cosine,ESM-C_6B,top1,39063,98.32860213586255
+ESM-C · cosine,ESM-C_6B,top1,40104,98.59814391483829
+ESM-C · cosine,ESM-C_6B,top1,43144,98.86768569381402
+ESM-C · cosine,ESM-C_6B,top1,43894,98.95810160701475
+ESM-C · cosine,ESM-C_6B,top1,48466,99.04851752021548
+ESM-C · cosine,ESM-C_6B,top1,55731,99.31805929919122
+ESM-C · cosine,ESM-C_6B,top1,66820,99.58760107816695
+ESM-C · cosine,ESM-C_6B,top1,72208,99.7304582210241
+ESM-C · cosine,ESM-C_6B,top1,88838,99.99999999999983
+ESM-C · cosine,ESM-C_6B,top1,96338,99.99999999999983

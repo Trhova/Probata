@@ -1,0 +1,3 @@
+Method,Rule,Seven-endpoint full AUC
+ProtT5_XL_encoder,logistic,76.85939651748846
+BLAST,top1,68.85850843068923

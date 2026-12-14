@@ -1,0 +1,46 @@
+Comparison,Method,Scope,Before rule,Before reference set,After rule,After reference set,Before,After,Change
+pooling,BLAST,PLA,bitscore/top1,none,bitscore/top7,none,1.8867924528301887,33.9622641509434,32.07547169811321
+pooling,BLAST,Fluorescence,bitscore/top1,none,bitscore/top7,none,28.089887640449437,75.28089887640449,47.19101123595506
+pooling,BLAST,Bacteriocins,bitscore/top1,none,bitscore/top7,none,51,46,-5
+pooling,BLAST,Antibiotic resistance,bitscore/top1,none,bitscore/top7,none,79.60694514874916,75.37134465855308,-4.235600490196077
+pooling,BLAST,Four-collection mean,bitscore/top1,none,bitscore/top7,none,40.14590631050719,57.653626921475244,17.50772061096805
+pooling,ESM-1b,PLA,raw/top1,none,raw/top4,none,35.84905660377358,39.62264150943396,3.7735849056603783
+pooling,ESM-1b,Fluorescence,raw/top1,none,raw/top4,none,67.41573033707866,62.92134831460674,-4.4943820224719175
+pooling,ESM-1b,Bacteriocins,raw/top1,none,raw/top4,none,48,68,20
+pooling,ESM-1b,Antibiotic resistance,raw/top1,none,raw/top4,none,82.43006254225828,85.62478870858689,3.194726166328607
+pooling,ESM-1b,Four-collection mean,raw/top1,none,raw/top4,none,58.42371237077763,64.0421946331569,5.618482262379267
+pooling,ProtT5,PLA,raw/top1,none,raw/top4,none,15.09433962264151,41.509433962264154,26.415094339622645
+pooling,ProtT5,Fluorescence,raw/top1,none,raw/top4,none,19.10112359550562,69.66292134831461,50.56179775280899
+pooling,ProtT5,Bacteriocins,raw/top1,none,raw/top4,none,74,75,1
+pooling,ProtT5,Antibiotic resistance,raw/top1,none,raw/top4,none,79.52269269776876,78.25177484787018,-1.2709178498985807
+pooling,ProtT5,Four-collection mean,raw/top1,none,raw/top4,none,46.929538978978975,66.10603253961224,19.17649356063327
+pooling,ESM-C,PLA,raw/top1,none,raw/top4,none,18.867924528301888,32.075471698113205,13.207547169811317
+pooling,ESM-C,Fluorescence,raw/top1,none,raw/top4,none,67.41573033707866,64.04494382022472,-3.37078651685394
+pooling,ESM-C,Bacteriocins,raw/top1,none,raw/top4,none,6,26,20
+pooling,ESM-C,Antibiotic resistance,raw/top1,none,raw/top4,none,61.10125084516565,67.51209643340094,6.41084558823529
+pooling,ESM-C,Four-collection mean,raw/top1,none,raw/top4,none,38.34622642763655,47.40812798793472,9.061901560298168
+pooling,ProstT5,PLA,raw/top1,none,raw/top4,none,7.547169811320755,30.18867924528302,22.641509433962263
+pooling,ProstT5,Fluorescence,raw/top1,none,raw/top4,none,12.359550561797754,70.78651685393258,58.42696629213483
+pooling,ProstT5,Bacteriocins,raw/top1,none,raw/top4,none,43,52,9
+pooling,ProstT5,Antibiotic resistance,raw/top1,none,raw/top4,none,80.41170131845841,77.25606406355645,-3.1556372549019613
+pooling,ProstT5,Four-collection mean,raw/top1,none,raw/top4,none,35.82960542289423,57.557815040693015,21.728209617798782
+whitening,ESM-1b,PLA,raw/top4,none,w1.0_s0/top4,none,39.62264150943396,43.39622641509434,3.7735849056603783
+whitening,ESM-1b,Fluorescence,raw/top4,none,w1.0_s0/top4,none,62.92134831460674,79.7752808988764,16.853932584269664
+whitening,ESM-1b,Bacteriocins,raw/top4,none,w1.0_s0/top4,none,68,71,3
+whitening,ESM-1b,Antibiotic resistance,raw/top4,none,w1.0_s0/top4,none,85.62478870858689,78.11469954361054,-7.51008916497635
+whitening,ESM-1b,Four-collection mean,raw/top4,none,w1.0_s0/top4,none,64.0421946331569,68.07155171439533,4.02935708123843
+whitening,ProtT5,PLA,raw/top4,none,w1.0_s0/top4,none,41.509433962264154,43.39622641509434,1.8867924528301856
+whitening,ProtT5,Fluorescence,raw/top4,none,w1.0_s0/top4,none,69.66292134831461,41.57303370786517,-28.08988764044944
+whitening,ProtT5,Bacteriocins,raw/top4,none,w1.0_s0/top4,none,75,70,-5
+whitening,ProtT5,Antibiotic resistance,raw/top4,none,w1.0_s0/top4,none,78.25177484787018,77.22912440838404,-1.0226504394861422
+whitening,ProtT5,Four-collection mean,raw/top4,none,w1.0_s0/top4,none,66.10603253961224,58.04959613283589,-8.056436406776356
+whitening,ESM-C,PLA,raw/top4,none,w1.0_s0/top4,none,32.075471698113205,39.62264150943396,7.547169811320757
+whitening,ESM-C,Fluorescence,raw/top4,none,w1.0_s0/top4,none,64.04494382022472,79.7752808988764,15.730337078651687
+whitening,ESM-C,Bacteriocins,raw/top4,none,w1.0_s0/top4,none,26,85,59
+whitening,ESM-C,Antibiotic resistance,raw/top4,none,w1.0_s0/top4,none,67.51209643340094,82.43006254225828,14.917966108857343
+whitening,ESM-C,Four-collection mean,raw/top4,none,w1.0_s0/top4,none,47.40812798793472,71.70699623764216,24.29886824970744
+whitening,ProstT5,PLA,raw/top4,none,w1.0_s0/top4,none,30.18867924528302,45.283018867924525,15.094339622641506
+whitening,ProstT5,Fluorescence,raw/top4,none,w1.0_s0/top4,none,70.78651685393258,74.15730337078652,3.37078651685394
+whitening,ProstT5,Bacteriocins,raw/top4,none,w1.0_s0/top4,none,52,73,21
+whitening,ProstT5,Antibiotic resistance,raw/top4,none,w1.0_s0/top4,none,77.25606406355645,77.91846264367817,0.6623985801217174
+whitening,ProstT5,Four-collection mean,raw/top4,none,w1.0_s0/top4,none,57.557815040693015,67.5896962205973,10.031881179904289
