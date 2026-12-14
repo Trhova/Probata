@@ -8,3 +8,15 @@ authors:
   - family-names: Sommer
     given-names: Morten Otto Alexander
 repository-code: "https://github.com/Trhova/Probata"
+license: MIT
+references:
+  - type: data
+    title: "Probata: a benchmark for activity-directed protein retrieval"
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25186455"
+    notes: "Unpublished dataset. Zenodo has reserved the DOI."
+    authors:
+      - family-names: Vaaben
+        given-names: Troels Holger
+      - family-names: Sommer
+        given-names: Morten Otto Alexander

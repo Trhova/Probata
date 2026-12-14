@@ -40,9 +40,14 @@ The check compares totals, weighting, paired differences and areas across panels
 - **F4** ranks each target separately. The labels `none`, `random30` and `id30` denote all eligible references, a random subset matched in size, and references below 30% global sequence identity.
 - **S2** averages seven endpoints. **S3** averages four collections. S3a uses four matches for BLAST, while S3c–d compare one with seven. **S4** weights each of 544 targets equally. Area summaries use each search’s own size, so integrating displayed curves on their common grid can differ slightly.
 
-## Availability
+## Data and code
 
-This repository contains figure-level data and plotting code. It does not rerun searches from sequences. A separate Zenodo deposit is planned for the benchmark and its metadata. No public DOI has been issued.
+The scripts in this repository redraw the figures from the accompanying panel data. The [MIT licence](LICENSE) covers the code.
 
-Troels Holger Vaaben and Morten Otto Alexander Sommer · Technical University of Denmark
+Zenodo has reserved DOI [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455) for the Probata dataset. The DOI will resolve when the dataset is published. The authors' data curation is licensed under CC BY 4.0. Third-party material retains its original terms.
 
+## Citation
+
+Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo, unpublished dataset. Reserved DOI 10.5281/zenodo.25186455.
+
+The accompanying manuscript is *Probata: benchmarking protein language models for activity-directed protein retrieval*.
