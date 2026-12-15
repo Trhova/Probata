@@ -1,6 +1,6 @@
 # Probata
 
-**Benchmarking protein language models for activity-directed protein retrieval**
+**Benchmarking protein language models for protein retrieval using experimentally supported activities**
 
 Given a few proteins with a known activity, how many more can a search recover among the first 25 candidates? Probata links 544 sequences to experimental evidence across four collections and seven activity endpoints. Related sequences and constructs were held out together in 33 searches against 96,244 background proteins.
 
@@ -42,7 +42,7 @@ The check compares totals, weighting, paired differences and areas across panels
 
 ## How to cite Probata
 
-- **Paper** — Vaaben TH and Sommer MOA. *Probata: benchmarking protein language models for activity-directed protein retrieval*.
+- **Paper** — Vaaben TH and Sommer MOA. *Probata: benchmarking protein language models for protein retrieval using experimentally supported activities*.
 - **Dataset** — Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo. The reserved DOI [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455) will resolve on publication.
 - **Plotting code** — Cite [Probata figure scripts](CITATION.cff) and include the commit you used. These scripts redraw the panels from the supplied data.
 
