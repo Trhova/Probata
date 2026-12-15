@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Please cite the Probata manuscript when using this figure collection."
-title: "Probata: benchmarking protein language models for activity-directed protein retrieval"
+message: "Cite this software and the commit used for the figure scripts. See the README for separate paper and dataset citations."
+title: "Probata figure scripts"
 type: software
 authors:
   - family-names: Vaaben

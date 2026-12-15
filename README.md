@@ -38,16 +38,12 @@ The check compares totals, weighting, paired differences and areas across panels
 - **F2 and F3** use equal collection weights for normalized recovery. The four antibiotic selections share one collection weight. The fluorescence shortlists can hold 89 of 158 targets.
 - **F3d–e** measure neighbours among catalogue entries only. These are group-weighted comparisons.
 - **F4** ranks each target separately. The labels `none`, `random30` and `id30` denote all eligible references, a random subset matched in size, and references below 30% global sequence identity.
-- **S2** averages seven endpoints. **S3** averages four collections. S3a uses four matches for BLAST, while S3c–d compare one with seven. **S4** weights each of 544 targets equally. Area summaries use each search’s own size, so integrating displayed curves on their common grid can differ slightly.
+- **S2** averages seven endpoints. **S3** averages four collections. S3a uses four matches for BLAST, while S3c–d compare one with seven. **S4** gives each of the 544 targets equal weight in the overall summaries. The resistance column in S4c–d gives each of the four drug endpoints equal weight. Area summaries use each search’s own size, so integrating displayed curves on their common grid can differ slightly.
 
-## Data and code
+## How to cite Probata
 
-The scripts in this repository redraw the figures from the accompanying panel data. The [MIT licence](LICENSE) covers the code.
+- **Paper** — Vaaben TH and Sommer MOA. *Probata: benchmarking protein language models for activity-directed protein retrieval*.
+- **Dataset** — Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo. The reserved DOI [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455) will resolve on publication.
+- **Plotting code** — Cite [Probata figure scripts](CITATION.cff) and include the commit you used. These scripts redraw the panels from the supplied data.
 
-Zenodo has reserved DOI [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455) for the Probata dataset. The DOI will resolve when the dataset is published. The authors' data curation is licensed under CC BY 4.0. Third-party material retains its original terms.
-
-## Citation
-
-Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo, unpublished dataset. Reserved DOI 10.5281/zenodo.25186455.
-
-The accompanying manuscript is *Probata: benchmarking protein language models for activity-directed protein retrieval*.
+The [MIT licence](LICENSE) covers the code. The authors’ data curation is licensed under CC BY 4.0. Third-party material retains its original terms.
