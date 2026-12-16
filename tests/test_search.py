@@ -16,6 +16,7 @@ import numpy as np
 
 from probata.classifiers import group_balanced_weights
 from probata.cohort import Cohort, size_matched_subset
+from probata.embeddings import Deposit, file_sha256
 from probata.retrieval import cosine_matrix, pool_top, rank_of_targets
 from probata.sequence_baselines import pool_bitscores, pool_evalues
 from probata.whitening import background_statistics, unit_rows, whiten_rows
@@ -145,6 +146,49 @@ class TestWeighting(unittest.TestCase):
         self.assertAlmostEqual(positives.sum(), zeros.sum())
         self.assertAlmostEqual(positives[0] + positives[1], positives[2])
         self.assertAlmostEqual(zeros[0], zeros[1])
+
+
+class TestDeposit(unittest.TestCase):
+    """A three-protein deposit with one encoder and a manifest one level up."""
+
+    def build(self, root):
+        root = Path(root)
+        vectors = root / "vectors"
+        vectors.mkdir()
+        (vectors / "ids.tsv").write_text(
+            "sequence_sha256\trole\naa\tbackground\nbb\tbank\ncc\ttarget\n")
+        (vectors / "bank.tsv").write_text("sequence_sha256\tgroup_id\tsplit\nbb\tg1\ttrain\n")
+        np.save(vectors / "E.npy", np.arange(6, dtype=np.float32).reshape(3, 2))
+        digest = file_sha256(vectors / "E.npy")
+        (root / "manifest.json").write_text(json.dumps(
+            dict(files={"vectors/E.npy": dict(bytes=0, sha256=digest)})))
+        return vectors, digest
+
+    def test_roles_rows_and_manifest(self):
+        with tempfile.TemporaryDirectory() as root:
+            vectors, _ = self.build(root)
+            deposit = Deposit(vectors)
+            self.assertEqual((deposit.background, deposit.targets), (["aa"], ["cc"]))
+            self.assertEqual(deposit.encoders, ["E"])
+            np.testing.assert_array_equal(deposit.rows("E", ["cc", "aa"]),
+                                          [[4.0, 5.0], [0.0, 1.0]])
+            self.assertEqual(deposit.bank("E")["train_ids"], ["bb"])
+            self.assertEqual(deposit.verify(), ["vectors/E.npy"])
+
+    def test_changed_bytes_are_rejected(self):
+        with tempfile.TemporaryDirectory() as root:
+            vectors, _ = self.build(root)
+            np.save(vectors / "E.npy", np.zeros((3, 2), dtype=np.float32))
+            with self.assertRaises(ValueError):
+                Deposit(vectors).verify()
+
+    def test_rows_must_be_in_hash_order(self):
+        with tempfile.TemporaryDirectory() as root:
+            vectors, _ = self.build(root)
+            (vectors / "ids.tsv").write_text(
+                "sequence_sha256\trole\ncc\ttarget\nbb\tbank\naa\tbackground\n")
+            with self.assertRaises(ValueError):
+                Deposit(vectors)
 
 
 class TestCohort(unittest.TestCase):

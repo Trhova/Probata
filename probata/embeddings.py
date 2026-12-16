@@ -12,7 +12,9 @@ protein, in ascending sequence-hash order, together with the shared axis:
 ``<encoder>.npy``
     the vectors, one row per ``ids.tsv`` line.
 ``manifest.json``
-    encoder identifiers, pinned model revisions, widths and a SHA-256 per file.
+    encoder identifiers, pinned model revisions, widths, and the size and SHA-256 of every
+    file of the deposit. It sits beside the vectors or one level up, beside the alignment
+    and PLMSearch archives, and ``verify`` checks the files it finds.
 
 Vectors are the mean over residues of the final encoder layer, reduced in float64 and
 stored as float32. ``scripts/extract_embeddings.py`` regenerates them from sequences on a
@@ -62,8 +64,14 @@ class Deposit:
         self.bank_split = {r["sequence_sha256"]: r["split"] for r in bank}
         if set(self.bank_ids) != {h for h, role in self.role.items() if role == "bank"}:
             raise ValueError("Bank membership differs between ids.tsv and bank.tsv")
-        manifest = self.directory / "manifest.json"
-        self.manifest = json.loads(manifest.read_text()) if manifest.exists() else {}
+        # The manifest describes the whole deposit, so it sits either beside the vectors
+        # or one level up, beside the alignment and PLMSearch archives.
+        self.manifest, self.manifest_root = {}, self.directory
+        for root in (self.directory, self.directory.parent):
+            if (root / "manifest.json").is_file():
+                self.manifest = json.loads((root / "manifest.json").read_text())
+                self.manifest_root = root
+                break
 
     @property
     def encoders(self):
@@ -91,11 +99,18 @@ class Deposit:
                     dev_x=self.rows(encoder, dev, matrix))
 
     def verify(self):
-        """Check every declared file digest in the manifest."""
-        checked = {}
-        for name, expected in self.manifest.get("files", {}).items():
-            actual = file_sha256(self.directory / name)
-            if actual != expected:
+        """Check the digest of every manifest file that is present.
+
+        Returns the names checked. A deposit without a manifest, or one holding only the
+        vectors, passes on the files it has; a file whose bytes differ is an error.
+        """
+        checked = []
+        for name, entry in self.manifest.get("files", {}).items():
+            path = self.manifest_root / name
+            if not path.is_file():
+                continue
+            expected = entry["sha256"] if isinstance(entry, dict) else entry
+            if file_sha256(path) != expected:
                 raise ValueError("Deposit file digest differs: " + name)
-            checked[name] = actual
+            checked.append(name)
         return checked
