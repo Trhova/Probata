@@ -242,7 +242,7 @@ def full(pdf, prefix):
             "Full-ranking area",
             read("S2c").pivot(
                 index="Procedure", columns="Scope", values="Full-ranking AUC"
-            ),
+            ).sort_values("seven"),
             "barh",
         )
         return
@@ -250,7 +250,9 @@ def full(pdf, prefix):
         for (comparison, scope), g in read(prefix + letter).groupby(
             ["Comparison", "Scope"]
         ):
-            metric = "Recovery@25 (%)" if letter == "c" else "Full-ranking area"
+            metric = "Full-ranking area"
+            if letter == "c":
+                metric = "Recall@25 (%)" if prefix == "S4" else "Recovery@25 (%)"
             fig, ax = page(f"{prefix + letter}   {scope} · {comparison}")
             ax.hlines(g.Method, g.Before, g.After, color="#a3afbf")
             ax.scatter(
