@@ -43,7 +43,7 @@ The check compares totals, weighting, paired differences and areas across panels
 ## How to cite Probata
 
 - **Paper** — Vaaben TH and Sommer MOA. *Probata: benchmarking protein language models for protein retrieval using experimentally supported activities*.
-- **Dataset** — Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo. The reserved DOI [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455) will resolve on publication.
+- **Dataset** — Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo (2026). [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455). The concept DOI [10.5281/zenodo.25186454](https://doi.org/10.5281/zenodo.25186454) always resolves to the latest version.
 - **Plotting code** — Cite [Probata figure scripts](CITATION.cff) and include the commit you used. These scripts redraw the panels from the supplied data.
 
 The [MIT licence](LICENSE) covers the code. The authors’ data curation is licensed under CC BY 4.0. Third-party material retains its original terms.

@@ -14,7 +14,7 @@ references:
     title: "Probata: a benchmark for activity-directed protein retrieval"
     version: "1.0.0"
     doi: "10.5281/zenodo.25186455"
-    notes: "Unpublished dataset. Zenodo has reserved the DOI."
+    notes: "Published dataset. The concept DOI 10.5281/zenodo.25186454 resolves to the latest version."
     authors:
       - family-names: Vaaben
         given-names: Troels Holger
