@@ -21,11 +21,7 @@ We compared BLAST, PLMSearch and four protein language models. Averaging several
 
 ## Reproduce the analysis
 
-The statistical analysis starts with [anonymous rank counts and paired subsampling results](inputs/README.md). It calculates recovery, full-ranking areas, first-hit ranks, changes between procedures and uncertainty across reference draws. It runs on CPU and requires no network connection after installation.
-
-**Scope.** The inputs capture the outcomes of scoring the held-out targets. The repository does not run sequence searches or regenerate embeddings and fitted classifiers from the [Zenodo dataset](https://doi.org/10.5281/zenodo.25186455).
-
-Use Python 3.12 from the repository root. The tested environment used Python 3.12.3, NumPy 2.5.3, pandas 2.3.3 and Matplotlib 3.11.2.
+Use Python 3.12 from the repository root. The tested environment used Python 3.12.3, NumPy 2.5.3, pandas 2.3.3, scikit-learn 1.8.0 and Matplotlib 3.11.2.
 
 ```sh
 python -m venv .venv
@@ -37,11 +33,44 @@ python scripts/verify_analysis.py
 python scripts/redraw.py --recomputed
 ```
 
-The analysis runs independently of the figure tables. In `results/`, start with `scores.csv` for endpoint and collection results or `contrasts.csv` for paired procedure comparisons. The other outputs are `weights.csv`, `first_hits.csv`, `curves.csv.gz` and `sensitivity.csv`.
+This recomputes the statistics from the [per-target held-out ranks](inputs/README.md): recovery, full-ranking areas, first-hit ranks, changes between procedures and uncertainty across reference draws. It runs on CPU and requires no network connection after installation. In `results/`, start with `scores.csv` for endpoint and collection results or `contrasts.csv` for paired procedure comparisons. The other outputs are `weights.csv`, `first_hits.csv`, `curves.csv.gz` and `sensitivity.csv`.
 
 The verifier compares the computed statistics with 34 panel tables. The redraw command uses the recomputed values for Figures 1, 2, 3f–h, 4 and S1–S4, retaining the original labels and plotted depths. Figure 3a–e uses the supplied projection, density and neighbourhood tables. The plotting script writes one multipage PDF per figure in `redrawn/`. It separates collections or procedures where needed for readability. The original, typeset figures are in `figures/`.
 
 For a quick check and redraw from the published tables alone, use `python scripts/check.py` and `python scripts/redraw.py`.
+
+## Recompute the ranks
+
+`scripts/search.py` produces those ranks from per-protein embeddings and the deposited sequence-search outputs, so the search itself is reproducible and not only its outcome.
+
+| Stage | What it computes |
+|---|---|
+| `--stage direct` | Cosine retrieval per encoder, raw and after background whitening, pooling the best match and the mean of the best 2 to 10 matches, for all eligible references and for the restricted conditions. |
+| `--stage fitted` | The group-balanced logistic readouts, raw and whitened, with regularisation selected inside the references. |
+| `--stage sequence` | BLAST bit-score pooling at depths 1 to 10, the seven-alignment E-value control and released PLMSearch scores with its Pfam clan gate. |
+| `--merge` | Collects the stage files into one per-target rank table. |
+
+```sh
+python scripts/search.py --deposit DEPOSIT/vectors --stage direct
+python scripts/search.py --deposit DEPOSIT/vectors --stage fitted
+python scripts/search.py --deposit DEPOSIT/vectors --stage sequence \
+    --alignments DEPOSIT/alignments --plmsearch DEPOSIT/plmsearch
+python scripts/search.py --merge
+python scripts/compare_ranks.py
+python scripts/analyse.py --ranks recomputed/target_ranks.csv.gz --out recomputed/results
+```
+
+Every stage runs on CPU. On twelve cores each encoder's direct stage took about three minutes and its fitted stage two to six minutes, and the sequence stage took four minutes.
+
+`scripts/extract_embeddings.py` regenerates the embeddings from sequence with the four encoders pinned by revision or weight digest. It is the only stage that needs a GPU, and the only one a user may skip by taking the vectors from the deposit instead.
+
+The deposit holds `vectors/` (one float32 array per encoder with 100,788 rows, plus `ids.tsv` and `bank.tsv`), `alignments/` (one file per search with the reported BLAST alignments, and the benchmark-wide E-value floor) and `plmsearch/` (the released model's scores, its reference axis and the Pfam clan table). `probata/embeddings.py` and `probata/sequence_baselines.py` document the columns of each file. The direct and sequence stages need about 4 GB of memory; the ESM-C fitted stage needs about 10 GB.
+
+**Scope.** The repository recomputes the whitening, the direct and pooled retrieval, the fitted readouts, the grouped evaluation over 304 dependency groups and 33 searches, the sequence-baseline pooling, and every published statistic and figure that follows from them. It does not run BLAST or the PLMSearch model: those tools' outputs for this benchmark are deposited and the repository applies the published scoring and pooling rules to them. It also does not redraw the reference-count sweep's own draws, which rescore 26,400 reference subsets per procedure; `inputs/draws.csv.gz` holds their hit counts and the analysis aggregates them. Figure 3a–e uses the deposited projection, density and neighbourhood tables.
+
+### Reproducing the published ranks
+
+`scripts/compare_ranks.py` matches each recomputed rank against the archived rank of the same target, procedure and search, and reports agreement per rule rather than assuming it. 75,535 of 75,616 archived ranks reproduce exactly. ESM-1b, ProtT5 and PLMSearch reproduce every rank; the remaining 81 come from the archive's mixed precision, from eigenvector rounding in the whitening, and from one search whose regularisation grid is exactly tied. [The reproduction report](reports/reproduction.md) gives the comparison per rule, each discrepancy, its cause and its effect on the published statistics, which is nil except for the ProstT5 fitted readout.
 
 ## Reading the results
 

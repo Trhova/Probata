@@ -1,5 +1,6 @@
-"""Recompute the paper's recovery statistics from anonymous held-out rank counts."""
+"""Recompute the paper's recovery statistics from the held-out ranks of every target."""
 
+import argparse
 import hashlib
 from pathlib import Path
 
@@ -12,6 +13,8 @@ RESULTS = ROOT / "results"
 KEY = ["method", "rule", "condition"]
 PERCENTAGES = ["recall25", "recall100", "normalized25", "full_auc"]
 COUNTS = ["targets", "hits25", "hits100"]
+#: Per-target ranks of the published analysis. ``--ranks`` selects a recomputed table.
+ARCHIVED_RANKS = INPUTS / "target_ranks.csv.gz"
 
 
 def check_inputs():
@@ -21,9 +24,21 @@ def check_inputs():
             raise ValueError(f"Input checksum mismatch for {name}")
 
 
-def load_ranks():
+def rank_histogram(path):
+    """Collapse per-target ranks into one row per occupied rank bin of each search."""
+    targets = pd.read_csv(path)
+    required = set(KEY + ["endpoint", "fold", "target", "rank"])
+    if not required <= set(targets.columns):
+        raise ValueError(f"{path} lacks {sorted(required - set(targets.columns))}")
+    if targets.duplicated(KEY + ["endpoint", "fold", "target"]).any():
+        raise ValueError("More than one rank for the same target and procedure")
+    counted = targets.groupby(KEY + ["endpoint", "fold", "rank"], as_index=False).size()
+    return counted.rename(columns={"size": "count"})
+
+
+def load_ranks(path=None):
     searches = pd.read_csv(INPUTS / "searches.csv")
-    ranks = pd.read_csv(INPUTS / "ranks.csv.gz")
+    ranks = rank_histogram(path or ARCHIVED_RANKS)
     unit = ["endpoint", "fold"]
     if searches.duplicated(unit).any() or ranks.duplicated(KEY + unit + ["rank"]).any():
         raise ValueError("Duplicate search or rank bin")
@@ -129,6 +144,15 @@ SOURCE_RULES = {
 }
 
 
+def covers_draws(scores):
+    """Whether the analysed ranks hold every procedure the reference sweep pairs against."""
+    draws = pd.read_csv(INPUTS / "draws.csv.gz", usecols=["method", "rule"]).drop_duplicates()
+    wanted = {(m, SOURCE_RULES[r], "none") for m, r in draws.itertuples(index=False, name=None)}
+    # Every rule is also compared with the BLAST rule of the same pooling depth.
+    wanted |= {("BLAST", rule.replace("white", "top"), "none") for _, rule, _ in wanted}
+    return wanted <= set(scores.index.droplevel("scope"))
+
+
 def sensitivity(searches, w, scores):
     """Match draws before taking differences or percentiles."""
     draws = pd.read_csv(INPUTS / "draws.csv.gz")
@@ -199,24 +223,35 @@ def contrasts(scores):
 
 
 def main():
-    check_inputs()
-    searches, rows = load_ranks()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--ranks",
+        type=Path,
+        help="per-target rank table to analyse instead of the archived one",
+    )
+    parser.add_argument("--out", type=Path, default=RESULTS)
+    args = parser.parse_args()
+    if args.ranks is None:
+        check_inputs()
+    searches, rows = load_ranks(args.ranks)
     w = weights(searches)
     scores = summarize(endpoint_scores(searches, rows), w)
-    few = sensitivity(searches, w, scores)
-    RESULTS.mkdir(exist_ok=True)
-    scores.to_csv(RESULTS / "scores.csv")
-    contrasts(scores).to_csv(RESULTS / "contrasts.csv")
-    w.to_csv(RESULTS / "weights.csv", index_label="scope")
-    first_hits(rows).to_csv(RESULTS / "first_hits.csv")
-    few.to_csv(RESULTS / "sensitivity.csv", index=False)
+    results = args.out
+    results.mkdir(parents=True, exist_ok=True)
+    scores.to_csv(results / "scores.csv")
+    contrasts(scores).to_csv(results / "contrasts.csv")
+    w.to_csv(results / "weights.csv", index_label="scope")
+    first_hits(rows).to_csv(results / "first_hits.csv")
+    few = sensitivity(searches, w, scores) if covers_draws(scores) else pd.DataFrame()
+    few.to_csv(results / "sensitivity.csv", index=False)
     curves(searches, rows, w).to_csv(
-        RESULTS / "curves.csv.gz",
+        results / "curves.csv.gz",
         index=False,
         compression={"method": "gzip", "mtime": 0},
     )
     print(
-        f"Wrote {len(scores)} score rows and {len(few)} sensitivity summaries in results/"
+        f"Wrote {len(scores)} score rows and {len(few)} sensitivity summaries "
+        f"in {results.relative_to(ROOT) if results.is_relative_to(ROOT) else results}/"
     )
 
 
