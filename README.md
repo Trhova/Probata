@@ -19,19 +19,29 @@ We compared BLAST, PLMSearch and four protein language models. Averaging several
 
 [Browse the panel index](data/index.csv) or start with [the whitening comparison](data/F3g.csv). Each file contains one panel or part of a panel. For example, F3g gives recovery before and after whitening at the same pooling depth. The last column is the difference in percentage points.
 
-## Check the data and redraw the panels
+## Reproduce the analysis
 
-Use Python 3.12 from the repository root.
+The statistical analysis starts with [anonymous rank counts and paired subsampling results](inputs/README.md). It calculates recovery, full-ranking areas, first-hit ranks, changes between procedures and uncertainty across reference draws. It runs on CPU and requires no network connection after installation.
+
+**Scope.** The inputs capture the outcomes of scoring the held-out targets. The repository does not run sequence searches or regenerate embeddings and fitted classifiers from the [Zenodo dataset](https://doi.org/10.5281/zenodo.25186455).
+
+Use Python 3.12 from the repository root. The tested environment used Python 3.12.3, NumPy 2.5.3, pandas 2.3.3 and Matplotlib 3.11.2.
 
 ```sh
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python scripts/check.py
-python scripts/redraw.py
+python -m unittest discover -s tests
+python scripts/analyse.py
+python scripts/verify_analysis.py
+python scripts/redraw.py --recomputed
 ```
 
-The check compares totals, weighting, paired differences and areas across panels. The plotting script writes one multipage PDF per figure in `redrawn/`. It separates collections or procedures where needed for readability. The original, typeset figures are in `figures/`. No GPU or model downloads are required.
+The analysis runs independently of the figure tables. In `results/`, start with `scores.csv` for endpoint and collection results or `contrasts.csv` for paired procedure comparisons. The other outputs are `weights.csv`, `first_hits.csv`, `curves.csv.gz` and `sensitivity.csv`.
+
+The verifier compares the computed statistics with 34 panel tables. The redraw command uses the recomputed values for Figures 1, 2, 3f–h, 4 and S1–S4, retaining the original labels and plotted depths. Figure 3a–e uses the supplied projection, density and neighbourhood tables. The plotting script writes one multipage PDF per figure in `redrawn/`. It separates collections or procedures where needed for readability. The original, typeset figures are in `figures/`.
+
+For a quick check and redraw from the published tables alone, use `python scripts/check.py` and `python scripts/redraw.py`.
 
 ## Reading the results
 
@@ -44,6 +54,6 @@ The check compares totals, weighting, paired differences and areas across panels
 
 - **Paper** — Vaaben TH and Sommer MOA. *Probata: benchmarking protein language models for protein retrieval using experimentally supported activities*.
 - **Dataset** — Vaaben TH and Sommer MOA. *Probata: a benchmark for activity-directed protein retrieval*. Version 1.0.0. Zenodo (2026). [10.5281/zenodo.25186455](https://doi.org/10.5281/zenodo.25186455). The concept DOI [10.5281/zenodo.25186454](https://doi.org/10.5281/zenodo.25186454) always resolves to the latest version.
-- **Plotting code** — Cite [Probata figure scripts](CITATION.cff) and include the commit you used. These scripts redraw the panels from the supplied data.
+- **Analysis and plotting code** — Cite [Probata analysis and figure scripts](CITATION.cff) and include the commit you used.
 
 The [MIT licence](LICENSE) covers the code. The authors’ data curation is licensed under CC BY 4.0. Third-party material retains its original terms.

@@ -1,4 +1,6 @@
-"""Redraw individual panels from aggregate CSV files, without model inference."""
+"""Redraw individual panels from published or independently recomputed values."""
+
+import argparse
 
 import matplotlib
 
@@ -268,6 +270,14 @@ def full(pdf, prefix):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--recomputed", action="store_true",
+                        help="Use verified statistical results from scripts/analyse.py")
+    if parser.parse_args().recomputed:
+        from check import frames
+        from verify_analysis import rebuild_panels
+
+        frames.update(rebuild_panels())
     check()
     for prefix, draw in zip(
         ["F1", "F2", "F3", "F4", "S1", "S2", "S3", "S4"],
