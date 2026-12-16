@@ -60,6 +60,11 @@ def read_ranks(path):
         return list(csv.DictReader(handle))
 
 
+def shown(path):
+    """Report a path relative to the repository when it sits inside it."""
+    return path.relative_to(ROOT) if path.is_relative_to(ROOT) else path
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -93,7 +98,7 @@ def main():
             path = args.out / f"{args.stage}_{encoder}.csv.gz"
             count = write_ranks(path, records)
             print(f"{encoder}: {count} {args.stage} ranks in {time.monotonic() - started:.0f}s "
-                  f"-> {path.relative_to(ROOT)}")
+                  f"-> {shown(path)}")
 
     if args.stage == "sequence":
         if args.alignments is None or args.deposit is None:
@@ -124,7 +129,7 @@ def main():
         if not merged:
             parser.error("No stage files to merge")
         count = write_ranks(args.out / "target_ranks.csv.gz", merged)
-        print(f"merged {count} ranks into {(args.out / 'target_ranks.csv.gz').relative_to(ROOT)}")
+        print(f"merged {count} ranks into {shown(args.out / 'target_ranks.csv.gz')}")
 
 
 if __name__ == "__main__":

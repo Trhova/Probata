@@ -28,14 +28,14 @@ The weights in `results/weights.csv` apply to endpoint percentages. The four ant
 
 ## Procedure labels
 
-- `top1` through `top8` denote the number of reference scores combined. `white` denotes whitening. `logistic` and `white_logistic` identify the fitted classifiers.
+- `top1` through `top10` denote the number of reference scores combined; the paper displays one to eight. `white` denotes whitening. `logistic` and `white_logistic` identify the fitted classifiers. `evalue7` is the BLAST E-value control.
 - `raw/top1`, `raw/top4` and their `w1.0_s0/` counterparts preserve the separate supplementary rank archive's precision and tie conventions. The panel checker selects the appropriate version for each comparison.
-- `none`, `random30` and `id30` denote the original references, size-matched random reference sets and restricted reference sets, respectively. `id40` and `id50` cover 298 of the 544 targets at depth one only.
+- `none`, `random30` and `id30` denote the original references, size-matched random reference sets and restricted reference sets, respectively. `id40` and `id50` are the same identity rule at the other two ceilings, present for ProstT5 and PLMSearch at depth one. 524 of the 544 targets have at least one reference below 30% identity; all 544 have one below 40% and 50%.
 - In the sensitivity table, the source codes A and B denote the original one- and four-match procedures, C and D their whitened counterparts. A′ and B′ identify the corresponding BLAST comparisons. Differences are computed on the same draw before averaging or taking the 2.5th and 97.5th percentiles. The all-reference row is calculated from the ranks once.
 
 ## Precision of the archived ranks
 
-The archived ranks come from the runs that produced the paper, which were not computed at one precision. The three original encoders' ranks come from float64 similarities; the ProstT5 ranks come from float32 similarity matrices. `scripts/search.py` computes every similarity in float64, so a target whose score sits within float32 resolution of its neighbour can move by one place against the ProstT5 archive. The reproduction report in the top-level README gives the measured size of this effect.
+The archived ranks come from the runs that produced the paper, which were not computed at one precision. The three original encoders' ranks come from float64 similarities; the ProstT5 ranks come from float32 similarity matrices. `scripts/search.py` computes every raw-space similarity in float64, so a target whose score sits within float32 resolution of its neighbour can move by one place against the ProstT5 archive. [The reproduction report](../reports/reproduction.md) gives the measured size of this effect and of every other difference.
 
 ## Scope
 
