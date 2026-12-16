@@ -1,8 +1,8 @@
 """Sequence-search baselines: BLAST bit scores, the E-value control and PLMSearch.
 
-Both baselines are scored from the deposited alignment archives, so the repository pools
-and ranks the same numbers the paper used rather than re-running the search tools. One
-archive directory holds one file per search:
+Both baselines read the raw output of the search tool and apply the published pooling and
+ranking rules to it; neither tool runs here. ``docs/recomputing_ranks.md`` gives the exact
+invocations that produce these files. One alignment directory holds one file per search:
 
 ``<endpoint>_fold<n>/alignments.tsv.gz``
     ``reference``, ``candidate``, ``evalue``, ``bitscore`` for every reported BLAST
@@ -13,7 +13,7 @@ outputs live in one shared directory instead of one file per search:
 
 ``plmsearch/scores.npy``
     float64, one row per catalogue reference and one column per candidate, in the row order
-    of ``references.tsv.gz`` and the column order of the deposit's background and target
+    of ``references.tsv.gz`` and the column order of the store's background and target
     rows.
 ``plmsearch/references.tsv.gz``
     the sequence hash of each row.
@@ -128,7 +128,7 @@ def smallest_nonzero_evalue(paths):
 class PLMSearchArchive:
     """Released PLMSearch scores with the model's own Pfam clan gate.
 
-    ``column`` fixes the candidate axis of ``scores.npy``: the deposit's background and
+    ``column`` fixes the candidate axis of ``scores.npy``: the store's background and
     target rows in ascending sequence-hash order. ``returned`` applies the clan gate for
     one search and leaves every pair the model does not return at ``-inf``.
     """

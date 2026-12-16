@@ -1,9 +1,10 @@
 """Extract the frozen per-protein embeddings the search stages consume.
 
 This is the only stage that needs a GPU. It reads sequences from FASTA, runs each through
-one frozen encoder at its pinned revision, pools the final layer over residues and writes
-one deposit array. Every other stage runs on CPU from the deposit, so this step can be
-skipped by downloading the deposit instead.
+one frozen encoder at its pinned revision, pools the final layer over residues, and writes
+the encoder's array and the shared row axis into one vector store. Every other stage reads
+that store on CPU. ``probata/embeddings.py`` documents the store's layout; run this script
+once per encoder with the same sequence files, so all four arrays share one axis.
 
 Encoders, revisions and native handling:
 
@@ -27,12 +28,17 @@ every protein that is unsupported for any encoder, which is how the 100,000-prot
 becomes the 96,244-protein shared background.
 
 Pooling is the mean over residues of the final layer, accumulated in float64 and stored as
-float32. The deposit holds the mean; the published mean-plus-max store concatenates the
+float32. The store holds the mean; the published mean-plus-max array concatenates the
 residue maximum, and the search stages use the mean half of it.
 
+``--targets`` and ``--background`` are the benchmark's catalogue and background sequences.
+``--bank`` is the external fitting and validation set the fitted stage needs; without it
+the store carries no bank and only the direct and sequence stages can run. A sequence
+listed in more than one file takes the first role of ``target``, ``bank``, ``background``.
+
     python scripts/extract_embeddings.py --encoder ESM-C_6B \\
-        --sequences probata.fasta background.fasta.gz bank.fasta \\
-        --cache ~/.cache/huggingface --out deposit/
+        --targets probata.fasta --background background.fasta.gz --bank bank.fasta \\
+        --cache ~/.cache/huggingface --out vectors/
 """
 
 import argparse
@@ -45,6 +51,10 @@ import time
 from pathlib import Path
 
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from probata.embeddings import ROLES  # noqa: E402
 
 #: Width of the pooled mean vector and the native residue limit, per encoder.
 ENCODERS = {
@@ -90,6 +100,17 @@ def read_fasta(path):
                 chunks.append(line.strip())
     if name is not None:
         yield name, "".join(chunks)
+
+
+def write_axis(path, ids, role_of):
+    """Write or confirm ``ids.tsv``, the row axis every encoder's array shares."""
+    lines = ["sequence_sha256\trole"] + [f"{h}\t{role_of[h]}" for h in ids]
+    text = "\n".join(lines) + "\n"
+    if path.is_file() and path.read_text() != text:
+        raise ValueError("A store holds one row axis; the existing ids.tsv differs from "
+                         "these sequences. Extract every encoder from the same files.")
+    path.write_text(text)
+    return text
 
 
 def pool_mean(residues, length, width):
@@ -229,24 +250,35 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--encoder", required=True, choices=sorted(ENCODERS))
-    parser.add_argument("--sequences", nargs="+", required=True, type=Path)
+    parser.add_argument("--targets", required=True, type=Path, help="catalogue sequences")
+    parser.add_argument("--background", required=True, type=Path, help="background sequences")
+    parser.add_argument("--bank", type=Path, help="external fitting and validation sequences")
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--cache", type=Path, help="Hugging Face cache directory")
     parser.add_argument("--checkpoint", type=Path, help="author ESM-1b weight file")
     args = parser.parse_args()
 
     settings = ENCODERS[args.encoder]
-    sequences = {}
-    for path in args.sequences:
+    sequences, role_of = {}, {}
+    for role, path in (("target", args.targets), ("bank", args.bank),
+                       ("background", args.background)):
+        if path is None:
+            continue
         for _, sequence in read_fasta(path):
             # The sequence hash is the protein's identity throughout the benchmark;
-            # FASTA names may be accessions and are not used as keys.
-            sequences.setdefault(sequence_sha256(sequence), sequence)
+            # FASTA names may be accessions and are not used as keys. Residues are hashed
+            # exactly as the file gives them, so the case must match the release's.
+            digest = sequence_sha256(sequence)
+            sequences.setdefault(digest, sequence)
+            role_of.setdefault(digest, role)
     ids = sorted(sequences)
     row_of = {digest: position for position, digest in enumerate(ids)}
-    print(f"{len(ids)} distinct sequences", flush=True)
+    counts = {role: sum(1 for h in ids if role_of[h] == role) for role in ROLES}
+    print(f"{len(ids)} distinct sequences: "
+          + ", ".join(f"{counts[role]} {role}" for role in ROLES), flush=True)
 
     args.out.mkdir(parents=True, exist_ok=True)
+    write_axis(args.out / "ids.tsv", ids, role_of)
     array = np.lib.format.open_memmap(args.out / (args.encoder + ".npy"), mode="w+",
                                       dtype=np.float32, shape=(len(ids), settings["width"]))
     encode, runtime = load_encoder(args.encoder, args.cache, args.checkpoint)
@@ -273,7 +305,8 @@ def main():
                    maximum_length=settings["maximum_length"],
                    pooling="final_residue_float64_to_float32",
                    substitutions="UZOB->X" if settings["substitutions"] else "none",
-                   sequences=len(ids), encoded=done, unsupported=unsupported,
+                   sequences=len(ids), roles=counts, encoded=done, unsupported=unsupported,
+                   axis_sha256=hashlib.sha256("\n".join(ids).encode()).hexdigest(),
                    runtime=dict(runtime, python=platform.python_version(),
                                 numpy=np.__version__, torch=torch.__version__,
                                 device=torch.cuda.get_device_name()),

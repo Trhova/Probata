@@ -1,9 +1,7 @@
 .venv/
 __pycache__/
-redrawn/
 .env
 .DS_Store
 .ruff_cache/
 
-results/
-recomputed/
+/results/

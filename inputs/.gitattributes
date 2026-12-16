@@ -1,2 +1,3 @@
 *.csv text eol=lf
 *.csv.gz binary
+*.tsv.gz binary

@@ -1,4 +1,4 @@
-"""Recompute the held-out ranks from embeddings and deposited alignment scores.
+"""Recompute the held-out ranks from embeddings and sequence-search output.
 
 The stages are independent and write one file each under ``--out``:
 
@@ -8,17 +8,28 @@ The stages are independent and write one file each under ``--out``:
 ``fitted``
     per encoder, the group-balanced logistic readout and its whitened counterpart.
 ``sequence``
-    BLAST bit-score depths, the E-value control and released PLMSearch scores, read from
-    the deposited alignment archive.
+    BLAST bit-score depths, the E-value control and PLMSearch scores, from the output of
+    those tools.
 
-``--merge`` collects whatever stage files exist into ``target_ranks.csv.gz``, the input the
-statistics layer reads. Every stage runs on CPU. The direct and fitted stages need the
-embedding deposit; the sequence stage needs the alignment archive instead.
+``--merge`` reads every ``*.csv.gz`` under ``--out`` except ``target_ranks.csv.gz`` itself
+and concatenates them into ``target_ranks.csv.gz``, the per-target rank table the
+statistics layer reads. Stage files may be written in any order and over several sessions;
+re-running a stage replaces its file, and merging again rebuilds the table.
 
-    python scripts/search.py --deposit DEPOSIT --stage direct --encoder ESM-C_6B
-    python scripts/search.py --deposit DEPOSIT --stage fitted
-    python scripts/search.py --deposit DEPOSIT --stage sequence --alignments ARCHIVE \
-        --plmsearch ARCHIVE/plmsearch
+``--vectors`` is a directory written by ``scripts/extract_embeddings.py``:
+``probata/embeddings.py`` documents its layout. ``--alignments`` and ``--plmsearch`` hold
+the output of those two tools, as ``probata/sequence_baselines.py`` documents it, and
+``docs/recomputing_ranks.md`` gives the invocations that produce them.
+
+Every stage runs on CPU. On twelve cores each encoder takes about three minutes for the
+direct stage and two to six minutes for the fitted stage, and the sequence stage takes
+about four minutes. The direct and sequence stages need about 4 GB of memory, the fitted
+stage up to about 10 GB for the 2,560-wide ESM-C vectors.
+
+    python scripts/search.py --vectors vectors --stage direct --encoder ESM-C_6B
+    python scripts/search.py --vectors vectors --stage fitted
+    python scripts/search.py --vectors vectors --stage sequence --alignments alignments \
+        --plmsearch plmsearch
     python scripts/search.py --merge
 """
 
@@ -35,7 +46,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from probata.cohort import Cohort  # noqa: E402
-from probata.embeddings import Deposit  # noqa: E402
+from probata.embeddings import VectorStore  # noqa: E402
 from probata.evaluation import (run_embedding_search, run_fitted_search,  # noqa: E402
                                 run_sequence_search)
 from probata.sequence_baselines import smallest_nonzero_evalue  # noqa: E402
@@ -68,9 +79,9 @@ def shown(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--deposit", type=Path, help="staged embedding deposit")
-    parser.add_argument("--alignments", type=Path, help="deposited BLAST alignment archive")
-    parser.add_argument("--plmsearch", type=Path, help="deposited PLMSearch score archive")
+    parser.add_argument("--vectors", type=Path, help="directory of per-encoder embeddings")
+    parser.add_argument("--alignments", type=Path, help="directory of BLAST alignments")
+    parser.add_argument("--plmsearch", type=Path, help="directory of PLMSearch scores")
     parser.add_argument("--inputs", type=Path, default=ROOT / "inputs")
     parser.add_argument("--out", type=Path, default=ROOT / "recomputed")
     parser.add_argument("--stage", choices=["direct", "fitted", "sequence"])
@@ -84,26 +95,26 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
 
     if args.stage in {"direct", "fitted"}:
-        if args.deposit is None:
-            parser.error("--deposit is required for the direct and fitted stages")
-        deposit = Deposit(args.deposit)
-        deposit.verify()
-        encoders = args.encoder or deposit.encoders
+        if args.vectors is None:
+            parser.error("--vectors is required for the direct and fitted stages")
+        store = VectorStore(args.vectors, bank=args.inputs / "bank.tsv.gz")
+        print(f"{len(store.ids)} vectors, row axis {store.axis_sha256}")
+        encoders = args.encoder or store.encoders
         for encoder in encoders:
             started = time.monotonic()
             if args.stage == "direct":
-                records = run_embedding_search(deposit, cohort, encoder, conditions)
+                records = run_embedding_search(store, cohort, encoder, conditions)
             else:
-                records = run_fitted_search(deposit, cohort, encoder)
+                records = run_fitted_search(store, cohort, encoder)
             path = args.out / f"{args.stage}_{encoder}.csv.gz"
             count = write_ranks(path, records)
             print(f"{encoder}: {count} {args.stage} ranks in {time.monotonic() - started:.0f}s "
                   f"-> {shown(path)}")
 
     if args.stage == "sequence":
-        if args.alignments is None or args.deposit is None:
-            parser.error("--alignments and --deposit are required for the sequence stage")
-        deposit = Deposit(args.deposit)
+        if args.alignments is None or args.vectors is None:
+            parser.error("--alignments and --vectors are required for the sequence stage")
+        store = VectorStore(args.vectors, bank=args.inputs / "bank.tsv.gz")
         archive = args.alignments
         floor_file = archive / "evalue_floor.json"
         if floor_file.exists():
@@ -114,7 +125,7 @@ def main():
                 for s in cohort.searches)
         started = time.monotonic()
         count = write_ranks(args.out / "sequence.csv.gz",
-                            run_sequence_search(archive, deposit, cohort, floor, conditions,
+                            run_sequence_search(archive, store, cohort, floor, conditions,
                                                 args.plmsearch))
         print(f"sequence baselines: {count} ranks, E-value floor {floor:g}, "
               f"{'with' if args.plmsearch else 'without'} PLMSearch, "

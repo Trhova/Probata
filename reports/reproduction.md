@@ -1,6 +1,6 @@
 # Reproducing the published ranks
 
-`scripts/search.py` recomputes the held-out ranks from the embedding deposit and the deposited sequence-search outputs. `scripts/compare_ranks.py` matches every recomputed rank against the archived rank of the same target, procedure and search in `inputs/target_ranks.csv.gz` and reports agreement per rule.
+`scripts/search.py` recomputes the held-out ranks from per-protein embeddings and the output of BLAST and PLMSearch. `scripts/compare_ranks.py` matches every recomputed rank against the archived rank of the same target, procedure and search in `inputs/target_ranks.csv.gz` and reports agreement per rule.
 
 This report records the result of that comparison, including every discrepancy and its cause. Figures are counts of individual target ranks, not of searches or procedures.
 
@@ -95,3 +95,33 @@ Twenty-two archived procedures, 11,968 ranks, have no recomputed counterpart:
 - `ProstT5 top1` under `id40` and `id50`: the recomputation covers those two conditions for BLAST and PLMSearch but, for the encoders, only the three conditions the paper's figures use.
 
 The reference-count sweep behind Figure S1c and Table S4b is also not recomputed: it rescores 26,400 reference subsets per procedure. `inputs/draws.csv.gz` holds its per-draw hit counts and `scripts/analyse.py` aggregates them, reproducing all 810 combinations of procedure, sample size and reporting scope.
+
+## Provenance of the comparison
+
+The recomputation read the vectors the published runs used, extracted from the authors'
+frozen stores rather than re-extracted on a GPU, and the raw output of the two sequence
+search tools. SHA-256 of each input, as read:
+
+| Input | Bytes | SHA-256 |
+|---|---:|---|
+| `ids.tsv` | 7,633,733 | `94ba15b91fbc5cb37cef169f0feb189ab66497745c37a37ff30566dfc0b1b920` |
+| `bank.tsv` | 540,031 | `678769abf2d8201ea6969ec5a28a411a9212a841c8ca91b16370e1810e5a222d` |
+| `ESM-1b_650M.npy` | 516,034,688 | `1748620f8cc5b2e7139a670fabe30b2c5eff0a8dec375e54543575fbd6b5494c` |
+| `ProtT5_XL_encoder.npy` | 412,827,776 | `ceaa677c03928183a3deccc6cd90d26293556a451fc902d4a303451e12e3c58f` |
+| `ESM-C_6B.npy` | 1,032,069,248 | `66141ee440f77691e3907b25a7b386ea575c54c74ee7b32767e2d113a28b1bf9` |
+| `ProstT5.npy` | 412,827,776 | `b479932298535f7d1b979790b2d631cfb9fe29bf13b9eb044d5f581a85359b4d` |
+| `plmsearch/scores.npy` | 421,221,504 | `9903f7559c388e8d37a0f835d8445501bf74c5e659a5a859282fea8aa2728f23` |
+| `plmsearch/references.tsv.gz` | 20,702 | `03bb76cff020331d07591c24c15eb83170715de23cb72adcb98923ce3edb3ddf` |
+| `plmsearch/clans.tsv.gz` | 3,937,596 | `a85486e50dfbb97f44f980f9806a8d8bf67256853b09a8c6572e419a3b688f31` |
+| `alignments/evalue_floor.json` | 185 | `05b4f7fb049c897c1176e55e3d9350889c95ca66d04c36004914f18af537d2c4` |
+
+The row axis of the four arrays hashes to
+`62c2d52e882f210fa2db09ef59fe64bd208322426a2518d5387889dc40bf71d2`, which
+`probata.embeddings.VectorStore.axis_sha256` recomputes and `scripts/search.py` prints. The
+`bank.tsv` above is `inputs/bank.tsv.gz` uncompressed, byte for byte. The alignments were
+33 per-search tables totalling 56,381,099 bytes, read from the archived BLAST runs described
+in [recomputing the ranks from sequence](../docs/recomputing_ranks.md).
+
+The stage files in `recomputed/` are the output of that comparison, and
+`recomputed/target_ranks.csv.gz` is their merge. Re-running a stage on the same inputs
+reproduces its file byte for byte.

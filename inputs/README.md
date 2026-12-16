@@ -12,11 +12,12 @@ These files define the benchmark and hold the per-target outcome of every publis
 | `reference_identity.csv.gz` | 83,654 retained target–reference pairs | Global sequence identity below a ceiling of 30%, 40% or 50%. Pairs above every ceiling are absent. |
 | `target_ranks.csv.gz` | 87,584 ranks | One row per target, procedure, reference condition and search: `method, rule, condition, endpoint, fold, target, rank`. Rank 1 is the best match and 0 an unranked target. |
 | `draws.csv.gz` | 100,800 paired draws | Hits in the first 25 positions per endpoint, summed over that endpoint's folds, for 100 draws at each of eight reference counts and 18 procedures. |
+| `bank.tsv.gz` | 4,000 bank proteins | Sequence SHA-256, dependency group and split (`train` or `dev`) for the external proteins the fitted readouts use as unlabelled zeros. |
 | `SHA256SUMS` | One digest per file | Checked at the start of `scripts/analyse.py`. |
 
 `target_ranks.csv.gz` holds 161 combinations of procedure and reference condition, each accounting for all 544 targets. The 133 combinations the paper displays reproduce every one of the 68,419 rank bins of the published histograms exactly. The remaining 28 are additional pooling depths and the group-pooled rule, which the figures do not show. Collapsing the table to bins is `rank_histogram` in `scripts/analyse.py`; the statistics never read a target identifier.
 
-Sequences, fold assignments and search definitions also appear in the deposited benchmark release, [Probata v1.0.0](https://doi.org/10.5281/zenodo.25186455); the product identifiers used here are that release's. The embeddings and the alignment archive that `scripts/search.py` consumes are separate and much larger; `scripts/extract_embeddings.py` regenerates the embeddings from sequence.
+Sequences, fold assignments and search definitions also appear in the benchmark release, [Probata v1.0.0](https://doi.org/10.5281/zenodo.25186455); the product identifiers used here are that release's. The embeddings, alignments and PLMSearch scores that `scripts/search.py` consumes are not stored here: [recomputing the ranks from sequence](../docs/recomputing_ranks.md) describes how to produce them.
 
 ## Metrics
 
@@ -39,4 +40,4 @@ The archived ranks come from the runs that produced the paper, which were not co
 
 ## Scope
 
-These files start after scoring for the statistics layer and before scoring for the recomputation. They do not contain embeddings, alignment scores, model weights or the background sequences themselves. Figure 3a–e uses the deposited panel data for the projection and neighbourhood displays. `scripts/analyse.py` can be run with the entire `data/` folder absent; that folder is used by the independent checks and the figure redraws.
+These files start after scoring for the statistics layer and before scoring for the recomputation. They do not contain embeddings, alignment scores, model weights or the sequences themselves. Figure 3a–e is drawn from the panel tables in `data/` for the projection and neighbourhood displays. `scripts/analyse.py` can be run with the entire `data/` folder absent; that folder is used by the independent checks and the figure redraws.

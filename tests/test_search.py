@@ -1,22 +1,28 @@
 """Hand-checked examples for the search stages, on fixtures small enough to verify.
 
-Nothing here touches the deposited vector stores. Each test builds a few rows or a small
-cohort on disk and compares the pipeline against a value worked out by hand or against a
-naive implementation of the same definition.
+Nothing here reads a full vector store. Each test builds a few rows or a small cohort on
+disk and compares the pipeline against a value worked out by hand or against a naive
+implementation of the same definition.
 """
 
 import csv
 import gzip
+import hashlib
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 import numpy as np
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+
+import extract_embeddings  # noqa: E402
+
 from probata.classifiers import group_balanced_weights
 from probata.cohort import Cohort, size_matched_subset
-from probata.embeddings import Deposit, file_sha256
+from probata.embeddings import VectorStore
 from probata.retrieval import cosine_matrix, pool_top, rank_of_targets
 from probata.sequence_baselines import pool_bitscores, pool_evalues
 from probata.whitening import background_statistics, unit_rows, whiten_rows
@@ -148,47 +154,76 @@ class TestWeighting(unittest.TestCase):
         self.assertAlmostEqual(zeros[0], zeros[1])
 
 
-class TestDeposit(unittest.TestCase):
-    """A three-protein deposit with one encoder and a manifest one level up."""
+class TestVectorStore(unittest.TestCase):
+    """A three-protein store with one encoder."""
 
     def build(self, root):
-        root = Path(root)
-        vectors = root / "vectors"
+        vectors = Path(root) / "vectors"
         vectors.mkdir()
         (vectors / "ids.tsv").write_text(
             "sequence_sha256\trole\naa\tbackground\nbb\tbank\ncc\ttarget\n")
         (vectors / "bank.tsv").write_text("sequence_sha256\tgroup_id\tsplit\nbb\tg1\ttrain\n")
         np.save(vectors / "E.npy", np.arange(6, dtype=np.float32).reshape(3, 2))
-        digest = file_sha256(vectors / "E.npy")
-        (root / "manifest.json").write_text(json.dumps(
-            dict(files={"vectors/E.npy": dict(bytes=0, sha256=digest)})))
-        return vectors, digest
+        return vectors
 
-    def test_roles_rows_and_manifest(self):
+    def test_roles_rows_and_axis(self):
         with tempfile.TemporaryDirectory() as root:
-            vectors, _ = self.build(root)
-            deposit = Deposit(vectors)
-            self.assertEqual((deposit.background, deposit.targets), (["aa"], ["cc"]))
-            self.assertEqual(deposit.encoders, ["E"])
-            np.testing.assert_array_equal(deposit.rows("E", ["cc", "aa"]),
+            store = VectorStore(self.build(root))
+            self.assertEqual((store.background, store.targets), (["aa"], ["cc"]))
+            self.assertEqual(store.encoders, ["E"])
+            np.testing.assert_array_equal(store.rows("E", ["cc", "aa"]),
                                           [[4.0, 5.0], [0.0, 1.0]])
-            self.assertEqual(deposit.bank("E")["train_ids"], ["bb"])
-            self.assertEqual(deposit.verify(), ["vectors/E.npy"])
+            self.assertEqual(store.bank("E")["train_ids"], ["bb"])
+            self.assertEqual(store.axis_sha256,
+                             hashlib.sha256(b"aa\nbb\ncc").hexdigest())
 
-    def test_changed_bytes_are_rejected(self):
+    def test_bank_table_may_sit_outside_the_store(self):
         with tempfile.TemporaryDirectory() as root:
-            vectors, _ = self.build(root)
-            np.save(vectors / "E.npy", np.zeros((3, 2), dtype=np.float32))
+            vectors = self.build(root)
+            moved = Path(root) / "bank.tsv"
+            (vectors / "bank.tsv").rename(moved)
+            self.assertEqual(VectorStore(vectors, bank=moved).bank("E")["train_ids"], ["bb"])
             with self.assertRaises(ValueError):
-                Deposit(vectors).verify()
+                VectorStore(vectors).bank("E")
+
+    def test_a_store_without_bank_rows_serves_the_other_stages(self):
+        with tempfile.TemporaryDirectory() as root:
+            vectors = self.build(root)
+            (vectors / "ids.tsv").write_text(
+                "sequence_sha256\trole\naa\tbackground\ncc\ttarget\n")
+            np.save(vectors / "E.npy", np.arange(4, dtype=np.float32).reshape(2, 2))
+            store = VectorStore(vectors)
+            self.assertEqual(store.bank_ids, [])
+            np.testing.assert_array_equal(store.rows("E", ["cc"]), [[2.0, 3.0]])
+
+    def test_changed_row_count_is_rejected(self):
+        with tempfile.TemporaryDirectory() as root:
+            vectors = self.build(root)
+            np.save(vectors / "E.npy", np.zeros((4, 2), dtype=np.float32))
+            with self.assertRaises(ValueError):
+                VectorStore(vectors).matrix("E")
 
     def test_rows_must_be_in_hash_order(self):
         with tempfile.TemporaryDirectory() as root:
-            vectors, _ = self.build(root)
+            vectors = self.build(root)
             (vectors / "ids.tsv").write_text(
                 "sequence_sha256\trole\ncc\ttarget\nbb\tbank\naa\tbackground\n")
             with self.assertRaises(ValueError):
-                Deposit(vectors)
+                VectorStore(vectors)
+
+
+class TestAxisFile(unittest.TestCase):
+    """``scripts/extract_embeddings.py`` writes one row axis for every encoder."""
+
+    def test_axis_is_written_once_and_confirmed_after(self):
+        with tempfile.TemporaryDirectory() as root:
+            path = Path(root) / "ids.tsv"
+            roles = {"aa": "background", "bb": "target"}
+            text = extract_embeddings.write_axis(path, ["aa", "bb"], roles)
+            self.assertEqual(text, "sequence_sha256\trole\naa\tbackground\nbb\ttarget\n")
+            extract_embeddings.write_axis(path, ["aa", "bb"], roles)
+            with self.assertRaises(ValueError):
+                extract_embeddings.write_axis(path, ["aa"], roles)
 
 
 class TestCohort(unittest.TestCase):

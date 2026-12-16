@@ -13,8 +13,8 @@ Restricted reference conditions:
 ``none``
     every eligible reference of the search.
 ``id30``
-    only references below 30% global sequence identity to the target, from the deposited
-    identity table.
+    only references below 30% global sequence identity to the target, from
+    ``reference_identity.csv.gz``.
 ``random30``
     a uniform subset of the eligible references of the same size as ``id30`` left, drawn
     from a seed derived from the condition, the target and the sorted eligible set, so the
